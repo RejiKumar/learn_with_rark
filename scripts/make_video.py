@@ -11,10 +11,14 @@ SK = os.path.join(ROOT, "skills")
 ENV = dict(os.environ, PYTHONUTF8="1", PYTHONIOENCODING="utf-8")
 VOICE = os.environ.get("RARK_VOICE", "en-US-GuyNeural")
 ELEVEN_VOICE = os.environ.get("ELEVENLABS_VOICE_ID", "").strip()
-USE_ELEVEN = bool(ELEVEN_VOICE and os.environ.get("ELEVENLABS_API_KEY"))
+USE_GOOGLE = bool(os.environ.get("GOOGLE_TTS_API_KEY", "").strip())
+GOOGLE_VOICE = os.environ.get("GOOGLE_TTS_VOICE", "").strip() or "en-US-Neural2-D"
+USE_ELEVEN = bool(ELEVEN_VOICE and os.environ.get("ELEVENLABS_API_KEY")) and not USE_GOOGLE
 ELEVEN_MODEL = os.environ.get("RARK_ELEVEN_MODEL", "eleven_multilingual_v2")
 
 def voice_args():
+    if USE_GOOGLE:
+        return ["--engine", "google", "--voice", GOOGLE_VOICE]
     if USE_ELEVEN:
         return ["--engine", "elevenlabs", "--voice", ELEVEN_VOICE, "--model", ELEVEN_MODEL]
     return ["--voice", VOICE]
@@ -46,8 +50,8 @@ def main(topic_path, out):
     open(os.path.join(out, "scenes.js"), "w", encoding="utf-8").write("const SPECS = " + json.dumps(specs, ensure_ascii=False) + ";\n" + tpl)
 
     run([sys.executable, os.path.join(SK, "viral-animate", "timing.py"), out])
-    rate, gap, n = (0 if USE_ELEVEN else -12), 0.12, len(beats)
-    print("voice engine:", "elevenlabs" if USE_ELEVEN else "edge", flush=True)
+    rate, gap, n = (0 if (USE_ELEVEN or USE_GOOGLE) else -12), 0.12, len(beats)
+    print("voice engine:", "google" if USE_GOOGLE else ("elevenlabs" if USE_ELEVEN else "edge"), flush=True)
     for attempt in range(8):
         run([sys.executable, os.path.join(SK, "viral-voice", "voice.py"), out, *voice_args(), f"--rate={rate:+d}%", f"--gap={gap:.2f}"],
             stdin=subprocess.DEVNULL)
