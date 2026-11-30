@@ -162,6 +162,30 @@ def join_clips(clips, gap, out):
     ff(*args, "-filter_complex", parts, "-map", "[out]", "-c:a", "pcm_s16le", out)
 
 
+def google_clip(beat, out, a):
+    """Google Cloud Text-to-Speech (free monthly quota). Needs the GOOGLE_TTS_API_KEY secret."""
+    cred = os.environ.get("GOOGLE_TTS_API_KEY", "").strip()
+    if not cred:
+        sys.exit("Set GOOGLE_TTS_API_KEY for the google voice engine.")
+    name = a.voice or "en-US-Neural2-D"
+    try:
+        speed = max(0.25, min(2.0, 1 + float(str(a.rate).rstrip("%")) / 100))
+    except ValueError:
+        speed = 1.0
+    body = {"input": {"text": tts_text(beat)},
+            "voice": {"languageCode": "-".join(name.split("-")[:2]), "name": name},
+            "audioConfig": {"audioEncoding": "MP3", "speakingRate": round(speed, 2)}}
+    req = urllib.request.Request("https://texttospeech.googleapis.com/v1/text:synthesize", data=json.dumps(body).encode(),
+                                 headers={"Content-Type": "application/json", "x-goog-api-key": cred})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            audio = base64.b64decode(json.loads(r.read())["audioContent"])
+    except urllib.error.HTTPError as e:
+        sys.exit(f"Google voice failed on {beat['id']}: HTTP {e.code} {e.read()[:300]!r}")
+    open(out, "wb").write(audio)
+    return []
+
+
 def per_beat(script, a, tmp):
     rows, clips, cursor = [], [], 0.0
     for beat in script["beats"]:
@@ -173,7 +197,12 @@ def per_beat(script, a, tmp):
             path, marks = hits[0], []
         else:
             path = os.path.join(tmp, f"{beat['id']}.mp3")
-            marks = edge_clip(beat, path, a) if a.engine == "edge" else eleven_clip(beat, path, a)
+            if a.engine == "edge":
+                marks = edge_clip(beat, path, a)
+            elif a.engine == "google":
+                marks = google_clip(beat, path, a)
+            else:
+                marks = eleven_clip(beat, path, a)
         regions = speech_regions(path)
         apply_marks(words, marks, regions, beat["id"])
         start = max(words[0]["s"] - 0.03, 0)
@@ -216,7 +245,7 @@ def one_take(script, a):
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("project")
-    p.add_argument("--engine", choices=["edge", "elevenlabs", "file"], default="edge")
+    p.add_argument("--engine", choices=["edge", "elevenlabs", "google", "file"], default="edge")
     p.add_argument("--voice")
     p.add_argument("--rate", default="+8%", help="free voice speed")
     p.add_argument("--model", default="eleven_v3")
