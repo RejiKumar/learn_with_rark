@@ -1,0 +1,63 @@
+{
+ "id": "restart-device",
+ "beats": [
+  {
+   "say": "When did you last turn your phone fully off and on again?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "A restart closes stuck apps and frees up memory that piled up over time.",
+   "visual": {
+    "type": "sign",
+    "text": "Fresh start",
+    "color": "#7CF2C8"
+   }
+  },
+  {
+   "say": "Some updates only finish installing after the phone restarts.",
+   "visual": {
+    "type": "phone",
+    "title": "Update",
+    "lines": [
+     "Restart to finish"
+    ]
+   }
+  },
+  {
+   "say": "If your phone feels slow or glitchy, a restart is the easiest first fix.",
+   "visual": {
+    "type": "door"
+   }
+  },
+  {
+   "say": "Restarting regularly can also clear some kinds of tricky software that live only in memory.",
+   "visual": {
+    "type": "padlock"
+   }
+  },
+  {
+   "say": "Restart your phone today, and send this to someone whose phone never sleeps.",
+   "visual": {
+    "type": "phone",
+    "title": "Settings",
+    "lines": [],
+    "mode": "toggle",
+    "subtitle": "Weekly restart",
+    "at": 3.4
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why you should restart your phone 🔄",
+  "description": "A regular restart clears stuck apps and helps updates finish installing.\n\nMade with AI tools. New tech Shorts every day on RARK.\n#Shorts #TechTips #RARK",
+  "tags": [
+   "restart",
+   "phone tips",
+   "tech tips"
+  ]
+ },
+ "title": "Restart your phone",
+ "label": "WHEN DID YOU LAST RESTART"
+}

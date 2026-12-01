@@ -1,0 +1,63 @@
+{
+ "id": "guest-wifi",
+ "beats": [
+  {
+   "say": "Do your visitors connect to the same Wi-Fi as your laptop and cameras?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Many routers let you turn on a separate guest network in their settings.",
+   "visual": {
+    "type": "phone",
+    "title": "Router",
+    "lines": [],
+    "mode": "toggle",
+    "subtitle": "Guest network",
+    "at": 3.4
+   }
+  },
+  {
+   "say": "Guests get internet, but their devices stay apart from yours.",
+   "visual": {
+    "type": "sign",
+    "text": "Separate is safer",
+    "color": "#7CF2C8"
+   }
+  },
+  {
+   "say": "It also means you never have to share your main Wi-Fi password again.",
+   "visual": {
+    "type": "door"
+   }
+  },
+  {
+   "say": "You can also use it for smart gadgets you do not fully trust.",
+   "visual": {
+    "type": "phone",
+    "title": "Router",
+    "lines": [
+     "Guest Wi-Fi on"
+    ]
+   }
+  },
+  {
+   "say": "Look for guest network in your router today, and send this to someone who hosts often.",
+   "visual": {
+    "type": "padlock"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Give your guests their own Wi-Fi 🏠",
+  "description": "A guest network keeps visitors' devices separate from your own.\n\nMade with AI tools. New tech Shorts every day on RARK.\n#Shorts #TechTips #RARK",
+  "tags": [
+   "guest wifi",
+   "home network",
+   "tech tips"
+  ]
+ },
+ "title": "Wi-Fi for guests",
+ "label": "GIVE GUESTS THEIR OWN WI-FI"
+}

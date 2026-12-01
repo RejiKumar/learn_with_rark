@@ -1,0 +1,64 @@
+{
+ "id": "browser-extensions",
+ "beats": [
+  {
+   "say": "Do you remember every add-on you installed in your web browser?",
+   "visual": {
+    "type": "door"
+   }
+  },
+  {
+   "say": "Some extensions can read every page you visit, including forms you fill in.",
+   "visual": {
+    "type": "sign",
+    "text": "They can see a lot",
+    "color": "#7CF2C8"
+   }
+  },
+  {
+   "say": "Open your browser's extension list and look for anything you no longer use.",
+   "visual": {
+    "type": "phone",
+    "title": "Extensions",
+    "lines": [
+     "Coupon finder",
+     "Old toolbar"
+    ]
+   }
+  },
+  {
+   "say": "Remove the ones you do not recognise or do not need anymore.",
+   "visual": {
+    "type": "padlock"
+   }
+  },
+  {
+   "say": "Before adding a new one, check who makes it and what it is allowed to access.",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Clean up your extensions today, and send this to someone with a cluttered browser.",
+   "visual": {
+    "type": "phone",
+    "title": "Browser",
+    "lines": [],
+    "mode": "toggle",
+    "subtitle": "Extension updates",
+    "at": 3.4
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Your browser add-ons can see a lot 🧩",
+  "description": "Browser extensions can read the pages you visit, so keep only the ones you trust.\n\nMade with AI tools. New tech Shorts every day on RARK.\n#Shorts #TechTips #RARK",
+  "tags": [
+   "browser extensions",
+   "privacy",
+   "tech tips"
+  ]
+ },
+ "title": "Clean your extensions",
+ "label": "WHAT IS IN YOUR BROWSER"
+}

@@ -1,0 +1,63 @@
+{
+ "id": "padlock-icon",
+ "beats": [
+  {
+   "say": "That little padlock in your browser does not mean the website is safe.",
+   "visual": {
+    "type": "padlock"
+   }
+  },
+  {
+   "say": "It only means the connection between you and the site is private.",
+   "visual": {
+    "type": "sign",
+    "text": "Private, not honest",
+    "color": "#7CF2C8"
+   }
+  },
+  {
+   "say": "Fake shopping and login sites can show the padlock too, because it is easy to get.",
+   "visual": {
+    "type": "door"
+   }
+  },
+  {
+   "say": "What really matters is the website name, so read it carefully every time.",
+   "visual": {
+    "type": "phone",
+    "title": "Browser",
+    "lines": [
+     "Check the address"
+    ]
+   }
+  },
+  {
+   "say": "Look out for extra words, odd spellings, or strange endings in the address.",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Check the name, not just the padlock, and send this to a friend today.",
+   "visual": {
+    "type": "phone",
+    "title": "Browser",
+    "lines": [],
+    "mode": "toggle",
+    "subtitle": "Safe browsing",
+    "at": 3.4
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The browser padlock does not mean safe 🔐",
+  "description": "The padlock means your connection is private, not that the website is honest.\n\nMade with AI tools. New tech Shorts every day on RARK.\n#Shorts #TechTips #RARK",
+  "tags": [
+   "HTTPS",
+   "website safety",
+   "tech tips"
+  ]
+ },
+ "title": "The padlock is not enough",
+ "label": "THE PADLOCK DOES NOT MEAN SAFE"
+}

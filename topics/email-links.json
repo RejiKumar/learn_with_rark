@@ -1,0 +1,63 @@
+{
+ "id": "email-links",
+ "beats": [
+  {
+   "say": "The blue words in an email can say anything, but the real address may differ.",
+   "visual": {
+    "type": "sign",
+    "text": "Words can lie",
+    "color": "#7CF2C8"
+   }
+  },
+  {
+   "say": "On a computer, rest your mouse over a link to see where it really goes.",
+   "visual": {
+    "type": "phone",
+    "title": "Email",
+    "lines": [
+     "Verify your account"
+    ]
+   }
+  },
+  {
+   "say": "On a phone, press and hold the link to preview the address without opening it.",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Look closely at the website name, because scammers use names that are almost right.",
+   "visual": {
+    "type": "door"
+   }
+  },
+  {
+   "say": "When in doubt, type the website address yourself or use the official app.",
+   "visual": {
+    "type": "padlock"
+   }
+  },
+  {
+   "say": "Check one link today before clicking, and send this to someone who clicks quickly.",
+   "visual": {
+    "type": "phone",
+    "title": "Email",
+    "lines": [],
+    "mode": "toggle",
+    "subtitle": "Link preview",
+    "at": 3.4
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Check every link before you click 🖱️",
+  "description": "The words on a link can say one thing while the real address goes somewhere else.\n\nMade with AI tools. New tech Shorts every day on RARK.\n#Shorts #TechTips #RARK",
+  "tags": [
+   "email safety",
+   "phishing",
+   "tech tips"
+  ]
+ },
+ "title": "Hover before you click",
+ "label": "LOOK BEFORE YOU CLICK"
+}
