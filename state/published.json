@@ -15,5 +15,6 @@
  "browser-extensions",
  "email-links",
  "guest-wifi",
- "padlock-icon"
+ "padlock-icon",
+ "restart-device"
 ]
