@@ -17,5 +17,6 @@
  "guest-wifi",
  "padlock-icon",
  "restart-device",
- "screen-lock"
+ "screen-lock",
+ "bluetooth-off"
 ]

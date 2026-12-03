@@ -1,0 +1,63 @@
+{
+ "id": "notifications-cleanup",
+ "beats": [
+  {
+   "say": "How many notifications did your phone show you today?",
+   "visual": {
+    "type": "phone",
+    "title": "Alerts",
+    "lines": [
+     "Too many"
+    ]
+   }
+  },
+  {
+   "say": "Most alerts are not urgent. They are designed to pull you back in.",
+   "visual": {
+    "type": "sign",
+    "text": "Most can wait",
+    "color": "#7CF2C8"
+   }
+  },
+  {
+   "say": "Go through your notification settings and switch off apps that do not need you.",
+   "visual": {
+    "type": "phone",
+    "title": "Notifications",
+    "lines": [],
+    "mode": "toggle",
+    "subtitle": "Shopping app",
+    "at": 3.4
+   }
+  },
+  {
+   "say": "Keep alerts for people and things that truly matter, like calls and messages.",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Fewer alerts means you notice the important ones and lose less focus.",
+   "visual": {
+    "type": "door"
+   }
+  },
+  {
+   "say": "Turn off three noisy apps today, and send this to someone whose phone never stops buzzing.",
+   "visual": {
+    "type": "padlock"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Turn off the alerts you do not need 🔕",
+  "description": "Trimming notifications reduces distraction and makes the important ones stand out.\n\nMade with AI tools. New tech Shorts every day on RARK.\n#Shorts #TechTips #RARK",
+  "tags": [
+   "notifications",
+   "focus",
+   "tech tips"
+  ]
+ },
+ "title": "Fewer notifications",
+ "label": "SILENCE THE NOISE"
+}

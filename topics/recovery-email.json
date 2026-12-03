@@ -1,0 +1,63 @@
+{
+ "id": "recovery-email",
+ "beats": [
+  {
+   "say": "If you got locked out of your email today, could you get back in?",
+   "visual": {
+    "type": "door"
+   }
+  },
+  {
+   "say": "Your account uses a recovery phone number and email to prove it is you.",
+   "visual": {
+    "type": "phone",
+    "title": "Account",
+    "lines": [
+     "Recovery options"
+    ]
+   }
+  },
+  {
+   "say": "If those are old or wrong, getting back in becomes very hard.",
+   "visual": {
+    "type": "sign",
+    "text": "Keep them current",
+    "color": "#7CF2C8"
+   }
+  },
+  {
+   "say": "Open your account security settings and check both are up to date.",
+   "visual": {
+    "type": "phone",
+    "title": "Security",
+    "lines": [],
+    "mode": "toggle",
+    "subtitle": "Recovery email",
+    "at": 3.4
+   }
+  },
+  {
+   "say": "Use a recovery email that you still actively use and that is well protected.",
+   "visual": {
+    "type": "padlock"
+   }
+  },
+  {
+   "say": "Check your recovery details today, and send this to someone who changed numbers recently.",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Could you get back into your account? 🔑",
+  "description": "Up to date recovery details make it much easier to regain access to your accounts.\n\nMade with AI tools. New tech Shorts every day on RARK.\n#Shorts #TechTips #RARK",
+  "tags": [
+   "account recovery",
+   "security",
+   "tech tips"
+  ]
+ },
+ "title": "Your recovery options",
+ "label": "CAN YOU GET BACK IN"
+}

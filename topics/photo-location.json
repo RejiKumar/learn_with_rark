@@ -1,0 +1,63 @@
+{
+ "id": "photo-location",
+ "beats": [
+  {
+   "say": "Photos you take can quietly store the place where they were taken.",
+   "visual": {
+    "type": "phone",
+    "title": "Photo",
+    "lines": [
+     "Location saved"
+    ]
+   }
+  },
+  {
+   "say": "Share that file publicly and others may see where you live or work.",
+   "visual": {
+    "type": "sign",
+    "text": "Hidden details",
+    "color": "#7CF2C8"
+   }
+  },
+  {
+   "say": "You can turn off location saving in your camera settings.",
+   "visual": {
+    "type": "phone",
+    "title": "Camera",
+    "lines": [],
+    "mode": "toggle",
+    "subtitle": "Save location",
+    "at": 3.4
+   }
+  },
+  {
+   "say": "Many phones also let you remove location just before you share a photo.",
+   "visual": {
+    "type": "door"
+   }
+  },
+  {
+   "say": "Social apps often strip it, but files sent directly may keep it.",
+   "visual": {
+    "type": "padlock"
+   }
+  },
+  {
+   "say": "Check your camera location setting today, and send this to someone who posts lots of photos.",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Your photos may reveal where you live 📸",
+  "description": "Photos can carry hidden location details, so check before sharing them publicly.\n\nMade with AI tools. New tech Shorts every day on RARK.\n#Shorts #TechTips #RARK",
+  "tags": [
+   "photo privacy",
+   "location",
+   "tech tips"
+  ]
+ },
+ "title": "Location in your photos",
+ "label": "YOUR PHOTO KNOWS WHERE"
+}

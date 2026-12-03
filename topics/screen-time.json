@@ -1,0 +1,63 @@
+{
+ "id": "screen-time",
+ "beats": [
+  {
+   "say": "Do you know which app takes up most of your day?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Your phone has a built in report that shows exactly where your time goes.",
+   "visual": {
+    "type": "phone",
+    "title": "Screen time",
+    "lines": [
+     "Daily average"
+    ]
+   }
+  },
+  {
+   "say": "No guilt needed. Simply seeing the numbers helps many people change habits.",
+   "visual": {
+    "type": "sign",
+    "text": "Just look first",
+    "color": "#7CF2C8"
+   }
+  },
+  {
+   "say": "You can set gentle limits on apps that pull you in too often.",
+   "visual": {
+    "type": "phone",
+    "title": "Screen time",
+    "lines": [],
+    "mode": "toggle",
+    "subtitle": "App limit",
+    "at": 3.4
+   }
+  },
+  {
+   "say": "Moving distracting apps off your home screen also makes a surprising difference.",
+   "visual": {
+    "type": "door"
+   }
+  },
+  {
+   "say": "Check your screen time report today, and send this to someone who wants more free time.",
+   "visual": {
+    "type": "padlock"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Find out where your phone time goes ⏳",
+  "description": "Built in screen time tools show which apps take most of your day.\n\nMade with AI tools. New tech Shorts every day on RARK.\n#Shorts #TechTips #RARK",
+  "tags": [
+   "screen time",
+   "digital wellbeing",
+   "tech tips"
+  ]
+ },
+ "title": "Check your screen time",
+ "label": "WHERE DOES YOUR TIME GO"
+}

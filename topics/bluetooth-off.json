@@ -1,0 +1,63 @@
+{
+ "id": "bluetooth-off",
+ "beats": [
+  {
+   "say": "Is your Bluetooth always on, even when nothing is connected?",
+   "visual": {
+    "type": "phone",
+    "title": "Settings",
+    "lines": [
+     "Bluetooth"
+    ]
+   }
+  },
+  {
+   "say": "When you are not using headphones or a watch, you can switch it off.",
+   "visual": {
+    "type": "sign",
+    "text": "Unused means off",
+    "color": "#7CF2C8"
+   }
+  },
+  {
+   "say": "It saves a little battery and means fewer strangers can see your device nearby.",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Also check the list of paired devices and remove ones you no longer own.",
+   "visual": {
+    "type": "door"
+   }
+  },
+  {
+   "say": "Never accept a pairing request you did not start yourself.",
+   "visual": {
+    "type": "padlock"
+   }
+  },
+  {
+   "say": "Clean up your paired list today, and send this to a friend with too many gadgets.",
+   "visual": {
+    "type": "phone",
+    "title": "Settings",
+    "lines": [],
+    "mode": "toggle",
+    "subtitle": "Bluetooth",
+    "at": 3.4
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Do you leave Bluetooth on all day? 📡",
+  "description": "Turning off radios you are not using saves battery and reduces exposure in public.\n\nMade with AI tools. New tech Shorts every day on RARK.\n#Shorts #TechTips #RARK",
+  "tags": [
+   "bluetooth",
+   "privacy",
+   "tech tips"
+  ]
+ },
+ "title": "Bluetooth when unused",
+ "label": "TURN BLUETOOTH OFF SOMETIMES"
+}

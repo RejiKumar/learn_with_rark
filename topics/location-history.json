@@ -1,0 +1,63 @@
+{
+ "id": "location-history",
+ "beats": [
+  {
+   "say": "Your phone or account may keep a timeline of places you have been.",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "You can usually find it in your account's privacy or location settings.",
+   "visual": {
+    "type": "phone",
+    "title": "Account",
+    "lines": [
+     "Location history"
+    ]
+   }
+  },
+  {
+   "say": "Look at what is saved, then decide if you want to keep it.",
+   "visual": {
+    "type": "sign",
+    "text": "You are in control",
+    "color": "#7CF2C8"
+   }
+  },
+  {
+   "say": "You can pause it, or set it to delete old history automatically.",
+   "visual": {
+    "type": "phone",
+    "title": "Privacy",
+    "lines": [],
+    "mode": "toggle",
+    "subtitle": "Location history",
+    "at": 3.4
+   }
+  },
+  {
+   "say": "Also check which apps can see your location all the time, not just while open.",
+   "visual": {
+    "type": "padlock"
+   }
+  },
+  {
+   "say": "Review your location settings today, and send this to someone who values privacy.",
+   "visual": {
+    "type": "door"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Your phone may remember everywhere you go 🗺️",
+  "description": "Location history can be reviewed, paused, or deleted in your account settings.\n\nMade with AI tools. New tech Shorts every day on RARK.\n#Shorts #TechTips #RARK",
+  "tags": [
+   "location history",
+   "privacy",
+   "tech tips"
+  ]
+ },
+ "title": "Your location history",
+ "label": "YOUR PHONE REMEMBERS WHERE"
+}
