@@ -18,5 +18,6 @@
  "padlock-icon",
  "restart-device",
  "screen-lock",
- "bluetooth-off"
+ "bluetooth-off",
+ "location-history"
 ]
