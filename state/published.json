@@ -21,5 +21,6 @@
  "bluetooth-off",
  "location-history",
  "notifications-cleanup",
- "photo-location"
+ "photo-location",
+ "recovery-email"
 ]
