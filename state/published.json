@@ -19,5 +19,6 @@
  "restart-device",
  "screen-lock",
  "bluetooth-off",
- "location-history"
+ "location-history",
+ "notifications-cleanup"
 ]
