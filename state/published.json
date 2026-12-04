@@ -20,5 +20,6 @@
  "screen-lock",
  "bluetooth-off",
  "location-history",
- "notifications-cleanup"
+ "notifications-cleanup",
+ "photo-location"
 ]
