@@ -1,0 +1,63 @@
+{
+ "id": "backup-codes",
+ "beats": [
+  {
+   "say": "Two step sign in is great, until you lose the phone that gets the codes.",
+   "visual": {
+    "type": "padlock"
+   }
+  },
+  {
+   "say": "Many services give you backup codes for exactly this moment.",
+   "visual": {
+    "type": "phone",
+    "title": "Your code",
+    "lines": [
+     "Backup codes"
+    ]
+   }
+  },
+  {
+   "say": "Each code works once and lets you in without your phone.",
+   "visual": {
+    "type": "sign",
+    "text": "Keep them safe",
+    "color": "#7CF2C8"
+   }
+  },
+  {
+   "say": "Save them in a password manager or print them and keep them somewhere safe.",
+   "visual": {
+    "type": "door"
+   }
+  },
+  {
+   "say": "Do not keep them as a photo in your phone, because you might lose that too.",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Find your backup codes today, and send this to someone who uses two step sign in.",
+   "visual": {
+    "type": "phone",
+    "title": "Security",
+    "lines": [],
+    "mode": "toggle",
+    "subtitle": "Backup codes",
+    "at": 3.4
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Save your backup codes before you need them 🗝️",
+  "description": "Backup codes let you sign in when your phone or code app is not available.\n\nMade with AI tools. New tech Shorts every day on RARK.\n#Shorts #TechTips #RARK",
+  "tags": [
+   "backup codes",
+   "two step verification",
+   "security"
+  ]
+ },
+ "title": "Save your backup codes",
+ "label": "SAVE THESE CODES NOW"
+}

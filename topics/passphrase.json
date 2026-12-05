@@ -1,0 +1,63 @@
+{
+ "id": "passphrase",
+ "beats": [
+  {
+   "say": "A long password is usually stronger than a short complicated one.",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try a passphrase: a few random words joined together.",
+   "visual": {
+    "type": "sign",
+    "text": "Long beats tricky",
+    "color": "#7CF2C8"
+   }
+  },
+  {
+   "say": "Random words are easy for you to remember and very hard for computers to guess.",
+   "visual": {
+    "type": "phone",
+    "title": "New password",
+    "lines": [
+     "Strong"
+    ]
+   }
+  },
+  {
+   "say": "Avoid song lyrics, quotes, or names, because those are easier to guess.",
+   "visual": {
+    "type": "door"
+   }
+  },
+  {
+   "say": "For accounts you rarely use, let a password manager create and remember them instead.",
+   "visual": {
+    "type": "padlock"
+   }
+  },
+  {
+   "say": "Make one passphrase today, and send this to someone who hates complicated passwords.",
+   "visual": {
+    "type": "phone",
+    "title": "Security",
+    "lines": [],
+    "mode": "toggle",
+    "subtitle": "Change password",
+    "at": 3.4
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Long passwords beat complicated ones 🧠",
+  "description": "A passphrase made of several random words is easy to remember and hard to guess.\n\nMade with AI tools. New tech Shorts every day on RARK.\n#Shorts #TechTips #RARK",
+  "tags": [
+   "passphrase",
+   "passwords",
+   "tech tips"
+  ]
+ },
+ "title": "Use a passphrase",
+ "label": "LONG BEATS COMPLICATED"
+}

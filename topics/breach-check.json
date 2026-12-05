@@ -1,0 +1,63 @@
+{
+ "id": "breach-check",
+ "beats": [
+  {
+   "say": "Has your email address ever been part of a data leak?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Companies get hacked, and lists of emails and passwords end up shared online.",
+   "visual": {
+    "type": "sign",
+    "text": "Leaks happen",
+    "color": "#7CF2C8"
+   }
+  },
+  {
+   "say": "Trusted breach checking tools and many password managers can tell you if you were affected.",
+   "visual": {
+    "type": "phone",
+    "title": "Breach check",
+    "lines": [
+     "Results"
+    ]
+   }
+  },
+  {
+   "say": "If a leaked password is one you still use, change it everywhere straight away.",
+   "visual": {
+    "type": "padlock"
+   }
+  },
+  {
+   "say": "Then make each account's password different, so one leak cannot open the rest.",
+   "visual": {
+    "type": "door"
+   }
+  },
+  {
+   "say": "Run a breach check today, and send this to someone who reuses passwords.",
+   "visual": {
+    "type": "phone",
+    "title": "Security",
+    "lines": [],
+    "mode": "toggle",
+    "subtitle": "Breach alerts",
+    "at": 3.4
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Check if your email was in a data leak 🕵️",
+  "description": "Breach checking tools show if an account was exposed so you can change passwords.\n\nMade with AI tools. New tech Shorts every day on RARK.\n#Shorts #TechTips #RARK",
+  "tags": [
+   "data breach",
+   "password safety",
+   "tech tips"
+  ]
+ },
+ "title": "Was your data leaked",
+ "label": "WAS YOUR EMAIL LEAKED"
+}

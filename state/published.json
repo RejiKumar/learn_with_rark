@@ -23,5 +23,6 @@
  "notifications-cleanup",
  "photo-location",
  "recovery-email",
- "screen-time"
+ "screen-time",
+ "backup-codes"
 ]

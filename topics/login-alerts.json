@@ -1,0 +1,63 @@
+{
+ "id": "login-alerts",
+ "beats": [
+  {
+   "say": "Would you know if someone else signed into your account?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Many services can alert you by email or app whenever a new device signs in.",
+   "visual": {
+    "type": "phone",
+    "title": "Security",
+    "lines": [],
+    "mode": "toggle",
+    "subtitle": "Sign in alerts",
+    "at": 3.4
+   }
+  },
+  {
+   "say": "You can also see a list of devices currently signed into your account.",
+   "visual": {
+    "type": "phone",
+    "title": "Devices",
+    "lines": [
+     "Signed in now"
+    ]
+   }
+  },
+  {
+   "say": "If you spot one you do not recognise, sign it out and change your password.",
+   "visual": {
+    "type": "sign",
+    "text": "Not you? Act fast",
+    "color": "#7CF2C8"
+   }
+  },
+  {
+   "say": "Then turn on two step sign in if it is not already on.",
+   "visual": {
+    "type": "padlock"
+   }
+  },
+  {
+   "say": "Check your signed in devices today, and send this to someone who shares a computer.",
+   "visual": {
+    "type": "door"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Get alerted when someone signs in 🔔",
+  "description": "Sign in alerts and device lists help you spot account access you do not recognise.\n\nMade with AI tools. New tech Shorts every day on RARK.\n#Shorts #TechTips #RARK",
+  "tags": [
+   "login alerts",
+   "account security",
+   "tech tips"
+  ]
+ },
+ "title": "Sign in alerts",
+ "label": "KNOW WHEN SOMEONE SIGNS IN"
+}

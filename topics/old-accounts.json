@@ -1,0 +1,63 @@
+{
+ "id": "old-accounts",
+ "beats": [
+  {
+   "say": "How many accounts have you made and completely forgotten about?",
+   "visual": {
+    "type": "door"
+   }
+  },
+  {
+   "say": "Old shopping, gaming, and forum accounts may still hold your details.",
+   "visual": {
+    "type": "sign",
+    "text": "Still holding your data",
+    "color": "#7CF2C8"
+   }
+  },
+  {
+   "say": "If one gets broken into, you might never notice because you never log in.",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Search your email for words like welcome or confirm your account to find them.",
+   "visual": {
+    "type": "phone",
+    "title": "Email",
+    "lines": [
+     "Welcome to"
+    ]
+   }
+  },
+  {
+   "say": "Delete the ones you no longer need, or at least change their passwords.",
+   "visual": {
+    "type": "padlock"
+   }
+  },
+  {
+   "say": "Close one forgotten account today, and send this to someone who signs up for everything.",
+   "visual": {
+    "type": "phone",
+    "title": "Account",
+    "lines": [],
+    "mode": "toggle",
+    "subtitle": "Delete account",
+    "at": 3.4
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Close the accounts you forgot about 🗑️",
+  "description": "Unused accounts still hold your data and can be broken into without you noticing.\n\nMade with AI tools. New tech Shorts every day on RARK.\n#Shorts #TechTips #RARK",
+  "tags": [
+   "old accounts",
+   "privacy",
+   "security"
+  ]
+ },
+ "title": "Close old accounts",
+ "label": "FORGOTTEN ACCOUNTS ARE RISKY"
+}
