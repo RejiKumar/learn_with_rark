@@ -25,5 +25,6 @@
  "recovery-email",
  "screen-time",
  "backup-codes",
- "breach-check"
+ "breach-check",
+ "login-alerts"
 ]
