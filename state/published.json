@@ -27,5 +27,6 @@
  "backup-codes",
  "breach-check",
  "login-alerts",
- "old-accounts"
+ "old-accounts",
+ "passphrase"
 ]
