@@ -28,5 +28,6 @@
  "breach-check",
  "login-alerts",
  "old-accounts",
- "passphrase"
+ "passphrase",
+ "password-reuse"
 ]
