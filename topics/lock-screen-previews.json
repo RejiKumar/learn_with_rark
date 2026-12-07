@@ -1,0 +1,63 @@
+{
+ "id": "lock-screen-previews",
+ "beats": [
+  {
+   "say": "Anyone near your locked phone can read your message previews.",
+   "visual": {
+    "type": "phone",
+    "title": "Lock screen",
+    "lines": [
+     "Your code is"
+    ]
+   }
+  },
+  {
+   "say": "That can include sign in codes sent by text.",
+   "visual": {
+    "type": "sign",
+    "text": "Codes on display",
+    "color": "#7CF2C8"
+   }
+  },
+  {
+   "say": "You can set previews to show only when your phone is unlocked.",
+   "visual": {
+    "type": "phone",
+    "title": "Notifications",
+    "lines": [],
+    "mode": "toggle",
+    "subtitle": "Show previews",
+    "at": 3.4
+   }
+  },
+  {
+   "say": "You still see that something arrived, but not what it says.",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "This matters most for banking, email, and messaging apps.",
+   "visual": {
+    "type": "padlock"
+   }
+  },
+  {
+   "say": "Change your preview setting today, and send this to someone who leaves their phone face up.",
+   "visual": {
+    "type": "door"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Hide your messages on the lock screen 👀",
+  "description": "Hiding notification previews keeps codes and messages private when your phone is locked.\n\nMade with AI tools. New tech Shorts every day on RARK.\n#Shorts #TechTips #RARK",
+  "tags": [
+   "lock screen",
+   "privacy",
+   "tech tips"
+  ]
+ },
+ "title": "Hide message previews",
+ "label": "YOUR LOCK SCREEN TALKS"
+}

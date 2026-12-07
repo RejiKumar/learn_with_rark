@@ -1,0 +1,63 @@
+{
+ "id": "webcam-cover",
+ "beats": [
+  {
+   "say": "A tiny cover on your laptop camera is a simple privacy habit.",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "It costs almost nothing and you always know the camera sees nothing.",
+   "visual": {
+    "type": "sign",
+    "text": "Peace of mind",
+    "color": "#7CF2C8"
+   }
+  },
+  {
+   "say": "Also check which apps are allowed to use your camera and microphone.",
+   "visual": {
+    "type": "phone",
+    "title": "Permissions",
+    "lines": [
+     "Camera"
+    ]
+   }
+  },
+  {
+   "say": "Remove access for apps that do not need it.",
+   "visual": {
+    "type": "phone",
+    "title": "Privacy",
+    "lines": [],
+    "mode": "toggle",
+    "subtitle": "Camera access",
+    "at": 3.4
+   }
+  },
+  {
+   "say": "Most computers show a light or icon when the camera is on, so notice it.",
+   "visual": {
+    "type": "padlock"
+   }
+  },
+  {
+   "say": "Check your camera permissions today, and send this to someone who works from home.",
+   "visual": {
+    "type": "door"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Simple webcam habits for privacy 📷",
+  "description": "A cover and a check of camera permissions keep your webcam under your control.\n\nMade with AI tools. New tech Shorts every day on RARK.\n#Shorts #TechTips #RARK",
+  "tags": [
+   "webcam",
+   "privacy",
+   "tech tips"
+  ]
+ },
+ "title": "Cover your webcam",
+ "label": "A SIMPLE WEBCAM HABIT"
+}

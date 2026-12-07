@@ -1,0 +1,63 @@
+{
+ "id": "security-questions",
+ "beats": [
+  {
+   "say": "What was the name of your first pet? Someone might already know.",
+   "visual": {
+    "type": "door"
+   }
+  },
+  {
+   "say": "Answers to security questions are often on social media or easy to guess.",
+   "visual": {
+    "type": "sign",
+    "text": "Easy to find",
+    "color": "#7CF2C8"
+   }
+  },
+  {
+   "say": "Instead, give a made up answer that only you know.",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Store those answers in your password manager so you never forget them.",
+   "visual": {
+    "type": "padlock"
+   }
+  },
+  {
+   "say": "Treat them like extra passwords, not like facts about your life.",
+   "visual": {
+    "type": "phone",
+    "title": "Account",
+    "lines": [
+     "Security question"
+    ]
+   }
+  },
+  {
+   "say": "Update one security answer today, and send this to someone who posts a lot online.",
+   "visual": {
+    "type": "phone",
+    "title": "Security",
+    "lines": [],
+    "mode": "toggle",
+    "subtitle": "Update answers",
+    "at": 3.4
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Your security questions are too easy 🤔",
+  "description": "Real answers to security questions can often be found online, so use made up ones.\n\nMade with AI tools. New tech Shorts every day on RARK.\n#Shorts #TechTips #RARK",
+  "tags": [
+   "security questions",
+   "account safety",
+   "tech tips"
+  ]
+ },
+ "title": "Security questions",
+ "label": "DO NOT ANSWER HONESTLY"
+}

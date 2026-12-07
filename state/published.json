@@ -29,5 +29,6 @@
  "login-alerts",
  "old-accounts",
  "passphrase",
- "password-reuse"
+ "password-reuse",
+ "lock-screen-previews"
 ]

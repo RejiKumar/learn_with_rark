@@ -1,0 +1,63 @@
+{
+ "id": "voice-assistant",
+ "beats": [
+  {
+   "say": "Your voice assistant listens for its wake word, and sometimes mishears.",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Many keep recordings of what you said, linked to your account.",
+   "visual": {
+    "type": "phone",
+    "title": "Assistant",
+    "lines": [
+     "Voice history"
+    ]
+   }
+  },
+  {
+   "say": "Open the assistant's app and look for voice history or privacy settings.",
+   "visual": {
+    "type": "sign",
+    "text": "You can delete",
+    "color": "#7CF2C8"
+   }
+  },
+  {
+   "say": "You can usually delete recordings and stop new ones being saved.",
+   "visual": {
+    "type": "phone",
+    "title": "Privacy",
+    "lines": [],
+    "mode": "toggle",
+    "subtitle": "Save recordings",
+    "at": 3.4
+   }
+  },
+  {
+   "say": "Most smart speakers also have a button that turns the microphone off.",
+   "visual": {
+    "type": "padlock"
+   }
+  },
+  {
+   "say": "Review your voice history today, and send this to someone with a smart speaker.",
+   "visual": {
+    "type": "door"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Check your voice assistant settings 🎙️",
+  "description": "Voice assistants may save recordings, and you can review or delete them.\n\nMade with AI tools. New tech Shorts every day on RARK.\n#Shorts #TechTips #RARK",
+  "tags": [
+   "voice assistant",
+   "privacy",
+   "smart speaker"
+  ]
+ },
+ "title": "Voice assistant privacy",
+ "label": "YOUR SPEAKER IS LISTENING"
+}

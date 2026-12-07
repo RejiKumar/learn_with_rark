@@ -1,0 +1,63 @@
+{
+ "id": "smart-tv",
+ "beats": [
+  {
+   "say": "Your smart TV may be learning a lot about what you watch.",
+   "visual": {
+    "type": "door"
+   }
+  },
+  {
+   "say": "Many TVs collect viewing information to show you ads and suggestions.",
+   "visual": {
+    "type": "sign",
+    "text": "Viewing data",
+    "color": "#7CF2C8"
+   }
+  },
+  {
+   "say": "Look in the TV's privacy or advertising settings for viewing information options.",
+   "visual": {
+    "type": "phone",
+    "title": "TV settings",
+    "lines": [
+     "Privacy"
+    ]
+   }
+  },
+  {
+   "say": "You can often switch it off without losing any shows.",
+   "visual": {
+    "type": "phone",
+    "title": "Privacy",
+    "lines": [],
+    "mode": "toggle",
+    "subtitle": "Viewing data",
+    "at": 3.4
+   }
+  },
+  {
+   "say": "Keep the TV updated too, just like your phone.",
+   "visual": {
+    "type": "padlock"
+   }
+  },
+  {
+   "say": "Check your TV privacy settings tonight, and send this to someone who just bought a new TV.",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Your smart TV may be tracking what you watch 📺",
+  "description": "Many smart TVs collect viewing data, and settings let you limit it.\n\nMade with AI tools. New tech Shorts every day on RARK.\n#Shorts #TechTips #RARK",
+  "tags": [
+   "smart TV",
+   "privacy",
+   "tech tips"
+  ]
+ },
+ "title": "Smart TV privacy",
+ "label": "YOUR TV IS WATCHING TOO"
+}

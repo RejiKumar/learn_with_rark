@@ -1,0 +1,63 @@
+{
+ "id": "public-charging",
+ "beats": [
+  {
+   "say": "That free USB charging port at the station is very handy.",
+   "visual": {
+    "type": "door"
+   }
+  },
+  {
+   "say": "A safer habit is to use your own charger plugged into a wall socket.",
+   "visual": {
+    "type": "sign",
+    "text": "Bring your own",
+    "color": "#7CF2C8"
+   }
+  },
+  {
+   "say": "USB cables can carry data as well as power, so the port matters.",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "If your phone asks to trust a device while charging, say no.",
+   "visual": {
+    "type": "phone",
+    "title": "Phone",
+    "lines": [
+     "Trust this device?"
+    ]
+   }
+  },
+  {
+   "say": "A small power bank is another easy way to stay charged on the go.",
+   "visual": {
+    "type": "padlock"
+   }
+  },
+  {
+   "say": "Pack your own charger today, and send this to someone who travels often.",
+   "visual": {
+    "type": "phone",
+    "title": "Settings",
+    "lines": [],
+    "mode": "toggle",
+    "subtitle": "Charging only",
+    "at": 3.4
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Be careful charging at public USB ports 🔌",
+  "description": "Using your own charger and a wall socket is a safer habit when travelling.\n\nMade with AI tools. New tech Shorts every day on RARK.\n#Shorts #TechTips #RARK",
+  "tags": [
+   "public charging",
+   "travel tips",
+   "phone safety"
+  ]
+ },
+ "title": "Public charging ports",
+ "label": "CAREFUL WITH PUBLIC USB"
+}
