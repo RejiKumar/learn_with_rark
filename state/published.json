@@ -31,5 +31,6 @@
  "passphrase",
  "password-reuse",
  "lock-screen-previews",
- "public-charging"
+ "public-charging",
+ "security-questions"
 ]
