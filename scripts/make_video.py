@@ -67,7 +67,13 @@ def main(topic_path, out):
     else:
         sys.exit(f"could not fit the voice into 31-39 s (last {d:.1f}s). Edit the script.")
 
-    run([sys.executable, os.path.join(SK, "viral-voice", "finish.py"), out], stdin=subprocess.DEVNULL)
+    # Real stock footage when PEXELS_API_KEY is set and clips are found; otherwise the 3D scenes.
+    fv = subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "footage_video.py"), topic_path, out], env=ENV, stdin=subprocess.DEVNULL)
+    if fv.returncode == 0 and os.path.exists(os.path.join(out, "video.mp4")):
+        run([sys.executable, os.path.join(SK, "viral-voice", "finish.py"), out, "--no-render"], stdin=subprocess.DEVNULL)
+    else:
+        print("footage not available; using the 3D scenes", flush=True)
+        run([sys.executable, os.path.join(SK, "viral-voice", "finish.py"), out], stdin=subprocess.DEVNULL)
     final = os.path.join(out, "final.mp4")
     d = duration(final)
     if not 30 <= d <= 40:
