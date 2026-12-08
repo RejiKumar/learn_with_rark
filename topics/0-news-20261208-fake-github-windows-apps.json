@@ -1,0 +1,74 @@
+{
+ "id": "0-news-20261208-fake-github-windows-apps",
+ "title": "Fake Windows Apps",
+ "label": "THAT FREE APP MAY BE FAKE",
+ "item": 26,
+ "beats": [
+  {
+   "say": "That free Windows app you found on GitHub might be fake.",
+   "headline": "FAKE APPS",
+   "footage": "hands typing laptop",
+   "visual": {
+    "type": "phone",
+    "title": "FAKE APPS"
+   }
+  },
+  {
+   "say": "Hackers have filled GitHub with hundreds of fake pages posing as popular Windows apps.",
+   "headline": "HUNDREDS OF FAKES",
+   "footage": "laptop on desk",
+   "visual": {
+    "type": "phone",
+    "title": "HUNDREDS OF FAKES"
+   }
+  },
+  {
+   "say": "They aim to spread infostealers, programs that quietly steal information from your computer.",
+   "headline": "INFOSTEALERS",
+   "footage": "padlock close up",
+   "visual": {
+    "type": "phone",
+    "title": "INFOSTEALERS"
+   }
+  },
+  {
+   "say": "Reports link it to ClickFix attacks, so be careful if a page asks you to follow odd steps.",
+   "headline": "CLICKFIX ATTACKS",
+   "footage": "person reading computer screen",
+   "visual": {
+    "type": "phone",
+    "title": "CLICKFIX ATTACKS"
+   }
+  },
+  {
+   "say": "Simple fix: download apps only from the maker's official website or an official store.",
+   "headline": "USE OFFICIAL SITES",
+   "footage": "hands using phone",
+   "visual": {
+    "type": "phone",
+    "title": "USE OFFICIAL SITES"
+   }
+  },
+  {
+   "say": "Check where your last download came from today, and send this to someone who installs free software.",
+   "headline": "CHECK TODAY",
+   "footage": "city street night",
+   "visual": {
+    "type": "phone",
+    "title": "CHECK TODAY"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Fake Windows apps are flooding GitHub 💻",
+  "description": "Hackers are reportedly posting hundreds of fake GitHub pages that pose as popular Windows apps to spread infostealer malware. Download software only from official sources.\n\nSource: BleepingComputer - https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/\nMade with AI tools. Stock footage: Pexels.\n#Shorts #TechNews #RARK",
+  "tags": [
+   "Windows",
+   "GitHub",
+   "malware",
+   "cybersecurity",
+   "tech news"
+  ]
+ },
+ "source": "BleepingComputer"
+}
