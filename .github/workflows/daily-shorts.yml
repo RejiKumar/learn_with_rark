@@ -45,6 +45,12 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python scripts/generate_topics.py --min 6 --count 6
 
+      - name: Fresh tech-news topic (needs ANTHROPIC_API_KEY; skipped when absent)
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python scripts/news_topics.py
+
       - name: Pick the next topic
         id: pick
         run: |
@@ -59,6 +65,7 @@ jobs:
           ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
           GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
           GOOGLE_TTS_VOICE: ${{ vars.GOOGLE_TTS_VOICE }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: python scripts/make_video.py "${{ steps.pick.outputs.topic }}" "out/${{ steps.pick.outputs.id }}"
 
       - name: Keep the video for 30 days
@@ -99,7 +106,7 @@ jobs:
           PY
           git config user.name "rark-bot"
           git config user.email "rark-bot@users.noreply.github.com"
-          git add state/published.json topics
+          git add state topics
           git commit -m "Published ${{ steps.pick.outputs.id }}"
           for i in 1 2 3 4 5; do
             git pull --rebase origin main && git push && exit 0
