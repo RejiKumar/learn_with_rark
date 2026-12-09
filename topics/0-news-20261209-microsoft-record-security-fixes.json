@@ -1,0 +1,74 @@
+{
+ "id": "0-news-20261209-microsoft-record-security-fixes",
+ "title": "Record Windows Fixes",
+ "label": "UPDATE YOUR PC TODAY",
+ "item": 30,
+ "beats": [
+  {
+   "say": "Microsoft just fixed a record number of security problems. Is your computer updated?",
+   "headline": "RECORD FIXES",
+   "footage": "laptop on desk",
+   "visual": {
+    "type": "phone",
+    "title": "RECORD FIXES"
+   }
+  },
+  {
+   "say": "Microsoft closed out the year with fixes for a record 1,329 security flaws.",
+   "headline": "1,329 FLAWS FIXED",
+   "footage": "hands typing laptop",
+   "visual": {
+    "type": "phone",
+    "title": "1,329 FLAWS FIXED"
+   }
+  },
+  {
+   "say": "Most are in Windows, with 811 fixed. Another 220 are in Office.",
+   "headline": "WINDOWS AND OFFICE",
+   "footage": "office computer screen",
+   "visual": {
+    "type": "phone",
+    "title": "WINDOWS AND OFFICE"
+   }
+  },
+  {
+   "say": "Two flaws were already public when the fixes came out, and reports say hackers are using them.",
+   "headline": "TWO ALREADY PUBLIC",
+   "footage": "city street night",
+   "visual": {
+    "type": "phone",
+    "title": "TWO ALREADY PUBLIC"
+   }
+  },
+  {
+   "say": "For you, it means a waiting update is not something to ignore. Open Settings, then Windows Update, and install it.",
+   "headline": "INSTALL THE UPDATE",
+   "footage": "hand using mouse",
+   "visual": {
+    "type": "phone",
+    "title": "INSTALL THE UPDATE"
+   }
+  },
+  {
+   "say": "Do it today, then send this video to someone who keeps clicking later.",
+   "headline": "DO IT TODAY",
+   "footage": "person holding phone",
+   "visual": {
+    "type": "phone",
+    "title": "DO IT TODAY"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Microsoft's record security fix: update now 🔒",
+  "description": "Microsoft has released fixes for a record 1,329 security flaws, including many in Windows and Office. Here is the one simple thing to do today.\n\nSource: The Hacker News - https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html\nMade with AI tools. Stock footage: Pexels.\n#Shorts #TechNews #RARK",
+  "tags": [
+   "Windows update",
+   "Microsoft",
+   "cybersecurity",
+   "tech news",
+   "Office"
+  ]
+ },
+ "source": "The Hacker News"
+}
