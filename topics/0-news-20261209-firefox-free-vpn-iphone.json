@@ -1,0 +1,74 @@
+{
+ "id": "0-news-20261209-firefox-free-vpn-iphone",
+ "title": "Firefox Free VPN",
+ "label": "FREE VPN ON YOUR IPHONE",
+ "item": 26,
+ "beats": [
+  {
+   "say": "Firefox on iPhone now has a free VPN, and you don't need an account.",
+   "headline": "FREE VPN",
+   "footage": "hands holding smartphone",
+   "visual": {
+    "type": "phone",
+    "title": "FREE VPN"
+   }
+  },
+  {
+   "say": "Mozilla says it's rolling out a built-in VPN to Firefox users on iOS.",
+   "headline": "BUILT INTO FIREFOX",
+   "footage": "person browsing phone sofa",
+   "visual": {
+    "type": "phone",
+    "title": "BUILT INTO FIREFOX"
+   }
+  },
+  {
+   "say": "You get 5 gigabytes of free VPN browsing every month, with no sign-up needed.",
+   "headline": "5GB FREE MONTHLY",
+   "footage": "laptop on desk closeup",
+   "visual": {
+    "type": "phone",
+    "title": "5GB FREE MONTHLY"
+   }
+  },
+  {
+   "say": "A VPN helps keep your browsing more private, which is handy on public Wi-Fi.",
+   "headline": "MORE PRIVATE BROWSING",
+   "footage": "cafe customer using phone",
+   "visual": {
+    "type": "phone",
+    "title": "MORE PRIVATE BROWSING"
+   }
+  },
+  {
+   "say": "It is rolling out, so it may not have reached everyone yet.",
+   "headline": "ROLLING OUT NOW",
+   "footage": "city street at night",
+   "visual": {
+    "type": "phone",
+    "title": "ROLLING OUT NOW"
+   }
+  },
+  {
+   "say": "Open Firefox on your iPhone today and look for it. Then send this video to a friend.",
+   "headline": "CHECK TODAY",
+   "footage": "thumb scrolling phone screen",
+   "visual": {
+    "type": "phone",
+    "title": "CHECK TODAY"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Firefox gives iPhone users a free VPN 🔒",
+  "description": "Mozilla says it is rolling out a free built-in VPN to Firefox on iOS, with 5GB of browsing per month and no account needed. Here is what it means for you.\n\nSource: 9to5Mac - https://9to5mac.com/2026/12/08/firefox-expands-its-free-built-in-vpn-to-ios-no-account-required/\nMade with AI tools. Stock footage: Pexels.\n#Shorts #TechNews #RARK",
+  "tags": [
+   "Firefox",
+   "VPN",
+   "iPhone",
+   "online privacy",
+   "tech news"
+  ]
+ },
+ "source": "9to5Mac"
+}
