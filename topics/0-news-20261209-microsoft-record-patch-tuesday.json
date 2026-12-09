@@ -1,0 +1,74 @@
+{
+ "id": "0-news-20261209-microsoft-record-patch-tuesday",
+ "title": "Record Windows Update",
+ "label": "UPDATE YOUR PC TODAY",
+ "item": 39,
+ "beats": [
+  {
+   "say": "Microsoft just fixed a record 1,541 security flaws. Have you updated?",
+   "headline": "RECORD 1,541 FIXES",
+   "footage": "laptop on desk",
+   "visual": {
+    "type": "phone",
+    "title": "RECORD 1,541 FIXES"
+   }
+  },
+  {
+   "say": "This month's Patch Tuesday update is a record breaker, covering weaknesses in Microsoft software that attackers could try to use.",
+   "headline": "PATCH TUESDAY",
+   "footage": "typing on keyboard",
+   "visual": {
+    "type": "phone",
+    "title": "PATCH TUESDAY"
+   }
+  },
+  {
+   "say": "Some of these flaws were already being used in attacks before the fixes arrived.",
+   "headline": "USED IN ATTACKS",
+   "footage": "city street night",
+   "visual": {
+    "type": "phone",
+    "title": "USED IN ATTACKS"
+   }
+  },
+  {
+   "say": "That matters because an update you keep postponing can leave the door open on your computer.",
+   "headline": "DON'T WAIT",
+   "footage": "padlock close up",
+   "visual": {
+    "type": "phone",
+    "title": "DON'T WAIT"
+   }
+  },
+  {
+   "say": "Open your Windows settings, find Windows Update, and let it check for new updates.",
+   "headline": "WINDOWS UPDATE",
+   "footage": "hands using laptop",
+   "visual": {
+    "type": "phone",
+    "title": "WINDOWS UPDATE"
+   }
+  },
+  {
+   "say": "Do it today, restart when asked, and send this video to someone who always clicks remind me later.",
+   "headline": "DO IT TODAY",
+   "footage": "hands holding phone",
+   "visual": {
+    "type": "phone",
+    "title": "DO IT TODAY"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Windows Just Got a Record 1,541 Fixes 🔒",
+  "description": "Microsoft's December Patch Tuesday fixed a record 1,541 security flaws, and some were already used in attacks. Open Windows Update today and install the latest updates.\n\nSource: BleepingComputer - https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/\nMade with AI tools. Stock footage: Pexels.\n#Shorts #TechNews #RARK",
+  "tags": [
+   "Windows update",
+   "Patch Tuesday",
+   "Microsoft",
+   "cybersecurity",
+   "tech news"
+  ]
+ },
+ "source": "BleepingComputer"
+}
