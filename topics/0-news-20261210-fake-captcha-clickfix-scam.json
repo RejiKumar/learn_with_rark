@@ -1,0 +1,74 @@
+{
+ "id": "0-news-20261210-fake-captcha-clickfix-scam",
+ "title": "Fake CAPTCHA Scam",
+ "label": "THIS FAKE CHECK IS A TRAP",
+ "item": 16,
+ "beats": [
+  {
+   "say": "A fake \"I'm not a robot\" check can trick you into infecting your PC.",
+   "headline": "FAKE ROBOT CHECK",
+   "footage": "hands typing laptop",
+   "visual": {
+    "type": "phone",
+    "title": "FAKE ROBOT CHECK"
+   }
+  },
+  {
+   "say": "Microsoft details a scam called ClickFix. It shows a fake CAPTCHA, the test that checks you're human.",
+   "headline": "CLICKFIX SCAM",
+   "footage": "person browsing website",
+   "visual": {
+    "type": "phone",
+    "title": "CLICKFIX SCAM"
+   }
+  },
+  {
+   "say": "It tells you to paste a command into the Windows Run box. That's the trap.",
+   "headline": "DON'T PASTE IT",
+   "footage": "computer keyboard closeup",
+   "visual": {
+    "type": "phone",
+    "title": "DON'T PASTE IT"
+   }
+  },
+  {
+   "say": "Microsoft says it targeted cryptocurrency users, aiming to install a malicious browser extension.",
+   "headline": "HARMFUL EXTENSION",
+   "footage": "laptop on desk",
+   "visual": {
+    "type": "phone",
+    "title": "HARMFUL EXTENSION"
+   }
+  },
+  {
+   "say": "A real check never needs you to paste commands. If a page asks, close it.",
+   "headline": "JUST CLOSE IT",
+   "footage": "closing laptop lid",
+   "visual": {
+    "type": "phone",
+    "title": "JUST CLOSE IT"
+   }
+  },
+  {
+   "say": "Today, remember: never paste what a website gives you. Send this to someone who clicks fast.",
+   "headline": "SHARE THIS",
+   "footage": "hands using phone",
+   "visual": {
+    "type": "phone",
+    "title": "SHARE THIS"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Fake \"I'm not a robot\" boxes are a trap 🤖",
+  "description": "Microsoft has detailed a scam called ClickFix that uses a fake CAPTCHA to trick people into pasting a command into Windows. Never paste commands a website gives you.\n\nSource: The Hacker News - https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html\nMade with AI tools. Stock footage: Pexels.\n#Shorts #TechNews #RARK",
+  "tags": [
+   "ClickFix",
+   "cybersecurity",
+   "scam alert",
+   "Windows",
+   "tech tips"
+  ]
+ },
+ "source": "The Hacker News"
+}
