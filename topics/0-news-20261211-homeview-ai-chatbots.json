@@ -1,0 +1,74 @@
+{
+ "id": "0-news-20261211-homeview-ai-chatbots",
+ "title": "HomeView Talks AI",
+ "label": "YOUR SMART DISPLAY GOT SMARTER",
+ "item": 35,
+ "beats": [
+  {
+   "say": "Your Apple smart display can now chat with ChatGPT, Gemini and Claude.",
+   "headline": "CHAT WITH AI",
+   "footage": "smart display kitchen counter",
+   "visual": {
+    "type": "phone",
+    "title": "CHAT WITH AI"
+   }
+  },
+  {
+   "say": "Apple's HomeView just got its first big software update, called version 27.3.",
+   "headline": "FIRST BIG UPDATE",
+   "footage": "hands tapping tablet screen",
+   "visual": {
+    "type": "phone",
+    "title": "FIRST BIG UPDATE"
+   }
+  },
+  {
+   "say": "It lets you talk out loud with third-party AI chatbots, right from the display.",
+   "headline": "TALK OUT LOUD",
+   "footage": "person speaking in living room",
+   "visual": {
+    "type": "phone",
+    "title": "TALK OUT LOUD"
+   }
+  },
+  {
+   "say": "Supported voice chat apps show up on HomeView automatically once they are connected.",
+   "headline": "APPS APPEAR AUTOMATICALLY",
+   "footage": "hands using phone settings",
+   "visual": {
+    "type": "phone",
+    "title": "APPS APPEAR AUTOMATICALLY"
+   }
+  },
+  {
+   "say": "That means you can ask questions without picking up your phone.",
+   "headline": "NO PHONE NEEDED",
+   "footage": "family at home evening",
+   "visual": {
+    "type": "phone",
+    "title": "NO PHONE NEEDED"
+   }
+  },
+  {
+   "say": "If you own a HomeView, update it today, check your connected apps, and send this video to someone who has one.",
+   "headline": "UPDATE TODAY",
+   "footage": "laptop on desk home",
+   "visual": {
+    "type": "phone",
+    "title": "UPDATE TODAY"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Your Apple Smart Display Can Now Chat With AI 🤖",
+  "description": "Apple's HomeView update 27.3 lets you talk with third-party AI chatbots like ChatGPT, Gemini and Claude. If you own one, update it and check your connected apps.\n\nSource: The Verge - https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants\nMade with AI tools. Stock footage: Pexels.\n#Shorts #TechNews #RARK",
+  "tags": [
+   "HomeView",
+   "Apple",
+   "ChatGPT",
+   "tech news",
+   "smart home"
+  ]
+ },
+ "source": "The Verge"
+}
