@@ -1,0 +1,74 @@
+{
+ "id": "0-news-20261211-rocket-money-ftc-settlement",
+ "title": "Cancel Subscriptions Today",
+ "label": "CANCELLING SHOULDN'T BE HARD",
+ "item": 21,
+ "beats": [
+  {
+   "say": "Cancelling a subscription should not take fifteen screens.",
+   "headline": "15 SCREENS?",
+   "footage": "frustrated person phone",
+   "visual": {
+    "type": "phone",
+    "title": "15 SCREENS?"
+   }
+  },
+  {
+   "say": "Rocket Money, an app that helps people cancel subscriptions, will pay 27.5 million dollars to settle FTC claims.",
+   "headline": "$27.5M SETTLEMENT",
+   "footage": "hands scrolling smartphone",
+   "visual": {
+    "type": "phone",
+    "title": "$27.5M SETTLEMENT"
+   }
+  },
+  {
+   "say": "The claim: cancelling Rocket Money itself could take as many as fifteen screens.",
+   "headline": "HARD TO CANCEL",
+   "footage": "laptop on desk",
+   "visual": {
+    "type": "phone",
+    "title": "HARD TO CANCEL"
+   }
+  },
+  {
+   "say": "Some services make signing up easy and leaving slow, so unused subscriptions can quietly keep charging you.",
+   "headline": "QUIET CHARGES",
+   "footage": "paying online credit card",
+   "visual": {
+    "type": "phone",
+    "title": "QUIET CHARGES"
+   }
+  },
+  {
+   "say": "Simple fix: open your phone's subscription settings, look at what you pay for, and cancel what you don't use.",
+   "headline": "CHECK YOUR LIST",
+   "footage": "thumb tapping phone settings",
+   "visual": {
+    "type": "phone",
+    "title": "CHECK YOUR LIST"
+   }
+  },
+  {
+   "say": "Do it today, it takes minutes. Then send this video to someone who forgets what they've signed up for.",
+   "headline": "DO IT TODAY",
+   "footage": "person relaxing with phone",
+   "visual": {
+    "type": "phone",
+    "title": "DO IT TODAY"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Cancelling shouldn't take 15 screens 📱",
+  "description": "Rocket Money is paying $27.5M to settle FTC claims over how hard it was to cancel. Check your phone's subscription settings today and cancel what you don't use.\n\nSource: TechCrunch - https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/\nMade with AI tools. Stock footage: Pexels.\n#Shorts #TechNews #RARK",
+  "tags": [
+   "subscriptions",
+   "tech news",
+   "FTC",
+   "Rocket Money",
+   "phone tips"
+  ]
+ },
+ "source": "TechCrunch"
+}
