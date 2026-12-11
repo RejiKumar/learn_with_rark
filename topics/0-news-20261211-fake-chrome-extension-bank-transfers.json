@@ -1,0 +1,74 @@
+{
+ "id": "0-news-20261211-fake-chrome-extension-bank-transfers",
+ "title": "Bank Transfer Hijack",
+ "label": "YOUR BANK TRANSFER, HIJACKED",
+ "item": 19,
+ "beats": [
+  {
+   "say": "A fake Chrome extension can quietly change who gets your bank transfer.",
+   "headline": "FAKE EXTENSION",
+   "footage": "hands using laptop",
+   "visual": {
+    "type": "phone",
+    "title": "FAKE EXTENSION"
+   }
+  },
+  {
+   "say": "Security firm Cleafy says attackers are using a malicious extension called WalletLink.",
+   "headline": "CALLED WALLETLINK",
+   "footage": "padlock on keyboard",
+   "visual": {
+    "type": "phone",
+    "title": "CALLED WALLETLINK"
+   }
+  },
+  {
+   "say": "It runs inside the browser on a Windows computer, and changes the recipient of a transfer you make yourself.",
+   "headline": "CHANGES THE RECIPIENT",
+   "footage": "laptop on desk",
+   "visual": {
+    "type": "phone",
+    "title": "CHANGES THE RECIPIENT"
+   }
+  },
+  {
+   "say": "Sometimes it changes the amount too, so the payment you start is not the one that goes through.",
+   "headline": "AMOUNT CAN CHANGE",
+   "footage": "person typing at night",
+   "visual": {
+    "type": "phone",
+    "title": "AMOUNT CAN CHANGE"
+   }
+  },
+  {
+   "say": "Open your Chrome extensions list and remove anything you don't recognise. Before confirming any transfer, check the name and amount carefully.",
+   "headline": "REMOVE UNKNOWN ONES",
+   "footage": "hands using phone",
+   "visual": {
+    "type": "phone",
+    "title": "REMOVE UNKNOWN ONES"
+   }
+  },
+  {
+   "say": "Do that check today, and send this video to someone who banks online.",
+   "headline": "CHECK TODAY",
+   "footage": "city street night",
+   "visual": {
+    "type": "phone",
+    "title": "CHECK TODAY"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Fake Chrome extension can reroute your money 🔒",
+  "description": "Security firm Cleafy says a malicious Chrome extension called WalletLink can change the recipient of bank transfers made on Windows computers. Check your extensions today and remove any you don't recognise.\n\nSource: The Hacker News - https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html\nMade with AI tools. Stock footage: Pexels.\n#Shorts #TechNews #RARK",
+  "tags": [
+   "Chrome",
+   "online banking",
+   "scam",
+   "cybersecurity",
+   "tech news"
+  ]
+ },
+ "source": "The Hacker News"
+}
