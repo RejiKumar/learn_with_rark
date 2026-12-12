@@ -1,0 +1,74 @@
+{
+ "id": "0-news-20261212-ryanair-payment-breach",
+ "title": "Ryanair Data Breach",
+ "label": "FLEW WITH RYANAIR? READ THIS",
+ "item": 14,
+ "beats": [
+  {
+   "say": "Flew with Ryanair? Your personal details may have been exposed.",
+   "headline": "RYANAIR BREACH",
+   "footage": "airport departure hall",
+   "visual": {
+    "type": "phone",
+    "title": "RYANAIR BREACH"
+   }
+  },
+  {
+   "say": "The airline says a payment provider called APEXX had a data breach.",
+   "headline": "PAYMENT PROVIDER HIT",
+   "footage": "hand paying online laptop",
+   "visual": {
+    "type": "phone",
+    "title": "PAYMENT PROVIDER HIT"
+   }
+  },
+  {
+   "say": "About 500,000 passengers were affected, and the exposed data was personal information.",
+   "headline": "500,000 PASSENGERS",
+   "footage": "crowd walking airport terminal",
+   "visual": {
+    "type": "phone",
+    "title": "500,000 PASSENGERS"
+   }
+  },
+  {
+   "say": "It happened at an outside company that handles payments for the airline.",
+   "headline": "THIRD-PARTY COMPANY",
+   "footage": "server room cables",
+   "visual": {
+    "type": "phone",
+    "title": "THIRD-PARTY COMPANY"
+   }
+  },
+  {
+   "say": "After leaks like this, scammers often send fake emails or texts. Be careful with surprise messages about bookings or refunds.",
+   "headline": "WATCH FOR FAKE MESSAGES",
+   "footage": "hands typing phone notification",
+   "visual": {
+    "type": "phone",
+    "title": "WATCH FOR FAKE MESSAGES"
+   }
+  },
+  {
+   "say": "Don't tap links in them. Open the official app or website yourself. Do that today, and send this to someone who flies.",
+   "headline": "OPEN THE OFFICIAL APP",
+   "footage": "person using phone at home",
+   "visual": {
+    "type": "phone",
+    "title": "OPEN THE OFFICIAL APP"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Ryanair data breach: what to do now ✈️",
+  "description": "Ryanair says a breach at its payment provider APEXX exposed the personal information of about 500,000 passengers. Be careful with unexpected emails or texts about bookings or refunds, and use the official app or website instead.\n\nSource: BleepingComputer - https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/\nMade with AI tools. Stock footage: Pexels.\n#Shorts #TechNews #RARK",
+  "tags": [
+   "Ryanair",
+   "data breach",
+   "scam warning",
+   "online safety",
+   "tech news"
+  ]
+ },
+ "source": "BleepingComputer"
+}
