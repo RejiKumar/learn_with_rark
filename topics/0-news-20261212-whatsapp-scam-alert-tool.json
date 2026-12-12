@@ -1,0 +1,73 @@
+{
+ "id": "0-news-20261212-whatsapp-scam-alert-tool",
+ "title": "WhatsApp Scam Alerts",
+ "label": "WHATSAPP SPOTS SCAMS NOW",
+ "item": 11,
+ "beats": [
+  {
+   "say": "WhatsApp is launching a tool that helps spot scam messages.",
+   "headline": "WHATSAPP SCAM TOOL",
+   "footage": "hands using phone",
+   "visual": {
+    "type": "phone",
+    "title": "WHATSAPP SCAM TOOL"
+   }
+  },
+  {
+   "say": "It uses AI that runs on your own phone, to look for signs of a scam.",
+   "headline": "AI ON YOUR PHONE",
+   "footage": "smartphone close up",
+   "visual": {
+    "type": "phone",
+    "title": "AI ON YOUR PHONE"
+   }
+  },
+  {
+   "say": "If a chat looks risky, it can temporarily suspend that chat to protect you.",
+   "headline": "RISKY CHATS PAUSED",
+   "footage": "person typing messages",
+   "visual": {
+    "type": "phone",
+    "title": "RISKY CHATS PAUSED"
+   }
+  },
+  {
+   "say": "It also offers alternatives, giving you safer choices than simply replying.",
+   "headline": "SAFER CHOICES",
+   "footage": "padlock on door",
+   "visual": {
+    "type": "phone",
+    "title": "SAFER CHOICES"
+   }
+  },
+  {
+   "say": "That means an extra layer of protection against scam chats. Scammers often rush you, so slow down if a message feels urgent.",
+   "headline": "SLOW DOWN",
+   "footage": "laptop on desk",
+   "visual": {
+    "type": "phone",
+    "title": "SLOW DOWN"
+   }
+  },
+  {
+   "say": "Update WhatsApp today so you get new features, then send this video to someone who uses it.",
+   "headline": "UPDATE TODAY",
+   "footage": "city street at night",
+   "visual": {
+    "type": "phone",
+    "title": "UPDATE TODAY"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "WhatsApp's New Scam Alert Tool Explained 🛡️",
+  "description": "WhatsApp is launching a scam alert tool that uses AI on your phone to spot suspicious chats. Here is what it means for you.\n\nSource: Wired - https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/\nMade with AI tools. Stock footage: Pexels.\n#Shorts #TechNews #RARK",
+  "tags": [
+   "WhatsApp",
+   "scam alert",
+   "phone security",
+   "tech news"
+  ]
+ },
+ "source": "Wired"
+}
