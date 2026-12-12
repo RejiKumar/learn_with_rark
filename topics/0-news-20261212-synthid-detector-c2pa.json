@@ -1,0 +1,74 @@
+{
+ "id": "0-news-20261212-synthid-detector-c2pa",
+ "title": "AI Check Upgrade",
+ "label": "IS THAT PHOTO AI?",
+ "item": 13,
+ "beats": [
+  {
+   "say": "Is that viral photo real, or made by AI?",
+   "headline": "REAL OR AI?",
+   "footage": "hands scrolling phone",
+   "visual": {
+    "type": "phone",
+    "title": "REAL OR AI?"
+   }
+  },
+  {
+   "say": "Google's SynthID Detector can now also check for C2PA content credentials.",
+   "headline": "NEW CHECK",
+   "footage": "laptop on desk",
+   "visual": {
+    "type": "phone",
+    "title": "NEW CHECK"
+   }
+  },
+  {
+   "say": "That means it can flag more AI-made or AI-edited media, and show how it was made.",
+   "headline": "MORE AI FLAGGED",
+   "footage": "person viewing photos",
+   "visual": {
+    "type": "phone",
+    "title": "MORE AI FLAGGED"
+   }
+  },
+  {
+   "say": "SynthID is Google's watermark system, but only a few companies support it so far.",
+   "headline": "FEW COMPANIES",
+   "footage": "city street night",
+   "visual": {
+    "type": "phone",
+    "title": "FEW COMPANIES"
+   }
+  },
+  {
+   "say": "So it's a helpful clue, not a final answer. If something looks too wild, pause before sharing.",
+   "headline": "A CLUE ONLY",
+   "footage": "thoughtful person looking at phone",
+   "visual": {
+    "type": "phone",
+    "title": "A CLUE ONLY"
+   }
+  },
+  {
+   "say": "Today, check before you share anything surprising, and send this video to someone who shares a lot.",
+   "headline": "CHECK FIRST",
+   "footage": "thumb hovering over phone screen",
+   "visual": {
+    "type": "phone",
+    "title": "CHECK FIRST"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Can you spot AI photos now? 🔍",
+  "description": "Google's SynthID Detector can now check for C2PA content credentials to flag more AI-made or AI-edited media. It's a helpful clue, but it can't catch everything.\n\nSource: The Verge - https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video\nMade with AI tools. Stock footage: Pexels.\n#Shorts #TechNews #RARK",
+  "tags": [
+   "AI",
+   "Google",
+   "SynthID",
+   "tech news",
+   "online safety"
+  ]
+ },
+ "source": "The Verge"
+}
