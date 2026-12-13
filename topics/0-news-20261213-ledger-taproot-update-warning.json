@@ -1,0 +1,74 @@
+{
+ "id": "0-news-20261213-ledger-taproot-update-warning",
+ "title": "Ledger Wallet Warning",
+ "label": "LEDGER USERS: UPDATE NOW",
+ "item": 34,
+ "beats": [
+  {
+   "say": "Own a Ledger crypto wallet? There's an update you need.",
+   "headline": "LEDGER UPDATE",
+   "footage": "hands holding phone",
+   "visual": {
+    "type": "phone",
+    "title": "LEDGER UPDATE"
+   }
+  },
+  {
+   "say": "Ledger confirmed a flaw in older versions of its Bitcoin app.",
+   "headline": "FLAW FOUND",
+   "footage": "laptop on desk",
+   "visual": {
+    "type": "phone",
+    "title": "FLAW FOUND"
+   }
+  },
+  {
+   "say": "In some cases, an attacker could work out a private key after it signs enough transactions.",
+   "headline": "PRIVATE KEY RISK",
+   "footage": "padlock close up",
+   "visual": {
+    "type": "phone",
+    "title": "PRIVATE KEY RISK"
+   }
+  },
+  {
+   "say": "It affects Taproot accounts that sent bitcoin using an app older than version 2.6.0, plus seven other apps.",
+   "headline": "TAPROOT ACCOUNTS",
+   "footage": "typing on computer keyboard",
+   "visual": {
+    "type": "phone",
+    "title": "TAPROOT ACCOUNTS"
+   }
+  },
+  {
+   "say": "Ledger says updates are available. Install them, then move your funds, as the company advises.",
+   "headline": "UPDATE, THEN MOVE",
+   "footage": "person tapping smartphone screen",
+   "visual": {
+    "type": "phone",
+    "title": "UPDATE, THEN MOVE"
+   }
+  },
+  {
+   "say": "Check your Ledger today, and send this video to a friend who uses crypto.",
+   "headline": "DO IT TODAY",
+   "footage": "city street at night",
+   "visual": {
+    "type": "phone",
+    "title": "DO IT TODAY"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Ledger wallet flaw: update your apps today 🔐",
+  "description": "Ledger has confirmed a flaw in older versions of its Bitcoin app that affects Taproot accounts. Updates are available, and the company advises affected users to install them and move their funds.\n\nSource: The Hacker News - https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html\nMade with AI tools. Stock footage: Pexels.\n#Shorts #TechNews #RARK",
+  "tags": [
+   "Ledger",
+   "crypto security",
+   "Bitcoin",
+   "tech news",
+   "cybersecurity"
+  ]
+ },
+ "source": "The Hacker News"
+}
