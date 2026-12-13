@@ -1,0 +1,74 @@
+{
+ "id": "0-news-20261213-eve-online-data-breach",
+ "title": "EVE Online Breach",
+ "label": "GAME BREACH EXPOSES PLAYERS",
+ "item": 12,
+ "beats": [
+  {
+   "say": "A big online game says player identities may be exposed.",
+   "headline": "PLAYERS EXPOSED?",
+   "footage": "teenager playing computer game",
+   "visual": {
+    "type": "phone",
+    "title": "PLAYERS EXPOSED?"
+   }
+  },
+  {
+   "say": "Fenris Creations, the Icelandic developer behind EVE Online, says it suffered a data breach.",
+   "headline": "EVE ONLINE BREACH",
+   "footage": "gaming monitor dark room",
+   "visual": {
+    "type": "phone",
+    "title": "EVE ONLINE BREACH"
+   }
+  },
+  {
+   "say": "The company warns the attacker can link in-game characters to real-world identities.",
+   "headline": "NAMES LINKED",
+   "footage": "person typing on laptop",
+   "visual": {
+    "type": "phone",
+    "title": "NAMES LINKED"
+   }
+  },
+  {
+   "say": "If you play, your gaming name could be tied to the real you. Scam messages could feel more personal.",
+   "headline": "SCAMS MAY FOLLOW",
+   "footage": "hands holding smartphone notifications",
+   "visual": {
+    "type": "phone",
+    "title": "SCAMS MAY FOLLOW"
+   }
+  },
+  {
+   "say": "Be careful with unexpected messages about the game. Don't click strange links, and never reuse passwords.",
+   "headline": "DON'T CLICK LINKS",
+   "footage": "padlock on keyboard",
+   "visual": {
+    "type": "phone",
+    "title": "DON'T CLICK LINKS"
+   }
+  },
+  {
+   "say": "Today, change your EVE password and turn on two-step login if it's offered. Then send this video to a gamer friend.",
+   "headline": "DO IT TODAY",
+   "footage": "hands typing password on phone",
+   "visual": {
+    "type": "phone",
+    "title": "DO IT TODAY"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "EVE Online breach: protect yourself today 🎮",
+  "description": "EVE Online's developer says a data breach lets an attacker link player characters to real identities. Here's the simple thing to do today.\n\nSource: BleepingComputer - https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/\nMade with AI tools. Stock footage: Pexels.\n#Shorts #TechNews #RARK",
+  "tags": [
+   "EVE Online",
+   "data breach",
+   "online safety",
+   "gaming",
+   "password"
+  ]
+ },
+ "source": "BleepingComputer"
+}
