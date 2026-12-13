@@ -1,0 +1,74 @@
+{
+ "id": "0-news-20261213-nano-banana-3-fake-photos",
+ "title": "Nano Banana 3",
+ "label": "CAN YOU TRUST THAT PHOTO?",
+ "item": 4,
+ "beats": [
+  {
+   "say": "A photo can now be edited so well, you may never notice.",
+   "headline": "EDITED PERFECTLY",
+   "footage": "hands scrolling phone photos",
+   "visual": {
+    "type": "phone",
+    "title": "EDITED PERFECTLY"
+   }
+  },
+  {
+   "say": "Google's newest image tool, Nano Banana 3, lets people change lighting in a picture.",
+   "headline": "NANO BANANA 3",
+   "footage": "laptop on desk editing",
+   "visual": {
+    "type": "phone",
+    "title": "NANO BANANA 3"
+   }
+  },
+  {
+   "say": "It can also separate layers and edit text very precisely.",
+   "headline": "EDIT TEXT TOO",
+   "footage": "close up typing keyboard",
+   "visual": {
+    "type": "phone",
+    "title": "EDIT TEXT TOO"
+   }
+  },
+  {
+   "say": "That can be handy, but it makes fake tweaks easier to pass off as real.",
+   "headline": "FAKES GET EASIER",
+   "footage": "person looking at phone",
+   "visual": {
+    "type": "phone",
+    "title": "FAKES GET EASIER"
+   }
+  },
+  {
+   "say": "So a screenshot or a photo online may not be what it seems. Look for the original source first.",
+   "headline": "CHECK THE SOURCE",
+   "footage": "city street at night",
+   "visual": {
+    "type": "phone",
+    "title": "CHECK THE SOURCE"
+   }
+  },
+  {
+   "say": "Today, make it a habit: pause and check the source before you share. Then send this video to someone who shares everything.",
+   "headline": "PAUSE, THEN SHARE",
+   "footage": "hands holding smartphone sofa",
+   "visual": {
+    "type": "phone",
+    "title": "PAUSE, THEN SHARE"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Can you still trust photos online? 📸",
+  "description": "Google's new image model makes precise edits much easier, including lighting and text. Here is a simple habit to avoid being fooled.\n\nSource: Wired - https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/\nMade with AI tools. Stock footage: Pexels.\n#Shorts #TechNews #RARK",
+  "tags": [
+   "AI",
+   "Google",
+   "fake photos",
+   "tech news",
+   "online safety"
+  ]
+ },
+ "source": "Wired"
+}
