@@ -1,0 +1,74 @@
+{
+ "id": "0-news-20261214-cloudflare-dns-belgium",
+ "title": "Cloudflare DNS Belgium",
+ "label": "1.1.1.1 LEAVING BELGIUM",
+ "item": 11,
+ "beats": [
+  {
+   "say": "Do you use 1.1.1.1 on your devices? Belgium is losing it soon.",
+   "headline": "1.1.1.1 LEAVING",
+   "footage": "hands using smartphone",
+   "visual": {
+    "type": "phone",
+    "title": "1.1.1.1 LEAVING"
+   }
+  },
+  {
+   "say": "Cloudflare will withdraw its 1.1.1.1 public DNS service from Belgium on January 2, 2027.",
+   "headline": "JANUARY 2, 2027",
+   "footage": "calendar on desk",
+   "visual": {
+    "type": "phone",
+    "title": "JANUARY 2, 2027"
+   }
+  },
+  {
+   "say": "A court ordered it to block access to copyright-infringing websites.",
+   "headline": "COURT ORDER",
+   "footage": "city street at night",
+   "visual": {
+    "type": "phone",
+    "title": "COURT ORDER"
+   }
+  },
+  {
+   "say": "DNS is like the internet's phone book. It turns website names into addresses your device can find.",
+   "headline": "WHAT IS DNS?",
+   "footage": "laptop on desk",
+   "visual": {
+    "type": "phone",
+    "title": "WHAT IS DNS?"
+   }
+  },
+  {
+   "say": "If you're in Belgium and typed 1.1.1.1 into your phone, computer or router, that setting will need changing.",
+   "headline": "CHECK YOUR SETTINGS",
+   "footage": "wifi router blinking lights",
+   "visual": {
+    "type": "phone",
+    "title": "CHECK YOUR SETTINGS"
+   }
+  },
+  {
+   "say": "Today, open your network settings and switch DNS back to automatic. Then send this to someone who uses it.",
+   "headline": "SWITCH TO AUTOMATIC",
+   "footage": "person typing on laptop",
+   "visual": {
+    "type": "phone",
+    "title": "SWITCH TO AUTOMATIC"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "1.1.1.1 DNS is leaving Belgium: do this today 🌐",
+  "description": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, after a court order. If you set it by hand, check your network settings and switch back to automatic.\n\nSource: BleepingComputer - https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/\nMade with AI tools. Stock footage: Pexels.\n#Shorts #TechNews #RARK",
+  "tags": [
+   "Cloudflare",
+   "DNS",
+   "1.1.1.1",
+   "Belgium",
+   "tech news"
+  ]
+ },
+ "source": "BleepingComputer"
+}
