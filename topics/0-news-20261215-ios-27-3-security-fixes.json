@@ -1,0 +1,74 @@
+{
+ "id": "0-news-20261215-ios-27-3-security-fixes",
+ "title": "iOS 27.3 Security",
+ "label": "UPDATE YOUR IPHONE TODAY",
+ "item": 36,
+ "beats": [
+  {
+   "say": "Apple just fixed more than 100 security problems on your iPhone.",
+   "headline": "100+ SECURITY FIXES",
+   "footage": "hands holding phone",
+   "visual": {
+    "type": "phone",
+    "title": "100+ SECURITY FIXES"
+   }
+  },
+  {
+   "say": "iOS 27.3 is out now, and it's a big update for iPhone users.",
+   "headline": "IOS 27.3 IS OUT",
+   "footage": "person scrolling smartphone",
+   "visual": {
+    "type": "phone",
+    "title": "IOS 27.3 IS OUT"
+   }
+  },
+  {
+   "say": "Besides new features, it comes with a long list of security fixes.",
+   "headline": "NEW FEATURES + FIXES",
+   "footage": "laptop on desk",
+   "visual": {
+    "type": "phone",
+    "title": "NEW FEATURES + FIXES"
+   }
+  },
+  {
+   "say": "Security fixes close weak spots that bad actors could try to use. Installing them keeps your photos, messages and accounts safer.",
+   "headline": "STAY SAFER",
+   "footage": "padlock close up",
+   "visual": {
+    "type": "phone",
+    "title": "STAY SAFER"
+   }
+  },
+  {
+   "say": "To update, open Settings, tap General, then Software Update. Plug in your phone and connect to Wi-Fi first.",
+   "headline": "SETTINGS > GENERAL",
+   "footage": "phone charging on table",
+   "visual": {
+    "type": "phone",
+    "title": "SETTINGS > GENERAL"
+   }
+  },
+  {
+   "say": "Do it today, and send this video to someone who owns an iPhone.",
+   "headline": "UPDATE TODAY",
+   "footage": "city street night",
+   "visual": {
+    "type": "phone",
+    "title": "UPDATE TODAY"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "iPhone Update Fixes 100+ Security Issues 🔒",
+  "description": "Apple released iOS 27.3 with new features and fixes for more than 100 security issues. Here is the simple way to update your iPhone today.\n\nSource: 9to5Mac - https://9to5mac.com/2026/12/14/ios-27-3-has-fixes-for-100-security-issues-on-iphone-details-here/\nMade with AI tools. Stock footage: Pexels.\n#Shorts #TechNews #RARK",
+  "tags": [
+   "iPhone",
+   "iOS update",
+   "security",
+   "Apple",
+   "tech tips"
+  ]
+ },
+ "source": "9to5Mac"
+}
