@@ -1,0 +1,73 @@
+{
+ "id": "0-news-20261215-windows-emergency-hotpatch",
+ "title": "Windows Startup Fix",
+ "label": "WINDOWS EMERGENCY FIX",
+ "item": 28,
+ "beats": [
+  {
+   "say": "Microsoft just rushed out an emergency fix for Windows computers that won't start.",
+   "headline": "EMERGENCY WINDOWS FIX",
+   "footage": "laptop black screen desk",
+   "visual": {
+    "type": "phone",
+    "title": "EMERGENCY WINDOWS FIX"
+   }
+  },
+  {
+   "say": "Some PCs that installed the December hotpatch updates are having startup problems.",
+   "headline": "STARTUP FAILURES",
+   "footage": "person waiting at computer",
+   "visual": {
+    "type": "phone",
+    "title": "STARTUP FAILURES"
+   }
+  },
+  {
+   "say": "Microsoft is now rolling out a new emergency hotpatch to fix those startup failures.",
+   "headline": "NEW HOTPATCH",
+   "footage": "hands typing laptop keyboard",
+   "visual": {
+    "type": "phone",
+    "title": "NEW HOTPATCH"
+   }
+  },
+  {
+   "say": "The problem is tied to specific December updates, so it may not affect your computer at all.",
+   "headline": "NOT EVERYONE",
+   "footage": "office desktop computer",
+   "visual": {
+    "type": "phone",
+    "title": "NOT EVERYONE"
+   }
+  },
+  {
+   "say": "The simple step is to open Windows Update and check that everything is installed. Then restart your computer when it asks.",
+   "headline": "CHECK WINDOWS UPDATE",
+   "footage": "hands using laptop trackpad",
+   "visual": {
+    "type": "phone",
+    "title": "CHECK WINDOWS UPDATE"
+   }
+  },
+  {
+   "say": "Do that today, so your PC keeps starting up smoothly. And send this video to someone who uses Windows.",
+   "headline": "DO IT TODAY",
+   "footage": "city street night",
+   "visual": {
+    "type": "phone",
+    "title": "DO IT TODAY"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Windows emergency fix for startup problems 💻",
+  "description": "Microsoft is rolling out an emergency hotpatch for Windows startup failures linked to some December 2026 updates. Check Windows Update today and restart when asked.\n\nSource: BleepingComputer - https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/\nMade with AI tools. Stock footage: Pexels.\n#Shorts #TechNews #RARK",
+  "tags": [
+   "Windows",
+   "Microsoft",
+   "Windows Update",
+   "tech news"
+  ]
+ },
+ "source": "BleepingComputer"
+}
