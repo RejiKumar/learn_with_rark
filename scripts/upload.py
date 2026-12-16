@@ -21,7 +21,7 @@ def main(path):
                         scopes=["https://www.googleapis.com/auth/youtube.upload"])
     creds.refresh(Request())
     yt = build("youtube", "v3", credentials=creds)
-    body = {"snippet": {"title": meta["title"][:100], "description": meta["description"], "tags": meta.get("tags", []), "categoryId": "28"},
+    body = {"snippet": {"title": meta["title"][:100], "description": meta["description"], "tags": meta.get("tags", []), "categoryId": meta.get("categoryId", "28")},
             "status": {"privacyStatus": os.environ.get("YT_PRIVACY", "public"), "selfDeclaredMadeForKids": False}}
     media = MediaFileUpload(meta["video"], mimetype="video/mp4", chunksize=8 * 1024 * 1024, resumable=True)
     req = yt.videos().insert(part="snippet,status", body=body, media_body=media)
