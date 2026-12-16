@@ -2,7 +2,7 @@
 """Print the path of the next unpublished topic, taking the categories in turn. Exits non-zero when the bank is empty."""
 import glob, json, os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ORDER = ["tech", "food", "nature", "science", "kids"]
+ORDER = ["tech", "food", "nature", "science", "kids", "space", "history", "geography", "language", "life"]
 
 
 def category(topic_id):
