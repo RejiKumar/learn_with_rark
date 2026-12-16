@@ -6,6 +6,8 @@ Builds one 30-40 s, 1080x1920 tech Short from a topic file, using the free local
 """
 import json, os, re, subprocess, sys
 
+import localize
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SK = os.path.join(ROOT, "skills")
 ENV = dict(os.environ, PYTHONUTF8="1", PYTHONIOENCODING="utf-8")
@@ -16,7 +18,11 @@ GOOGLE_VOICE = os.environ.get("GOOGLE_TTS_VOICE", "").strip() or "en-US-Neural2-
 USE_ELEVEN = bool(ELEVEN_VOICE and os.environ.get("ELEVENLABS_API_KEY")) and not USE_GOOGLE
 ELEVEN_MODEL = os.environ.get("RARK_ELEVEN_MODEL", "eleven_multilingual_v2")
 
-def voice_args():
+def voice_args(lang="en"):
+    if lang != "en":
+        if USE_GOOGLE:
+            return ["--engine", "google", "--voice", localize.GOOGLE[lang]]
+        return ["--voice", localize.EDGE[lang]]
     if USE_GOOGLE:
         return ["--engine", "google", "--voice", GOOGLE_VOICE]
     if USE_ELEVEN:
@@ -41,8 +47,13 @@ def duration(path):
 def main(topic_path, out):
     t = json.load(open(topic_path, encoding="utf-8"))
     os.makedirs(out, exist_ok=True)
+    t, lang = localize.localize(t, localize.choose_language())
+    if lang != "en":
+        topic_path = os.path.join(out, "topic.json")
+        json.dump(t, open(topic_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print("language:", lang, flush=True)
     beats = [{"id": f"b{i+1}", "say": b["say"], "scene": b["visual"].get("type", "phone")} for i, b in enumerate(t["beats"])]
-    script = {"title": t["title"], "language": "en", "label": t["label"], "lead": "template", "style": {"accent": "#7CF2C8"},
+    script = {"title": t["title"], "language": lang, "label": t["label"], "lead": "template", "style": {"accent": "#7CF2C8"},
               "beats": beats, "sfx": t.get("sfx", []), "sources": t.get("sources", [])}
     json.dump(script, open(os.path.join(out, "script.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     specs = [b["visual"] for b in t["beats"]]
@@ -50,10 +61,10 @@ def main(topic_path, out):
     open(os.path.join(out, "scenes.js"), "w", encoding="utf-8").write("const SPECS = " + json.dumps(specs, ensure_ascii=False) + ";\n" + tpl)
 
     run([sys.executable, os.path.join(SK, "viral-animate", "timing.py"), out])
-    rate, gap, n = (0 if (USE_ELEVEN or USE_GOOGLE) else -12), 0.12, len(beats)
+    rate, gap, n = (0 if (USE_ELEVEN or USE_GOOGLE or lang != "en") else -12), 0.12, len(beats)
     print("voice engine:", "google" if USE_GOOGLE else ("elevenlabs" if USE_ELEVEN else "edge"), flush=True)
     for attempt in range(8):
-        run([sys.executable, os.path.join(SK, "viral-voice", "voice.py"), out, *voice_args(), f"--rate={rate:+d}%", f"--gap={gap:.2f}"],
+        run([sys.executable, os.path.join(SK, "viral-voice", "voice.py"), out, *voice_args(lang), f"--rate={rate:+d}%", f"--gap={gap:.2f}"],
             stdin=subprocess.DEVNULL)
         d = duration(os.path.join(out, "voice.wav"))
         print(f"voice length {d:.1f}s at rate {rate:+d}%, gap {gap:.2f}s", flush=True)
@@ -67,13 +78,10 @@ def main(topic_path, out):
     else:
         sys.exit(f"could not fit the voice into 31-39 s (last {d:.1f}s). Edit the script.")
 
-    # Real stock footage when PEXELS_API_KEY is set and clips are found; otherwise the 3D scenes.
-    fv = subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "footage_video.py"), topic_path, out], env=ENV, stdin=subprocess.DEVNULL)
-    if fv.returncode == 0 and os.path.exists(os.path.join(out, "video.mp4")):
-        run([sys.executable, os.path.join(SK, "viral-voice", "finish.py"), out, "--no-render"], stdin=subprocess.DEVNULL)
-    else:
-        print("footage not available; using the 3D scenes", flush=True)
-        run([sys.executable, os.path.join(SK, "viral-voice", "finish.py"), out], stdin=subprocess.DEVNULL)
+    # The picture: illustrated story scenes by default. RARK_STYLE=footage brings back the stock-footage look.
+    script_name = "footage_video.py" if os.environ.get("RARK_STYLE") == "footage" else "story_video.py"
+    run([sys.executable, os.path.join(ROOT, "scripts", script_name), os.path.abspath(topic_path), out], stdin=subprocess.DEVNULL)
+    run([sys.executable, os.path.join(SK, "viral-voice", "finish.py"), out, "--no-render"], stdin=subprocess.DEVNULL)
     final = os.path.join(out, "final.mp4")
     d = duration(final)
     if not 30 <= d <= 40:
@@ -87,7 +95,7 @@ def main(topic_path, out):
          "split[a][b];[a]scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,boxblur=25:5[bg];"
          "[b]scale=-2:720[fg];[bg][fg]overlay=(W-w)/2:0", "-q:v", "2", thumb])
     yt = t["youtube"]
-    json.dump({"title": yt["title"], "description": yt["description"], "tags": yt.get("tags", []), "video": final, "thumbnail": thumb, "seconds": round(d, 1)},
+    json.dump({"title": yt["title"], "description": yt["description"], "tags": yt.get("tags", []), "categoryId": {"food": "26", "nature": "27", "kids": "27", "history": "27", "geography": "27", "language": "27", "life": "26"}.get(t.get("category"), "28"), "video": final, "thumbnail": thumb, "seconds": round(d, 1)},
               open(os.path.join(out, "upload.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     print("done", final, f"{d:.1f}s")
 
