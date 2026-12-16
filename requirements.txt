@@ -3,3 +3,6 @@ google-auth
 google-auth-httplib2
 anthropic
 requests
+cairocffi
+numpy
+opencv-python-headless
