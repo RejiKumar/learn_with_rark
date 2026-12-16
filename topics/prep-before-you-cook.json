@@ -1,0 +1,60 @@
+{
+ "id": "prep-before-you-cook",
+ "title": "Prep Before Cooking",
+ "label": "COOK CALM LIKE A CHEF",
+ "beats": [
+  {
+   "say": "Cooking feels rushed and messy? Professional chefs use a simple trick.",
+   "headline": "RUSHED COOKING?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Before you turn on the heat, read the whole recipe from start to finish.",
+   "headline": "READ IT FIRST",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Then wash, chop and measure everything, and put each item in its own small bowl.",
+   "headline": "PREP EVERYTHING",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Chefs call this mise en place. It means everything in its place.",
+   "headline": "MISE EN PLACE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Now you can cook calmly, without hunting for spices while your pan is already hot.",
+   "headline": "CALM COOKING",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try it with your next dinner, and share this video with a friend who loves cooking.",
+   "headline": "TRY IT TONIGHT",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Chef Trick That Makes Cooking Calmer 🍳",
+  "description": "Read the recipe and prepare everything before you start cooking. This simple chef habit makes cooking at home calmer and easier.",
+  "tags": [
+   "cooking tips",
+   "mise en place",
+   "home cooking",
+   "kitchen habits"
+  ]
+ },
+ "category": "food"
+}

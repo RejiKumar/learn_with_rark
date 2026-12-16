@@ -1,0 +1,61 @@
+{
+ "id": "why-the-sky-is-blue",
+ "title": "Why Sky Is Blue",
+ "label": "WHY IS THE SKY BLUE?",
+ "beats": [
+  {
+   "say": "Ever wondered why the sky is blue and not plain white?",
+   "headline": "WHY BLUE?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Sunlight looks white, but it is really a mix of every color of the rainbow.",
+   "headline": "HIDDEN RAINBOW",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "When sunlight hits the air, tiny bits of gas scatter the light in every direction.",
+   "headline": "LIGHT SCATTERS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Blue light scatters much more than red, so blue reaches our eyes from all over the sky.",
+   "headline": "BLUE SPREADS MOST",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "At sunset, light travels through more air, so blue scatters away and reds and oranges remain.",
+   "headline": "SUNSET COLORS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Tonight, look at the sunset colors and think of scattered light. Share this with a curious friend!",
+   "headline": "LOOK UP TONIGHT",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why Is the Sky Blue? Simple Science 🌤️",
+  "description": "Find out how sunlight and air work together to paint the sky blue. It also explains why sunsets glow red and orange.",
+  "tags": [
+   "sky",
+   "science",
+   "sunlight",
+   "sunset",
+   "everyday science"
+  ]
+ },
+ "category": "science"
+}

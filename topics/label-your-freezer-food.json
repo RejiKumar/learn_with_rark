@@ -1,0 +1,60 @@
+{
+ "id": "label-your-freezer-food",
+ "title": "Label Your Freezer",
+ "label": "NO MORE MYSTERY BOXES",
+ "beats": [
+  {
+   "say": "Ever found a mystery box in your freezer? Here's an easy fix.",
+   "headline": "MYSTERY BOX?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Keep a roll of masking tape and a marker next to the freezer.",
+   "headline": "TAPE AND MARKER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Before anything goes in, write what it is and the date you made it.",
+   "headline": "NAME AND DATE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Freeze food in flat bags, so they stack neatly and are easy to see.",
+   "headline": "FREEZE IT FLAT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Put the newest items at the back, so older food gets used up first.",
+   "headline": "NEWEST AT BACK",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Label the next thing you freeze, and share this with someone whose freezer needs help.",
+   "headline": "START LABELLING",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Never Lose Food in Your Freezer Again 🧊",
+  "description": "A simple labelling habit keeps your freezer tidy and helps you use food before it gets forgotten.",
+  "tags": [
+   "freezer tips",
+   "food storage",
+   "kitchen organisation",
+   "kitchen habits"
+  ]
+ },
+ "category": "food"
+}

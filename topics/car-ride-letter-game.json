@@ -1,0 +1,60 @@
+{
+ "id": "car-ride-letter-game",
+ "title": "Car Ride Letters",
+ "label": "FIX BORING CAR RIDES",
+ "beats": [
+  {
+   "say": "Turn a boring car ride into a word game everyone can play.",
+   "headline": "CAR RIDE GAME",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Take turns spotting things outside that start with each letter, in order.",
+   "headline": "SPOT EACH LETTER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Little ones can find letters on signs, while older kids hunt for whole words.",
+   "headline": "EVERY AGE PLAYS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "It builds reading, attention, and patience, without feeling like homework at all.",
+   "headline": "SNEAKY LEARNING",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Keep it friendly. Help each other when someone gets stuck on a tricky letter.",
+   "headline": "HELP EACH OTHER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try it on your next trip, even a short one. Share this with a family who drives a lot.",
+   "headline": "PLAY IT NEXT TRIP",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "A Car Ride Game That Builds Reading 🚗",
+  "description": "A simple letter spotting game for family trips. It keeps everyone busy and helps kids practise reading.",
+  "tags": [
+   "family games",
+   "learning games",
+   "road trip",
+   "kids reading"
+  ]
+ },
+ "category": "kids"
+}

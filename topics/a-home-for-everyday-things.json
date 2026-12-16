@@ -1,0 +1,60 @@
+{
+ "id": "a-home-for-everyday-things",
+ "title": "A Home For Keys",
+ "label": "NEVER HUNT FOR KEYS AGAIN",
+ "beats": [
+  {
+   "say": "Lost your keys again? A simple habit can end the daily hunt.",
+   "headline": "LOST KEYS AGAIN?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Pick a fixed spot for things you use every day, like keys, glasses and wallet.",
+   "headline": "PICK A SPOT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "A small bowl or hook by the door works well, because you pass it coming home.",
+   "headline": "BY THE DOOR",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Each time you walk in, put things straight there, not on the nearest table.",
+   "headline": "STRAIGHT THERE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "After a few weeks it becomes automatic, and your brain stops having to remember.",
+   "headline": "IT BECOMES AUTOMATIC",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try it today with your keys, and share this with someone who always loses theirs.",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Stop Losing Your Keys With This Simple Habit 🔑",
+  "description": "Give your everyday things a fixed home and stop searching for them. A small habit that makes mornings calmer.",
+  "tags": [
+   "organising",
+   "life skills",
+   "home tips",
+   "habits"
+  ]
+ },
+ "category": "life"
+}

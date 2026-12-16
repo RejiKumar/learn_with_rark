@@ -1,0 +1,60 @@
+{
+ "id": "small-jobs-at-home",
+ "title": "Small Jobs Home",
+ "label": "RAISE HELPFUL KIDS",
+ "beats": [
+  {
+   "say": "Want helpful kids? Give them a real job at home.",
+   "headline": "GIVE A REAL JOB",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Even very young children can set spoons on the table or help match socks.",
+   "headline": "START SMALL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Pick tasks that fit their age, and show them slowly the first time.",
+   "headline": "SHOW THEM SLOWLY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "It will not be perfect. Thank them for the effort, not the result.",
+   "headline": "PRAISE THE EFFORT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Doing the same small job often slowly turns helping into a normal family habit.",
+   "headline": "BUILD THE HABIT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try giving your child one simple task this week. And share this with someone raising little ones.",
+   "headline": "PICK A TASK",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Give Your Child a Real Job at Home 🧺",
+  "description": "Small, simple tasks help children feel useful. Over time, helping becomes a normal family habit.",
+  "tags": [
+   "parenting",
+   "good habits",
+   "kids chores",
+   "family life"
+  ]
+ },
+ "category": "kids"
+}

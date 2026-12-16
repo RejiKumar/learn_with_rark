@@ -1,0 +1,61 @@
+{
+ "id": "maps-stretch-size",
+ "title": "Maps Stretch Size",
+ "label": "YOUR MAP IS LYING",
+ "beats": [
+  {
+   "say": "Your world map is lying about size. Here is how.",
+   "headline": "MAPS CAN MISLEAD",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The Earth is round, but a flat map has to spread it out.",
+   "headline": "ROUND MADE FLAT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Think of peeling an orange and pressing the peel flat. It tears and stretches.",
+   "headline": "THE ORANGE PEEL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Many common maps stretch places near the poles, so they look much bigger than they are.",
+   "headline": "POLES LOOK HUGE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Greenland looks almost as big as Africa, but Africa is really far, far larger.",
+   "headline": "AFRICA IS BIGGER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Compare a world map with a globe at home or online. Share this with someone who loves maps.",
+   "headline": "CHECK A GLOBE",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why World Maps Get Country Sizes Wrong 🗺️",
+  "description": "Flat maps have to stretch a round Earth, and that changes how big places look. See why a globe tells the truth.",
+  "tags": [
+   "maps",
+   "geography",
+   "world map",
+   "globe",
+   "learning"
+  ]
+ },
+ "category": "geography"
+}

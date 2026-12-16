@@ -1,0 +1,61 @@
+{
+ "id": "test-yourself-to-learn",
+ "title": "Test Yourself First",
+ "label": "STOP JUST REREADING NOTES",
+ "beats": [
+  {
+   "say": "Rereading your notes feels like learning, but there's a better way.",
+   "headline": "A BETTER WAY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Close the book and try to recall what you just read, in your own words.",
+   "headline": "CLOSE THE BOOK",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "That small struggle to remember is what helps the memory stick.",
+   "headline": "STRUGGLE HELPS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Then check your notes and fix anything you missed or got wrong.",
+   "headline": "CHECK AND FIX",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Flashcards, quick quizzes, or explaining it out loud to a friend all work the same way.",
+   "headline": "QUIZ YOURSELF",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Next time you learn something, test yourself before rereading, and share this with a student you know.",
+   "headline": "TRY IT NEXT TIME",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Study Trick That Beats Rereading 📚",
+  "description": "Testing yourself helps you remember more than simply rereading. Here is an easy way to do it.",
+  "tags": [
+   "study tips",
+   "learning",
+   "memory",
+   "students",
+   "life skills"
+  ]
+ },
+ "category": "life"
+}

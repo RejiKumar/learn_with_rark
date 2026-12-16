@@ -1,0 +1,61 @@
+{
+ "id": "say-it-back-listening",
+ "title": "Say It Back",
+ "label": "MAKE PEOPLE FEEL HEARD",
+ "beats": [
+  {
+   "say": "Want people to feel truly heard? Try this simple listening trick.",
+   "headline": "FEEL TRULY HEARD",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "When someone shares something important, let them finish without jumping in.",
+   "headline": "LET THEM FINISH",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Then sum up what you heard in your own words, before giving your own view.",
+   "headline": "SUM IT UP",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "This shows you were really listening, and it catches small misunderstandings before they grow.",
+   "headline": "CATCH MISUNDERSTANDINGS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "If you got it wrong, they can gently correct you, and nobody feels ignored.",
+   "headline": "NOBODY FEELS IGNORED",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try saying it back in your next real conversation, and share this with someone you love talking to.",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "A Simple Trick To Be A Better Listener 👂",
+  "description": "Summing up what someone said shows you listened and avoids mix-ups. Try it in your next chat.",
+  "tags": [
+   "communication",
+   "listening",
+   "good manners",
+   "relationships",
+   "life skills"
+  ]
+ },
+ "category": "life"
+}

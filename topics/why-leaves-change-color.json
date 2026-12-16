@@ -1,0 +1,60 @@
+{
+ "id": "why-leaves-change-color",
+ "title": "Autumn Leaf Colors",
+ "label": "WHY LEAVES TURN ORANGE",
+ "beats": [
+  {
+   "say": "Why do green leaves turn yellow and orange in autumn?",
+   "headline": "AUTUMN COLOR MYSTERY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Leaves are green because of chlorophyll, which helps the plant turn sunlight into food.",
+   "headline": "GREEN MEANS FOOD",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "When days get shorter and cooler, many trees stop making new chlorophyll.",
+   "headline": "SHORTER DAYS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "As the green fades, yellow and orange colors that were hiding underneath start to show.",
+   "headline": "HIDDEN COLORS APPEAR",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Some trees also make new red colors in their leaves during autumn.",
+   "headline": "BRAND NEW RED",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Next time you walk outside, collect a few colorful leaves and compare them. Share this with someone who loves autumn!",
+   "headline": "GO COLLECT LEAVES",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why Leaves Change Color in Autumn 🍂",
+  "description": "A simple look at why green leaves turn yellow, orange and red each autumn. Great for curious kids and grown-ups.",
+  "tags": [
+   "autumn leaves",
+   "nature facts",
+   "fall colors",
+   "science for kids"
+  ]
+ },
+ "category": "nature"
+}

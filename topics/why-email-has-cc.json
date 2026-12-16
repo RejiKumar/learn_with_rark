@@ -1,0 +1,60 @@
+{
+ "id": "why-email-has-cc",
+ "title": "Why Email Says CC",
+ "label": "WHAT DOES CC MEAN?",
+ "beats": [
+  {
+   "say": "Ever wondered why emails have a CC box? It comes from old paper.",
+   "headline": "THE CC BOX",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "CC stands for carbon copy, from the days before computers and printers.",
+   "headline": "CARBON COPY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "People placed a thin sheet of carbon paper between two sheets of normal paper.",
+   "headline": "A PAPER SANDWICH",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "As they wrote or typed on top, the pressure pushed ink onto the sheet below.",
+   "headline": "PRESS TO COPY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "That made a second copy at the same time, perfect for sending to someone else.",
+   "headline": "TWO AT ONCE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Next time you send an email, notice the CC box and remember its paper past. Share this with someone who emails a lot!",
+   "headline": "NOTICE AND SHARE",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "What CC in Your Email Really Means 📧",
+  "description": "The CC box in email comes from old carbon paper. Here is how it worked.",
+  "tags": [
+   "email history",
+   "carbon copy",
+   "everyday history",
+   "fun facts"
+  ]
+ },
+ "category": "history"
+}

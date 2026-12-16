@@ -1,0 +1,60 @@
+{
+ "id": "why-the-sea-is-salty",
+ "title": "Salty Sea Secret",
+ "label": "WHY IS THE SEA SALTY?",
+ "beats": [
+  {
+   "say": "Rivers are fresh, so why is the sea so salty?",
+   "headline": "SALTY SEA MYSTERY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Rain slowly breaks down rocks on land and picks up tiny bits of salt.",
+   "headline": "RAIN MEETS ROCK",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Rivers carry that salt all the way to the sea.",
+   "headline": "RIVERS CARRY SALT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The sun warms the sea, and water rises into the air as vapor.",
+   "headline": "WATER RISES UP",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "But the salt cannot float away, so it stays behind and builds up over a very long time.",
+   "headline": "SALT STAYS BEHIND",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try it: leave a saucer of salty water on a sunny windowsill and watch salt appear. Share this with a curious friend.",
+   "headline": "TRY IT AT HOME",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why Is the Sea Salty but Rivers Are Not? 🧂",
+  "description": "Find out where the salt in the ocean comes from and why it stays there. A quick, easy science story for the whole family.",
+  "tags": [
+   "oceans",
+   "geography",
+   "science for kids",
+   "nature explained"
+  ]
+ },
+ "category": "geography"
+}

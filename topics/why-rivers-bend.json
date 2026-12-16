@@ -1,0 +1,60 @@
+{
+ "id": "why-rivers-bend",
+ "title": "Why Rivers Bend",
+ "label": "WHY RIVERS NEVER RUN STRAIGHT",
+ "beats": [
+  {
+   "say": "Rivers almost never run straight. Here is why they wiggle.",
+   "headline": "RIVERS WIGGLE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Water flows faster on the outside of a bend, and slower on the inside.",
+   "headline": "FAST AND SLOW",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The fast water wears away the outer bank, bit by bit.",
+   "headline": "OUTSIDE WEARS AWAY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The slow water drops sand and mud on the inner bank.",
+   "headline": "INSIDE BUILDS UP",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "So each bend slowly grows wider and loopier, and the river can shift over many years.",
+   "headline": "BENDS GROW BIGGER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Next time you see a river on a map, trace its curves with your finger. Share this with someone who loves walks by water.",
+   "headline": "TRACE A RIVER",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why Rivers Never Flow in a Straight Line 🌊",
+  "description": "A simple look at how flowing water carves the curves in rivers. Great for curious kids and grown-ups.",
+  "tags": [
+   "geography",
+   "rivers",
+   "nature explained",
+   "science for kids"
+  ]
+ },
+ "category": "geography"
+}

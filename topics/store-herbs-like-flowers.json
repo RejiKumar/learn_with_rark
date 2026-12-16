@@ -1,0 +1,60 @@
+{
+ "id": "store-herbs-like-flowers",
+ "title": "Herbs Like Flowers",
+ "label": "STOP YOUR HERBS WILTING",
+ "beats": [
+  {
+   "say": "Your fresh herbs wilt too fast? Treat them like a bunch of flowers.",
+   "headline": "WILTING HERBS?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Trim the ends of the stems, then stand them in a glass of water.",
+   "headline": "TRIM AND STAND",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Soft herbs like parsley and coriander do well this way in the fridge.",
+   "headline": "PARSLEY IN FRIDGE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Basil is different. It prefers to stay on the counter, away from the cold.",
+   "headline": "BASIL STAYS OUT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Change the water when it looks cloudy, and loosely cover the leaves with a bag.",
+   "headline": "FRESH WATER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try it with your next bunch of herbs, and share this with someone who cooks.",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Keep Fresh Herbs Longer With This Simple Trick 🌿",
+  "description": "Store your fresh herbs like a bunch of flowers so they stay green and ready to use. A small kitchen habit that makes a big difference.",
+  "tags": [
+   "kitchen tips",
+   "fresh herbs",
+   "food storage",
+   "cooking hacks"
+  ]
+ },
+ "category": "food"
+}

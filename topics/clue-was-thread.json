@@ -1,0 +1,61 @@
+{
+ "id": "clue-was-thread",
+ "title": "Clue Was Thread",
+ "label": "A CLUE WAS ONCE THREAD",
+ "beats": [
+  {
+   "say": "The word clue once meant a ball of thread. Here is why.",
+   "headline": "CLUE WAS THREAD",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "In older English, a clew was a ball of yarn or thread.",
+   "headline": "A BALL OF YARN",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "In an ancient Greek story, a hero used thread to find his way out of a maze.",
+   "headline": "OUT OF THE MAZE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "So a ball of thread came to mean something that guides you to an answer.",
+   "headline": "A GUIDE TO ANSWERS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Over time, the spelling changed to clue, the word detectives use today.",
+   "headline": "CLEW BECOMES CLUE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try spotting a clue in a puzzle today, and share this with someone who loves mysteries.",
+   "headline": "FIND A CLUE",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Word Clue Once Meant Thread 🧶",
+  "description": "Long ago, a clue was a ball of thread. Learn how it became the word for solving mysteries.",
+  "tags": [
+   "word origins",
+   "etymology",
+   "english words",
+   "fun facts",
+   "language"
+  ]
+ },
+ "category": "language"
+}

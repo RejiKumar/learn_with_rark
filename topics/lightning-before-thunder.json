@@ -1,0 +1,61 @@
+{
+ "id": "lightning-before-thunder",
+ "title": "Lightning Before Thunder",
+ "label": "FLASH FIRST, BOOM LATER",
+ "beats": [
+  {
+   "say": "Why do you see lightning before you hear the thunder?",
+   "headline": "FLASH THEN BOOM",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Lightning and thunder actually happen at the same moment, in the same place.",
+   "headline": "SAME MOMENT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Thunder is the boom made when lightning heats the air so fast it expands suddenly.",
+   "headline": "WHAT THUNDER IS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Light travels incredibly fast, so the flash reaches your eyes almost instantly.",
+   "headline": "LIGHT IS FAST",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Sound is much slower, so the rumble arrives later, especially when the storm is far away.",
+   "headline": "SOUND IS SLOWER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Next storm, watch safely from indoors and notice the gap. Share this with someone who loves storms!",
+   "headline": "NOTICE THE GAP",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why Lightning Comes Before Thunder ⚡",
+  "description": "Lightning and thunder happen together, so why do we see the flash first? Here is the simple science of light and sound.",
+  "tags": [
+   "lightning",
+   "thunder",
+   "storms",
+   "science",
+   "everyday science"
+  ]
+ },
+ "category": "science"
+}

@@ -1,0 +1,61 @@
+{
+ "id": "why-stars-twinkle",
+ "title": "Why Stars Twinkle",
+ "label": "WHY STARS TWINKLE",
+ "beats": [
+  {
+   "say": "Stars twinkle, but planets usually shine steady. Here is why.",
+   "headline": "TWINKLE OR NOT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Starlight travels a very long way, then passes through our moving air.",
+   "headline": "LONG JOURNEY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Warm and cool air bends that tiny point of light, making it flicker.",
+   "headline": "AIR BENDS LIGHT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Planets are much closer, so they look like tiny discs, not single points.",
+   "headline": "PLANETS ARE CLOSER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Their light comes from a wider spot, so the wobble mostly evens out and they shine calmly.",
+   "headline": "STEADY GLOW",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "On a clear night, find a bright dot that does not twinkle. It may be a planet! Share this with a friend.",
+   "headline": "SPOT A PLANET",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why Do Stars Twinkle but Planets Don't? ✨",
+  "description": "Our moving air makes starlight flicker, while planets usually shine steady. Learn a simple trick to spot a planet in the night sky.",
+  "tags": [
+   "why stars twinkle",
+   "stargazing",
+   "planets",
+   "astronomy",
+   "night sky"
+  ]
+ },
+ "category": "space"
+}

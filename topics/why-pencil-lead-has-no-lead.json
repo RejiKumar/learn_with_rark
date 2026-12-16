@@ -1,0 +1,60 @@
+{
+ "id": "why-pencil-lead-has-no-lead",
+ "title": "Pencil Lead Mystery",
+ "label": "THERE IS NO LEAD IN IT",
+ "beats": [
+  {
+   "say": "Pencil lead has no lead in it at all. So why the name?",
+   "headline": "NO LEAD INSIDE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The dark core is actually graphite, a soft form of carbon mixed with clay.",
+   "headline": "IT IS GRAPHITE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Long ago, people found graphite and thought it was a kind of lead.",
+   "headline": "AN OLD MISTAKE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "They called it black lead, and the name simply stuck around ever since.",
+   "headline": "THE NAME STUCK",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Graphite is great for writing because its thin layers slide off easily onto paper.",
+   "headline": "LAYERS THAT SLIDE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Next time you sharpen a pencil, tell someone this fact. And share this video with a friend!",
+   "headline": "SHARE THE FACT",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why Pencil Lead Has No Lead In It ✏️",
+  "description": "Pencils never had lead inside. Here is where the name came from.",
+  "tags": [
+   "pencil history",
+   "everyday inventions",
+   "fun facts",
+   "graphite"
+  ]
+ },
+ "category": "history"
+}

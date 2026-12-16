@@ -1,0 +1,61 @@
+{
+ "id": "affect-vs-effect",
+ "title": "Affect Or Effect",
+ "label": "NEVER MIX THESE UP AGAIN",
+ "beats": [
+  {
+   "say": "Affect or effect? Here is an easy way to never mix them up.",
+   "headline": "AFFECT OR EFFECT?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Most of the time, affect is a verb. It is the action. Noise can affect your sleep.",
+   "headline": "AFFECT IS ACTION",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Effect is usually a noun. It is the result. Noise has an effect on your sleep.",
+   "headline": "EFFECT IS RESULT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Here is the trick: A for action, E for end result.",
+   "headline": "A AND E TRICK",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "There are rare exceptions, but this simple trick works for everyday writing.",
+   "headline": "WORKS EVERY DAY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Write one sentence using each word today, and share this with someone who mixes them up.",
+   "headline": "TRY IT NOW",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Affect or Effect? The Easy Trick ✍️",
+  "description": "A simple memory trick to tell affect and effect apart. Use it in your everyday writing.",
+  "tags": [
+   "english tips",
+   "grammar",
+   "affect vs effect",
+   "common mistakes",
+   "writing"
+  ]
+ },
+ "category": "language"
+}

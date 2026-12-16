@@ -1,0 +1,61 @@
+{
+ "id": "why-ice-floats",
+ "title": "Why Ice Floats",
+ "label": "WHY DOES ICE FLOAT?",
+ "beats": [
+  {
+   "say": "Why does ice float when most solids sink in their own liquid?",
+   "headline": "ICE FLOATS?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Water is made of tiny molecules that move around freely when it is liquid.",
+   "headline": "TINY MOLECULES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "As water freezes, those molecules lock into a neat, open pattern with lots of space.",
+   "headline": "OPEN PATTERN",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "That extra space makes ice lighter for its size than the liquid water around it.",
+   "headline": "LIGHTER THAN WATER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "That is why ponds freeze on top first, giving fish calm water to live in below.",
+   "headline": "PONDS FREEZE TOP",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Drop an ice cube in a glass of water and watch it bob. Then share this video!",
+   "headline": "TRY IT NOW",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why Does Ice Float on Water? 🧊",
+  "description": "Learn the surprising reason frozen water floats instead of sinking. It is all about how water molecules line up when they freeze.",
+  "tags": [
+   "ice",
+   "water",
+   "science",
+   "everyday science",
+   "kids science"
+  ]
+ },
+ "category": "science"
+}

@@ -1,0 +1,60 @@
+{
+ "id": "why-the-moon-changes-shape",
+ "title": "Moon Changing Shape",
+ "label": "THE MOON NEVER CHANGES SHAPE",
+ "beats": [
+  {
+   "say": "The Moon does not really change shape. So why does it look different?",
+   "headline": "SAME MOON",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The Moon makes no light of its own. It shines because sunlight bounces off it.",
+   "headline": "BORROWED LIGHT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The side facing the Sun is always lit, like a ball under a lamp.",
+   "headline": "ALWAYS LIT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "As the Moon travels around Earth, we see different amounts of that bright side.",
+   "headline": "CHANGING VIEW",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "See the whole lit side? That is a full moon. See almost none? That is a new moon.",
+   "headline": "FULL TO NEW",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Tonight, look at the Moon's shape, then check again next week. Share this with someone curious!",
+   "headline": "LOOK UP TONIGHT",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why Does the Moon Change Shape? 🌙",
+  "description": "The Moon is always round, but we see different parts of its sunlit side. Here is the simple reason behind the Moon's phases.",
+  "tags": [
+   "moon phases",
+   "astronomy for kids",
+   "space facts",
+   "night sky"
+  ]
+ },
+ "category": "space"
+}

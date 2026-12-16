@@ -1,0 +1,61 @@
+{
+ "id": "what-shooting-stars-are",
+ "title": "Shooting Stars Explained",
+ "label": "SHOOTING STARS ARE NOT STARS",
+ "beats": [
+  {
+   "say": "A shooting star is not a star at all.",
+   "headline": "NOT A STAR",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "It is a tiny bit of space dust or rock, often smaller than a pebble.",
+   "headline": "SPACE DUST",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "It zooms into the air around Earth very fast and heats up.",
+   "headline": "SUPER FAST",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "That heat makes it glow, leaving a bright streak across the night sky.",
+   "headline": "A GLOWING STREAK",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Most burn up high above us. Showers happen when Earth passes through trails of dust left by comets.",
+   "headline": "METEOR SHOWERS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "On a clear night, sit somewhere dark, let your eyes adjust, and watch for a streak. Share this with a stargazing friend!",
+   "headline": "MAKE A WISH",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "What Is a Shooting Star Really? 🌠",
+  "description": "Shooting stars are tiny bits of space dust glowing as they rush through the air high above us. Here is how they work and how to spot one.",
+  "tags": [
+   "shooting stars",
+   "meteors",
+   "meteor shower",
+   "stargazing",
+   "space facts"
+  ]
+ },
+ "category": "space"
+}

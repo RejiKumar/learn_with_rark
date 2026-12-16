@@ -1,0 +1,60 @@
+{
+ "id": "hook-and-loop-fastener-burrs",
+ "title": "Burrs to Fasteners",
+ "label": "INVENTED ON A DOG WALK",
+ "beats": [
+  {
+   "say": "That ripping fastener on your shoes came from a walk with a dog.",
+   "headline": "A DOG WALK IDEA",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "A Swiss engineer noticed tiny burrs from plants kept sticking to his dog's fur.",
+   "headline": "STICKY BURRS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "He looked closely and saw each burr had lots of tiny hooks.",
+   "headline": "TINY HOOKS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The hooks grabbed onto loops in the fur, holding on tight.",
+   "headline": "HOOKS MEET LOOPS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "He copied the idea, making one strip of hooks and one strip of soft loops.",
+   "headline": "COPYING NATURE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Look closely at a fastener at home and spot the hooks. Then share this with a curious friend!",
+   "headline": "SPOT THE HOOKS",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Shoe Fastener That Came From a Dog Walk 🐕",
+  "description": "A walk in nature led to the hook and loop fastener. See how plant burrs inspired it.",
+  "tags": [
+   "inventions",
+   "history of things",
+   "nature inspired",
+   "fun facts"
+  ]
+ },
+ "category": "history"
+}

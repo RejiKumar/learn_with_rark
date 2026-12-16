@@ -1,0 +1,74 @@
+{
+ "id": "0-news-20261216-gemini-computer-use-free-mac",
+ "title": "Gemini Does Chores",
+ "label": "AI NOW DOES YOUR CHORES",
+ "item": 31,
+ "beats": [
+  {
+   "say": "Google's Gemini can now do boring computer chores for you, free.",
+   "headline": "BORING CHORES? DONE",
+   "footage": "laptop on desk",
+   "visual": {
+    "type": "phone",
+    "title": "BORING CHORES? DONE"
+   }
+  },
+  {
+   "say": "Google says computer use is now free in the Gemini app on Mac.",
+   "headline": "NOW FREE ON MAC",
+   "footage": "hands typing laptop",
+   "visual": {
+    "type": "phone",
+    "title": "NOW FREE ON MAC"
+   }
+  },
+  {
+   "say": "It works in a background window, so you can keep doing your own thing.",
+   "headline": "WORKS IN BACKGROUND",
+   "footage": "person working at desk",
+   "visual": {
+    "type": "phone",
+    "title": "WORKS IN BACKGROUND"
+   }
+  },
+  {
+   "say": "You can watch a live preview from your chat, to see exactly what it is doing.",
+   "headline": "WATCH LIVE PREVIEW",
+   "footage": "close up computer screen",
+   "visual": {
+    "type": "phone",
+    "title": "WATCH LIVE PREVIEW"
+   }
+  },
+  {
+   "say": "Google's example is pulling specs from a PDF to fill out web forms. Think tedious, repetitive tasks.",
+   "headline": "FILLS OUT FORMS",
+   "footage": "hands filling paperwork",
+   "visual": {
+    "type": "phone",
+    "title": "FILLS OUT FORMS"
+   }
+  },
+  {
+   "say": "Mac user? Try it on one small chore today, and watch the preview. Send this to someone who hates repetitive work.",
+   "headline": "TRY IT TODAY",
+   "footage": "cozy home office evening",
+   "visual": {
+    "type": "phone",
+    "title": "TRY IT TODAY"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Gemini now does computer chores for free 🤖",
+  "description": "Google says Gemini's computer use is now free in its Mac app. It can handle repetitive tasks in a background window while you watch a live preview.\n\nSource: The Verge - https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free\nMade with AI tools. Illustrated by RARK.\n#Shorts #TechNews #RARK",
+  "tags": [
+   "Gemini",
+   "Google",
+   "Mac",
+   "AI tools",
+   "tech news"
+  ]
+ },
+ "source": "The Verge"
+}

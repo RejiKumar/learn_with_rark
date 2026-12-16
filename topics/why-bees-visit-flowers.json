@@ -1,0 +1,60 @@
+{
+ "id": "why-bees-visit-flowers",
+ "title": "Bees and Flowers",
+ "label": "WHAT BEES DO ALL DAY",
+ "beats": [
+  {
+   "say": "Why do bees spend all day visiting flowers?",
+   "headline": "BUSY LITTLE BEES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Flowers make a sweet liquid called nectar, and bees collect it for food.",
+   "headline": "SWEET NECTAR",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Honey bees carry nectar back to the hive and slowly turn it into honey.",
+   "headline": "MAKING HONEY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "While they feed, tiny grains of pollen stick to their fuzzy bodies.",
+   "headline": "POLLEN HITCHHIKERS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "When a bee visits the next flower, that pollen helps the plant make seeds and fruit.",
+   "headline": "SEEDS AND FRUIT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try planting a few flowers on a windowsill or balcony for visiting bees. Share this video with a friend who gardens!",
+   "headline": "PLANT FOR BEES",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why Bees Visit Flowers All Day 🐝",
+  "description": "Bees collect nectar for food and carry pollen that helps plants make seeds and fruit. Here is how it works, simply explained.",
+  "tags": [
+   "bees",
+   "pollination",
+   "nature facts",
+   "gardening"
+  ]
+ },
+ "category": "nature"
+}

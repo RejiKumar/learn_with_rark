@@ -1,0 +1,60 @@
+{
+ "id": "ask-what-they-think",
+ "title": "What Do You Think",
+ "label": "ANSWER WHY WITH A QUESTION",
+ "beats": [
+  {
+   "say": "When your child asks why, try asking a question back.",
+   "headline": "ASK BACK",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Gently say, what do you think? Then really listen to their answer.",
+   "headline": "REALLY LISTEN",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Their guesses show you how they are making sense of the big world around them.",
+   "headline": "SEE THEIR THINKING",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Wrong guesses are fine. Thinking out loud is the skill you are building.",
+   "headline": "GUESSING IS GOOD",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Then explore together. Look it up, test it gently, or ask someone who knows.",
+   "headline": "EXPLORE TOGETHER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try it with the very next why question you hear today. And share this with a parent friend.",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Answer Your Child's Why With a Question 🤔",
+  "description": "A simple way to grow your child's curiosity. Ask what they think, listen, then explore the answer together.",
+  "tags": [
+   "parenting tips",
+   "curiosity",
+   "kids learning",
+   "family"
+  ]
+ },
+ "category": "kids"
+}

@@ -1,0 +1,61 @@
+{
+ "id": "why-we-have-seasons",
+ "title": "Why Seasons Happen",
+ "label": "THE REAL REASON FOR SEASONS",
+ "beats": [
+  {
+   "say": "Why is summer warm and winter cold?",
+   "headline": "SUMMER VS WINTER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "It is not because Earth gets closer to the Sun, as many people think.",
+   "headline": "COMMON MYTH",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Earth is tilted, so as it travels around the Sun, different parts lean toward it.",
+   "headline": "EARTH IS TILTED",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "When your part of the world leans toward the Sun, days are longer and sunlight hits more directly.",
+   "headline": "LEANING IN",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "That brings summer, while leaning away brings shorter, cooler days and winter.",
+   "headline": "LEANING AWAY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Tonight, shine a flashlight on a tilted ball and watch where the light falls. Share this with someone curious!",
+   "headline": "TRY IT TONIGHT",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Real Reason We Have Seasons 🌍",
+  "description": "Seasons happen because Earth is tilted, not because it gets closer to the Sun. A quick, simple explanation for the whole family.",
+  "tags": [
+   "seasons",
+   "earth science",
+   "nature facts",
+   "science for kids",
+   "weather"
+  ]
+ },
+ "category": "nature"
+}
