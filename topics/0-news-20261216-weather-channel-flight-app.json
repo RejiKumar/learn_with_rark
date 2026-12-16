@@ -1,0 +1,73 @@
+{
+ "id": "0-news-20261216-weather-channel-flight-app",
+ "title": "Flight Delay App",
+ "label": "KNOW WHY FLIGHTS ARE LATE",
+ "item": 13,
+ "beats": [
+  {
+   "say": "Flying this holiday season? Your iPhone can now tell you why flights get delayed.",
+   "headline": "FLIGHT DELAYS?",
+   "footage": "busy airport terminal",
+   "visual": {
+    "type": "phone",
+    "title": "FLIGHT DELAYS?"
+   }
+  },
+  {
+   "say": "The Weather Channel just released a new flight tracking app for iPhone and iPad.",
+   "headline": "NEW FLIGHT APP",
+   "footage": "hands holding phone",
+   "visual": {
+    "type": "phone",
+    "title": "NEW FLIGHT APP"
+   }
+  },
+  {
+   "say": "It can tell you how likely your flight is to be delayed, and it also explains why.",
+   "headline": "DELAY ODDS AND WHY",
+   "footage": "departure board airport",
+   "visual": {
+    "type": "phone",
+    "title": "DELAY ODDS AND WHY"
+   }
+  },
+  {
+   "say": "That means fewer surprises. You can plan ahead and leave a little earlier.",
+   "headline": "FEWER SURPRISES",
+   "footage": "suitcase wheeling airport",
+   "visual": {
+    "type": "phone",
+    "title": "FEWER SURPRISES"
+   }
+  },
+  {
+   "say": "It arrives just in time for holiday travel, so it could save you stress.",
+   "headline": "HOLIDAY TRAVEL",
+   "footage": "airplane window clouds",
+   "visual": {
+    "type": "phone",
+    "title": "HOLIDAY TRAVEL"
+   }
+  },
+  {
+   "say": "If you fly soon, try it today, and send this video to someone travelling.",
+   "headline": "TRY IT TODAY",
+   "footage": "tablet on table travel",
+   "visual": {
+    "type": "phone",
+    "title": "TRY IT TODAY"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "New app explains why flights get delayed ✈️",
+  "description": "The Weather Channel has released a new flight tracking app for iPhone and iPad. It shows how likely your flight is to be delayed and why.\n\nSource: 9to5Mac - https://9to5mac.com/2026/12/15/flights-by-the-weather-channel-iphone-ipad/\nMade with AI tools. Stock footage: Pexels.\n#Shorts #TechNews #RARK",
+  "tags": [
+   "flight delays",
+   "iPhone apps",
+   "holiday travel",
+   "tech news"
+  ]
+ },
+ "source": "9to5Mac"
+}
