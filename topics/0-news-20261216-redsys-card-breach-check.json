@@ -1,0 +1,74 @@
+{
+ "id": "0-news-20261216-redsys-card-breach-check",
+ "title": "Card Breach Check",
+ "label": "HACKERS HIT A PAYMENT COMPANY",
+ "item": 19,
+ "beats": [
+  {
+   "say": "A payment company says hackers got into part of its system.",
+   "headline": "PAYMENT BREACH",
+   "footage": "hands holding credit card",
+   "visual": {
+    "type": "phone",
+    "title": "PAYMENT BREACH"
+   }
+  },
+  {
+   "say": "Redsys is a Spanish company that processes online card payments.",
+   "headline": "REDSYS",
+   "footage": "online shopping laptop desk",
+   "visual": {
+    "type": "phone",
+    "title": "REDSYS"
+   }
+  },
+  {
+   "say": "Reports say data for about 500,000 payment cards was exposed in the breach.",
+   "headline": "500,000 CARDS",
+   "footage": "padlock on keyboard",
+   "visual": {
+    "type": "phone",
+    "title": "500,000 CARDS"
+   }
+  },
+  {
+   "say": "That does not mean your money is gone. A quick check is simply smart.",
+   "headline": "STAY CALM",
+   "footage": "person relaxing with phone",
+   "visual": {
+    "type": "phone",
+    "title": "STAY CALM"
+   }
+  },
+  {
+   "say": "Open your banking app and scan recent payments for charges you do not recognise.",
+   "headline": "CHECK PAYMENTS",
+   "footage": "hands scrolling phone banking",
+   "visual": {
+    "type": "phone",
+    "title": "CHECK PAYMENTS"
+   }
+  },
+  {
+   "say": "Turn on purchase alerts too. If something looks wrong, call your bank. Do this today, and send this to someone who shops online.",
+   "headline": "DO IT TODAY",
+   "footage": "city street at night",
+   "visual": {
+    "type": "phone",
+    "title": "DO IT TODAY"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Card data breach: do this quick check 💳",
+  "description": "A Spanish payment company says hackers breached part of its online payment system, and reports say 500,000 cards were exposed. Here is the simple check to do today.\n\nSource: BleepingComputer - https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/\nMade with AI tools. Stock footage: Pexels.\n#Shorts #TechNews #RARK",
+  "tags": [
+   "data breach",
+   "online safety",
+   "credit card",
+   "cybersecurity",
+   "tech news"
+  ]
+ },
+ "source": "BleepingComputer"
+}
