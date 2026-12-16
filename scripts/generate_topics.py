@@ -67,9 +67,54 @@ def validate(t, existing):
     if not t.get("label") or len(t["label"].split()) > 7: errs.append("bad label")
     return errs
 
+EVERYDAY = {"food": "food and cooking: kitchen habits, storing ingredients, simple cooking ideas. No health or diet claims",
+            "nature": "nature: how plants, animals, weather and the seasons work",
+            "science": "everyday science: why ordinary things happen",
+            "kids": "ideas for parents and families: learning games, curiosity, good habits. Speak to the adult, not the child"}
+EVERYDAY_SYSTEM = """You write scripts for the YouTube Shorts channel RARK: short, useful, friendly videos for adults and families, in plain simple English.
+Return ONLY a JSON array of topic objects, no prose and no code fences. Each object:
+{"id": "kebab-case-slug", "title": "2-4 word working name", "label": "on-screen hook, max 6 words, ALL CAPS",
+ "beats": [ {"say": "...", "headline": "2-4 words, ALL CAPS"} ],
+ "youtube": {"title": "under 60 characters, one emoji at the end", "description": "1-2 plain sentences", "tags": ["3 to 5 tags"]}}
+Rules: exactly 6 beats; the six "say" lines total 80 to 95 words; beat 1 is a hook of 14 words or fewer; the last beat asks the viewer
+to try one small thing and to share the video. Only well-established facts. No numbers, statistics or brand names. No medical,
+legal, financial or political claims. Nothing frightening or risky to copy at home."""
+
+
+def stock_everyday(client, per=3, low=2):
+    """Keeps at least `low` unpublished topics in every everyday category."""
+    for cat, brief in EVERYDAY.items():
+        try:
+            ready = 0
+            for i in unpublished():
+                with open(os.path.join(ROOT, "topics", i + ".json"), encoding="utf-8") as f:
+                    ready += json.load(f).get("category") == cat
+            if ready >= low:
+                continue
+            ids, titles = load_ids()
+            msg = client.messages.create(model=MODEL, max_tokens=16000, system=EVERYDAY_SYSTEM, messages=[{"role": "user", "content":
+                f"Write {per} NEW topics about {brief}. Do not repeat or closely overlap these: " + "; ".join(titles) + "."}])
+            text = "".join(b.text for b in msg.content if b.type == "text").strip()
+            for t in json.loads(re.sub(r"^```(?:json)?|```$", "", text, flags=re.M).strip()):
+                t["category"] = cat
+                for b in t.get("beats", []):
+                    b["visual"] = {"type": "bulb"}
+                errs = validate(t, set(ids))
+                if errs:
+                    print("rejected", t.get("id"), errs); continue
+                with open(os.path.join(ROOT, "topics", t["id"] + ".json"), "w", encoding="utf-8") as f:
+                    json.dump(t, f, ensure_ascii=False, indent=1)
+                ids.append(t["id"]); print("wrote", cat, t["id"])
+        except Exception as e:  # never block the daily run
+            print("could not stock", cat, type(e).__name__, str(e)[:200])
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--min", type=int, default=6); ap.add_argument("--count", type=int, default=6)
     a = ap.parse_args()
+    if os.environ.get("ANTHROPIC_API_KEY"):
+        import anthropic
+        stock_everyday(anthropic.Anthropic())
     left = len(unpublished())
     if left >= a.min:
         print(f"{left} unpublished topics left; nothing to generate."); return
