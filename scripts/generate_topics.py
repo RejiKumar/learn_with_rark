@@ -70,7 +70,12 @@ def validate(t, existing):
 EVERYDAY = {"food": "food and cooking: kitchen habits, storing ingredients, simple cooking ideas. No health or diet claims",
             "nature": "nature: how plants, animals, weather and the seasons work",
             "science": "everyday science: why ordinary things happen",
-            "kids": "ideas for parents and families: learning games, curiosity, good habits. Speak to the adult, not the child"}
+            "kids": "ideas for parents and families: learning games, curiosity, good habits. Speak to the adult, not the child",
+            "space": "space and astronomy: planets, the moon, stars and the sky",
+            "history": "history of everyday things and inventions. Settled facts only, no wars, politics or religion",
+            "geography": "geography: rivers, mountains, oceans, maps and climates. No disputed borders",
+            "language": "English words and everyday expressions: meanings, common mistakes, where words come from",
+            "life": "life skills: organising, learning, communication and good manners"}
 EVERYDAY_SYSTEM = """You write scripts for the YouTube Shorts channel RARK: short, useful, friendly videos for adults and families, in plain simple English.
 Return ONLY a JSON array of topic objects, no prose and no code fences. Each object:
 {"id": "kebab-case-slug", "title": "2-4 word working name", "label": "on-screen hook, max 6 words, ALL CAPS",
