@@ -179,7 +179,10 @@ def set_space(c):
 SETS = {"courtyard": set_courtyard, "home": set_home, "office": set_office, "night": set_night,
         "kitchen": set_kitchen, "forest": set_forest, "space": set_space}
 CATEGORY_SETS = {"food": ["kitchen", "home", "courtyard"], "nature": ["forest", "courtyard", "forest"],
-                 "science": ["space", "office", "night"], "kids": ["home", "courtyard", "forest"]}
+                 "science": ["space", "office", "night"], "kids": ["home", "courtyard", "forest"],
+                 "space": ["space", "night", "space"], "history": ["courtyard", "home", "night"],
+                 "geography": ["forest", "courtyard", "office"], "language": ["office", "home", "courtyard"],
+                 "life": ["home", "kitchen", "office"]}
 
 # ---------------------------------------------------------------- characters (RARK's own: Anu and Appu)
 CAST = {
