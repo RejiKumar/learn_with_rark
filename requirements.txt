@@ -6,3 +6,4 @@ requests
 cairocffi
 numpy
 opencv-python-headless
+pillow
