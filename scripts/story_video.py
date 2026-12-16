@@ -12,6 +12,7 @@ import json, math, os, random, re, subprocess, sys
 import cairocffi as cairo
 import cv2
 import numpy as np
+from PIL import Image, ImageDraw, ImageFont
 
 W, H, FPS, FADE = 1080, 1920, 30, 0.35
 FONT = os.environ.get("RARK_FONT", "Noto Sans")
@@ -191,7 +192,7 @@ CAST = {
 }
 
 
-def person(c, who, x, y, s, mood, t, look=0.0, phone=False):
+def person(c, who, x, y, s, mood, t, look=0.0, phone=False, talk=0.0, speaking=False):
     """(x, y) is the point between the feet; height is about 900*s."""
     p = CAST[who]
     bob = math.sin(t * 2.2 + len(who)) * 5
@@ -202,11 +203,14 @@ def person(c, who, x, y, s, mood, t, look=0.0, phone=False):
         box(c, d * 62 - 34, -230, 68, 215, 30, p["bottom"])
         oval(c, d * 70, -14, 62, 30, "3b241a")
     c.translate(0, bob)
+    breath = math.sin(t * 2.2) * .007
+    c.translate(0, -200); c.scale(1 - breath, 1 + breath); c.translate(0, 200)
+    g = min(1.0, max(0.0, t * 2 - .4)) * (.5 + .5 * math.sin(t * 2.6)) if speaking else 0.0  # hand gesture while talking
     # arms behind the body
     hand_r = (128, -360) if not phone else (58, -340)
     for d in (-1, 1):
-        hx, hy = (-150, -250) if d < 0 else (hand_r if phone else (150, -250))
-        line(c, [(d * 105, -440), (d * 185, -340), (hx, hy)], 62, p["top"])
+        hx, hy = (-150 - 75 * g, -250 - 170 * g) if d < 0 else (hand_r if phone else (150, -250))
+        line(c, [(d * 105, -440), (d * (185 + (30 * g if d < 0 else 0)), -340), (hx, hy)], 62, p["top"])
         oval(c, hx, hy, 34, 34, p["skin"])
     c.move_to(-95, -480); c.curve_to(-150, -440, -150, -260, -140, -200)
     c.curve_to(-60, -170, 60, -170, 140, -200); c.curve_to(150, -260, 150, -440, 95, -480); c.close_path()
@@ -219,7 +223,8 @@ def person(c, who, x, y, s, mood, t, look=0.0, phone=False):
         oval(c, -12, -320, 34, 30, p["skin"]); oval(c, 66, -322, 30, 28, p["skin"])
     box(c, -36, -520, 72, 70, 20, p["shade"])
     hx, hy = look * 14, -665
-    c.translate(hx, hy)
+    c.translate(hx, hy + talk * 6)
+    c.translate(0, 150); c.rotate(.045 * math.sin(t * 1.3 + len(who)) + look * .02); c.translate(0, -150)
     if who == "anu":
         oval(c, 0, 18, 212, 214, p["hair"])
         oval(c, 168, -120, 74, 74, p["hair"]); oval(c, 122, -150, 20, 20, p["trim"])
@@ -239,7 +244,7 @@ def person(c, who, x, y, s, mood, t, look=0.0, phone=False):
     c.close_path(); fill(c, p["hair"])
     if who == "appu":
         oval(c, -20, -175, 70, 40, p["hair"]); oval(c, 55, -170, 55, 34, p["hair"])
-    ex = look * 12
+    ex = look * 12 + (0, 0, 5, 0, -5, 0)[int(t / .9 + len(who)) % 6]  # small glances
     brow = {"worried": (-18, 8), "surprised": (-24, -20), "happy": (-4, -2), "calm": (0, 0)}[mood]
     for d in (-1, 1):
         cx = d * 66 + ex
@@ -256,7 +261,11 @@ def person(c, who, x, y, s, mood, t, look=0.0, phone=False):
     if who == "appu":
         line(c, [(ex - 14, 20), (ex + 14, 20)], 9, "33241c")
     line(c, [(ex - 6, 70), (ex + 6, 82), (ex + 14, 68)], 8, p["shade"])
-    if mood == "happy":
+    if talk > .08:
+        oval(c, ex, 128, 30 - 6 * talk, 6 + 26 * talk, "6e2620")
+        if talk > .45:
+            oval(c, ex, 128 + 17 * talk, 17, 9 * talk, "d9604f")
+    elif mood == "happy":
         c.new_path(); c.move_to(ex - 46, 108); c.curve_to(ex - 30, 172, ex + 30, 172, ex + 46, 108); c.close_path(); fill(c, "6e2620")
         oval(c, ex, 143, 22, 11, "d9604f")
     elif mood == "worried":
@@ -270,12 +279,30 @@ def person(c, who, x, y, s, mood, t, look=0.0, phone=False):
 
 # ---------------------------------------------------------------- close-up props
 def fit_text(c, text, x, y, size, maxw, col):
+    if not text.isascii():  # Indian scripts need real text shaping, which cairo's simple text call lacks
+        return shaped_text(c, text, x, y, size, maxw, col)
     c.select_font_face(FONT, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
     c.set_font_size(size)
     w = c.text_extents(text)[2]
     if w > maxw:
         c.set_font_size(size * maxw / w); w = maxw
     c.move_to(x - w / 2, y); c.set_source_rgba(*rgb(col)); c.show_text(text)
+
+
+def shaped_text(c, text, x, y, size, maxw, col):
+    script = "Tamil" if any("\u0b80" <= ch <= "\u0bff" for ch in text) else "Malayalam" if any("\u0d00" <= ch <= "\u0d7f" for ch in text) else "Devanagari"
+    font = ImageFont.truetype(f"/usr/share/fonts/truetype/noto/NotoSans{script}-Bold.ttf", int(size), layout_engine=ImageFont.Layout.RAQM)
+    l, t, r, b = font.getbbox(text)
+    img = Image.new("RGBA", (r - l + 8, b - t + 8), (0, 0, 0, 0))
+    ImageDraw.Draw(img).text((4 - l, 4 - t), text, font=font, fill=tuple(int(col[i:i + 2], 16) for i in (0, 2, 4)) + (255,))
+    a = np.array(img, np.float32)
+    bgra = np.dstack([a[:, :, 2::-1] * a[:, :, 3:] / 255, a[:, :, 3]]).astype(np.uint8)
+    h, w = bgra.shape[:2]
+    surf = cairo.ImageSurface.create_for_data(memoryview(bgra).cast("B"), cairo.FORMAT_ARGB32, w, h)
+    k = min(1.0, maxw / w)
+    c.save(); c.translate(x - w * k / 2, y - size * .36 - h * k / 2); c.scale(k, k)
+    c.set_source_surface(surf, 0, 0); c.paint(); c.restore()
+    surf.finish()
 
 
 def prop_phone(c, t, title, mood):
@@ -356,7 +383,7 @@ def prop_card(c, t, title, category):
 
 # ---------------------------------------------------------------- directing
 def direct(beat, i, n, warm_set, category="tech"):
-    say = beat.get("say", "").lower()
+    say = str(beat.get("say_en") or beat.get("say", "")).lower()
     has = lambda pat: re.search(r"\b(" + pat + r")", say)  # noqa: E731
     mood = "calm"
     if has("scam|warn|fake|steal|stolen|risk|danger|attack|breach|leak|hack|catch|careful|suspicious|never|don't|lost|problem|flaw|bug"):
@@ -382,9 +409,11 @@ def direct(beat, i, n, warm_set, category="tech"):
 
 
 class Scene:
-    def __init__(self, st, beat, i, start, end, category="tech"):
-        self.st, self.i, self.start, self.end, self.category = st, i, start, end, category
-        self.title = str(beat.get("headline") or (beat.get("visual") or {}).get("title") or "RARK").upper()[:22]
+    def __init__(self, st, beat, i, start, end, category="tech", words=()):
+        self.st, self.i, self.start, self.end, self.category, self.words = st, i, start, end, category, words
+        self.title = str(beat.get("headline") or (beat.get("visual") or {}).get("title") or "RARK").upper()
+        if self.title.isascii():
+            self.title = self.title[:22]
         random.seed(i * 97 + 5)
         self.bg = np.zeros((H, W, 4), np.uint8)
         surf = cairo.ImageSurface.create_for_data(memoryview(self.bg).cast('B'), cairo.FORMAT_ARGB32, W, H)
@@ -396,13 +425,25 @@ class Scene:
         self.surf = cairo.ImageSurface.create_for_data(memoryview(self.buf).cast('B'), cairo.FORMAT_ARGB32, W, H)
         self.dust = [(random.uniform(0, W), random.uniform(0, H), random.uniform(2, 7), random.uniform(.2, 6.3)) for _ in range(46)]
 
+    def mouth(self, now):
+        for w in self.words:
+            if w["s"] <= now < w["e"]:
+                d = max(.05, w["e"] - w["s"])
+                beats = max(1, round(d / .17))  # roughly one opening per syllable
+                return (.35 + .65 * abs(math.sin(math.pi * beats * (now - w["s"]) / d)))
+        return 0.0
+
     def frame(self, now):
         t = now - self.start
-        np.copyto(self.buf, self.bg)
+        drift = 22 * math.sin(now * .35 + self.i)  # the background moves apart from the people, for depth
+        cv2.warpAffine(self.bg, np.float32([[1.05, 0, -27 + drift], [0, 1.05, -48]]), (W, H), dst=self.buf,
+                       flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
         self.surf.mark_dirty()
         c = cairo.Context(self.surf)
         shot, mood = self.st["shot"], self.st["mood"]
         lead, friend = ("anu", "appu") if (self.i // 2) % 2 == 0 else ("appu", "anu")
+        talk = self.mouth(now)
+        enter = (1 - min(1.0, t / .6)) ** 3  # ease in at the start of each scene
         if shot == "phone":
             prop_phone(c, t, self.title, mood)
         elif shot == "card":
@@ -410,13 +451,19 @@ class Scene:
         elif shot == "lock":
             prop_lock(c, t, mood)
         elif shot == "duo":
-            person(c, lead, 320, 1540, .96, mood, t, look=1, phone=self.category == "tech")
-            person(c, friend, 790, 1540, .9, "happy" if mood == "happy" else "surprised", t, look=-1)
+            person(c, lead, 320, 1540, .96, mood, t, look=1, phone=self.category == "tech", talk=talk, speaking=True)
+            person(c, friend, 790 + 260 * enter, 1540, .9, "happy" if mood == "happy" else "surprised", t, look=-1)
         else:
-            person(c, lead, 540, 1680, 1.34, mood, t, phone=self.category == "tech" and mood != "happy")
+            person(c, lead, 540, 1680 + 90 * enter, 1.34, mood, t, phone=self.category == "tech" and mood != "happy", talk=talk, speaking=True)
         for x, y, r, ph in self.dust:
             a = .18 + .22 * (0.5 + 0.5 * math.sin(now * 1.3 + ph))
             oval(c, (x + 26 * math.sin(now * .4 + ph)) % W, (y - now * 14 * (r / 5)) % H, r, r, "fff0c4", a)
+        if self.st["set"] in ("forest", "courtyard"):  # falling leaves
+            for j in range(7):
+                ly = (now * (70 + j * 9) + j * 330) % 1500
+                lx = (j * 167 + 60 * math.sin(now * 1.4 + j)) % W
+                c.save(); c.translate(lx, ly); c.rotate(math.sin(now * 2 + j)); c.scale(1, .45)
+                c.new_path(); c.arc(0, 0, 17, 0, 2 * math.pi); c.restore(); fill(c, "8e9a3c", .85)
         self.surf.flush()
         k = min(1.0, max(0.0, t / max(.1, self.end - self.start)))
         k = k * k * (3 - 2 * k)
@@ -446,12 +493,16 @@ def esc(s):
 COLOURS = ["&H4FD2FF&", "&HA98CFF&", "&H8CE6A6&", "&HF2C58F&"]  # yellow, pink, green, blue (ASS is BGR)
 
 
+FONTS = {"ta": "Noto Sans Tamil", "ml": "Noto Sans Malayalam", "hi": "Noto Sans Devanagari"}
+
+
 def build_ass(topic, timing):
     D = timing["duration"]
+    FONT_ = FONTS.get(topic.get("language"), FONT)
     head = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "WrapStyle: 0", "ScaledBorderAndShadow: yes", "",
             "[V4+ Styles]",
             "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-            f"Style: Cap,{FONT},76,&H00F4FBFF,&H00F4FBFF,&H00101C30,&H78000000,-1,0,0,0,100,100,0,0,1,5,3,8,110,110,1400,1",
+            f"Style: Cap,{FONT_},76,&H00F4FBFF,&H00F4FBFF,&H00101C30,&H78000000,-1,0,0,0,100,100,0,0,1,5,3,8,110,110,1400,1",
             f"Style: Tag,{FONT},34,&H50F4FBFF,&H50F4FBFF,&H80101C30,&H00000000,-1,0,0,0,100,100,6,0,1,2,0,8,60,60,110,1",
             f"Style: Src,{FONT},32,&H30F4FBFF,&H30F4FBFF,&H00101C30,&H00000000,0,0,0,0,100,100,0,0,1,3,0,2,90,90,250,1",
             "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
@@ -492,11 +543,11 @@ def main(topic_path, project):
         start = 0.0 if i == 0 else b["start"]
         end = tb[i + 1]["start"] if i + 1 < len(tb) else D
         beat = topic["beats"][i]
-        scenes.append(Scene(direct(beat, i, len(tb), warm, category), beat, i, start, end, category))
+        scenes.append(Scene(direct(beat, i, len(tb), warm, category), beat, i, start, end, category, b.get("words", [])))
     open(os.path.join(project, "sub.ass"), "w", encoding="utf-8").write(build_ass(topic, timing))
     vig = make_vignette()
     enc = subprocess.Popen(["ffmpeg", "-nostdin", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS),
-                            "-i", "-", "-vf", "subtitles=sub.ass,format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+                            "-i", "-", "-vf", "ass=sub.ass:shaping=complex,format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
                             "-movflags", "+faststart", "video.mp4"], stdin=subprocess.PIPE, cwd=project)
     cur = 0
     for f in range(math.ceil(D * FPS)):
