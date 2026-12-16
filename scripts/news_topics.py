@@ -159,7 +159,7 @@ def main():
     t["id"] = tid
     t["source"] = item["source"]
     t["youtube"]["description"] = (t["youtube"]["description"].strip() + f"\n\nSource: {item['source']} - {item['link']}"
-                                   "\nMade with AI tools. Stock footage: Pexels.\n#Shorts #TechNews #RARK")
+                                   "\nMade with AI tools. Illustrated by RARK.\n#Shorts #TechNews #RARK")
     json.dump(t, open(os.path.join(ROOT, "topics", tid + ".json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     os.makedirs(os.path.dirname(USED), exist_ok=True)
     json.dump(sorted(used | {item["link"]}), open(USED, "w"), indent=1)
