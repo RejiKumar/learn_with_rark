@@ -1,0 +1,74 @@
+{
+ "id": "0-news-20261218-card-skimming-websites",
+ "title": "Card Skimming Warning",
+ "label": "YOUR CARD COULD BE COPIED",
+ "item": 7,
+ "beats": [
+  {
+   "say": "Hackers are sneaking card-stealing tricks onto real websites.",
+   "headline": "CARD THEFT WARNING",
+   "footage": "hands typing card laptop",
+   "visual": {
+    "type": "phone",
+    "title": "CARD THEFT WARNING"
+   }
+  },
+  {
+   "say": "Reports say over 100 websites were infected in recent weeks, and the attacks are getting stealthier.",
+   "headline": "100+ SITES HIT",
+   "footage": "city street night",
+   "visual": {
+    "type": "phone",
+    "title": "100+ SITES HIT"
+   }
+  },
+  {
+   "say": "It's called card skimming. When you type your card details, criminals can quietly copy them.",
+   "headline": "CARD SKIMMING",
+   "footage": "credit card closeup",
+   "visual": {
+    "type": "phone",
+    "title": "CARD SKIMMING"
+   }
+  },
+  {
+   "say": "The website can look completely normal, even one you know and trust.",
+   "headline": "LOOKS NORMAL",
+   "footage": "person shopping online phone",
+   "visual": {
+    "type": "phone",
+    "title": "LOOKS NORMAL"
+   }
+  },
+  {
+   "say": "So check your card statement often, and turn on payment alerts in your bank app.",
+   "headline": "CHECK AND ALERT",
+   "footage": "hands using phone app",
+   "visual": {
+    "type": "phone",
+    "title": "CHECK AND ALERT"
+   }
+  },
+  {
+   "say": "See a charge you don't recognise? Call your bank. Turn on those alerts today, and send this to someone who shops online.",
+   "headline": "DO IT TODAY",
+   "footage": "padlock on desk",
+   "visual": {
+    "type": "phone",
+    "title": "DO IT TODAY"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Hackers Are Stealing Cards on Real Websites 💳",
+  "description": "Reports say more than 100 websites were infected with stealthier card skimming attacks. Check your statements and turn on payment alerts today.\n\nSource: Ars Technica - https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/\nMade with AI tools. Illustrated by RARK.\n#Shorts #TechNews #RARK",
+  "tags": [
+   "card skimming",
+   "online shopping safety",
+   "scam warning",
+   "cybersecurity",
+   "tech news"
+  ]
+ },
+ "source": "Ars Technica"
+}
