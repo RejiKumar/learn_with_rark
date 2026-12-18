@@ -1,21 +1,21 @@
-"""Shuffles Shorts across English, Tamil, Malayalam and Hindi, and translates a topic with Claude."""
+"""Shuffles Shorts across English, Tamil, and Malayalam, and translates a topic with Claude."""
 import json, os, random, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-NAMES = {"ta": "Tamil", "ml": "Malayalam", "hi": "Hindi"}
-EDGE = {"ta": "ta-IN-ValluvarNeural", "ml": "ml-IN-MidhunNeural", "hi": "hi-IN-MadhurNeural"}
-GOOGLE = {"ta": "ta-IN-Wavenet-B", "ml": "ml-IN-Wavenet-B", "hi": "hi-IN-Wavenet-B"}
+NAMES = {"ta": "Tamil", "ml": "Malayalam"}
+EDGE = {"ta": "ta-IN-ValluvarNeural", "ml": "ml-IN-MidhunNeural"}
+GOOGLE = {"ta": "ta-IN-Wavenet-B", "ml": "ml-IN-Wavenet-B"}
 
 
 def choose_language():
-    """Every block of four videos covers all four languages, in a shuffled order. RARK_LANG forces one."""
+    """Every block of three videos covers all three languages, in a shuffled order. RARK_LANG forces one."""
     if os.environ.get("RARK_LANG"):
         return os.environ["RARK_LANG"]
     path = os.path.join(ROOT, "state", "published.json")
     n = len(json.load(open(path))) if os.path.exists(path) else 0
-    order = ["en", "ta", "ml", "hi"]
-    random.Random(n // 4).shuffle(order)
-    return order[n % 4]
+    order = ["en", "ta", "ml"]
+    random.Random(n // 3).shuffle(order)
+    return order[n % 3]
 
 
 def localize(topic, lang):
