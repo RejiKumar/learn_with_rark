@@ -1,0 +1,60 @@
+{
+ "id": "reading-contour-lines",
+ "title": "Contour Lines Explained",
+ "label": "MAP LINES SHOW HILLS",
+ "beats": [
+  {
+   "say": "Those wiggly lines on hiking maps secretly show you the shape of hills.",
+   "headline": "WIGGLY MAP LINES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "They are called contour lines, and each one joins places at the same height.",
+   "headline": "SAME HEIGHT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Walk along one line, and you would stay level, never going up or down.",
+   "headline": "STAY LEVEL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "When the lines are packed close together, the ground is steep.",
+   "headline": "CLOSE MEANS STEEP",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Spread far apart, the slope is gentle, and rings inside rings often mark a hilltop.",
+   "headline": "FIND THE HILLTOP",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Open any map with these lines and find the steepest spot. Then share this with a map lover!",
+   "headline": "FIND THE STEEP",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "How to Read the Wiggly Lines on Maps 🗺️",
+  "description": "Contour lines show how high and steep the land is. Learn to read them in seconds.",
+  "tags": [
+   "maps",
+   "geography",
+   "hiking",
+   "map reading"
+  ]
+ },
+ "category": "geography"
+}

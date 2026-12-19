@@ -1,0 +1,60 @@
+{
+ "id": "why-mountain-tops-are-cold",
+ "title": "Cold Mountain Tops",
+ "label": "CLOSER TO SUN, BUT COLDER?",
+ "beats": [
+  {
+   "say": "Mountains are closer to the sun, so why are their tops so cold?",
+   "headline": "COLD UP HIGH",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The sun mostly warms the ground first, and the ground then warms the air above it.",
+   "headline": "GROUND WARMS AIR",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Air near the ground is squeezed tight by all the air pressing down from above.",
+   "headline": "SQUEEZED AIR",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Higher up, less air presses down, so the air spreads out and cools.",
+   "headline": "SPREADING AIR COOLS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "That cold, thin air keeps high peaks chilly, so snow can last even in summer.",
+   "headline": "SUMMER SNOW",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Next time you see a snowy mountain, notice where the snow begins. Share this with a curious friend!",
+   "headline": "SPOT THE SNOW",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why Are Mountain Tops So Cold? 🏔️",
+  "description": "Mountain tops are closer to the sun, yet colder. Here is the simple reason why.",
+  "tags": [
+   "geography",
+   "mountains",
+   "science for kids",
+   "weather"
+  ]
+ },
+ "category": "geography"
+}

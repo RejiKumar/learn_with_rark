@@ -1,0 +1,61 @@
+{
+ "id": "why-sea-breezes-happen",
+ "title": "The Sea Breeze",
+ "label": "WHY BEACHES FEEL BREEZY",
+ "beats": [
+  {
+   "say": "Ever notice a cool breeze blowing in from the sea on sunny afternoons?",
+   "headline": "COOL SEA BREEZE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "On a sunny day, land warms up much faster than the water does.",
+   "headline": "LAND WARMS FAST",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Warm air over the land rises, leaving room for air to move in.",
+   "headline": "WARM AIR RISES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Cooler air from over the sea flows in to fill that space, and that is the sea breeze.",
+   "headline": "COOL AIR RUSHES IN",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "At night it often flips, because land cools faster, so a gentle breeze blows out to sea.",
+   "headline": "NIGHT FLIP",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "On your next beach trip, feel which way the wind blows. Share this with someone who loves the coast!",
+   "headline": "FEEL THE WIND",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why the Beach Is Always Breezy 🌊",
+  "description": "Land and sea warm up at different speeds, and that creates the sea breeze.",
+  "tags": [
+   "ocean",
+   "weather",
+   "geography",
+   "beach",
+   "science"
+  ]
+ },
+ "category": "geography"
+}
