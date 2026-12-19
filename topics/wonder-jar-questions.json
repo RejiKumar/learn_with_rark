@@ -1,0 +1,60 @@
+{
+ "id": "wonder-jar-questions",
+ "title": "The Wonder Jar",
+ "label": "KEEP A WONDER JAR",
+ "beats": [
+  {
+   "say": "Your child asks endless questions? Keep a wonder jar on the kitchen table.",
+   "headline": "ENDLESS QUESTIONS?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "When a question pops up and you cannot answer, write it on paper.",
+   "headline": "WRITE IT DOWN",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Drop it in the jar instead of brushing it aside.",
+   "headline": "INTO THE JAR",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Later, pull out a question and find the answer together, in a book or by asking someone.",
+   "headline": "FIND OUT TOGETHER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Your child learns that not knowing is fine, and that finding out is fun.",
+   "headline": "CURIOSITY WINS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Start your jar tonight with the next question you hear, and share this with a curious family.",
+   "headline": "START TONIGHT",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Wonder Jar: Save Your Child's Big Questions 🫙",
+  "description": "A simple jar that turns tricky questions into fun family discoveries. Great for curious kids and busy parents.",
+  "tags": [
+   "parenting tips",
+   "curiosity",
+   "family learning",
+   "kids questions"
+  ]
+ },
+ "category": "kids"
+}

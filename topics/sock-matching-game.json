@@ -1,0 +1,60 @@
+{
+ "id": "sock-matching-game",
+ "title": "Sock Matching Game",
+ "label": "LAUNDRY BECOMES A GAME",
+ "beats": [
+  {
+   "say": "Turn the laundry pile into a learning game your child will enjoy.",
+   "headline": "LAUNDRY GAME",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Tip the clean socks onto the bed and race to find matching pairs.",
+   "headline": "RACE TO MATCH",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Matching quietly builds sorting skills, attention to detail, and patience for small learners.",
+   "headline": "SKILLS IN DISGUISE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Make it harder by sorting by colour, size, or whose socks they are.",
+   "headline": "LEVEL IT UP",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Talk as you go, naming patterns, stripes, and shades to grow their words.",
+   "headline": "TALK IT THROUGH",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try a sock race with the next laundry load, and share this video with a busy family.",
+   "headline": "TRY A SOCK RACE",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Turn Laundry Into a Learning Game 🧦",
+  "description": "Matching socks can build sorting skills and new words. An easy game for families with young children.",
+  "tags": [
+   "learning games",
+   "kids activities",
+   "parenting tips",
+   "family fun"
+  ]
+ },
+ "category": "kids"
+}

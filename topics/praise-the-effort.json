@@ -1,0 +1,60 @@
+{
+ "id": "praise-the-effort",
+ "title": "Praise The Effort",
+ "label": "PRAISE THIS, NOT CLEVER",
+ "beats": [
+  {
+   "say": "Try praising how your child worked, not just how clever they are.",
+   "headline": "PRAISE THE WORK",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Effort is something children can control, so praise for it feels fair and within reach.",
+   "headline": "THEY CAN CONTROL IT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Say things like, you kept going even when it was tricky.",
+   "headline": "YOU KEPT GOING",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Or, I noticed you tried a new way to solve it.",
+   "headline": "NAME WHAT YOU SAW",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "This helps children see mistakes as a normal part of learning, rather than a sign to give up.",
+   "headline": "MISTAKES ARE OKAY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Next time you praise, name the effort you saw, and share this with another parent.",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Praise Effort, Not Just Clever 👏",
+  "description": "A small change in how you praise can help children keep trying. Simple words any parent can use today.",
+  "tags": [
+   "parenting",
+   "praise",
+   "growth mindset",
+   "good habits"
+  ]
+ },
+ "category": "kids"
+}
