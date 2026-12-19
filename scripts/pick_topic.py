@@ -15,6 +15,7 @@ def category(topic_id):
 
 state = os.path.join(ROOT, "state", "published.json")
 done = json.load(open(state)) if os.path.exists(state) else []
+done += [x for x in os.environ.get("RARK_SKIP", "").split(",") if x]  # e.g. the video just made for YouTube
 ids = sorted(os.path.basename(p)[:-5] for p in glob.glob(os.path.join(ROOT, "topics", "*.json")))
 todo = [i for i in ids if i not in done]
 start = (ORDER.index(category(done[-1])) + 1) if done and category(done[-1]) in ORDER else 0
