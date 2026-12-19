@@ -1,0 +1,60 @@
+{
+ "id": "why-apples-turn-brown",
+ "title": "Browning Apple Slices",
+ "label": "WHY CUT APPLES TURN BROWN",
+ "beats": [
+  {
+   "say": "Why does a cut apple turn brown so fast?",
+   "headline": "BROWN SO FAST",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Inside the apple are natural substances that stay safely apart while the fruit is whole.",
+   "headline": "KEPT APART",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "When you cut it, those cells break open and meet the air.",
+   "headline": "CUT MEETS AIR",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Oxygen in the air then starts a reaction that turns the surface brown.",
+   "headline": "A QUICK REACTION",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "A squeeze of lemon juice slows it down, and the apple is still fine to eat.",
+   "headline": "LEMON SLOWS IT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try cutting two slices, add lemon to one, and compare later. Share this with a curious friend!",
+   "headline": "COMPARE TWO SLICES",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why Do Cut Apples Turn Brown? 🍎",
+  "description": "A cut apple meets the air and a natural reaction turns it brown. Learn why, and how a little lemon juice helps.",
+  "tags": [
+   "everyday science",
+   "apples",
+   "kitchen science",
+   "food science"
+  ]
+ },
+ "category": "science"
+}

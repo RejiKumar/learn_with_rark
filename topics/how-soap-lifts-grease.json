@@ -1,0 +1,60 @@
+{
+ "id": "how-soap-lifts-grease",
+ "title": "Soap Grabs Grease",
+ "label": "WHY WATER ALONE FAILS",
+ "beats": [
+  {
+   "say": "Why does water alone never wash grease off a plate?",
+   "headline": "WATER IS NOT ENOUGH",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Oil and water do not mix, so plain water just slides right over the grease.",
+   "headline": "OIL AND WATER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Soap is made of tiny pieces with two different ends.",
+   "headline": "TWO-ENDED HELPERS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "One end loves water. The other end loves oil and grabs onto it.",
+   "headline": "GRAB AND HOLD",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "They surround tiny bits of grease, wrap them up like little parcels, and the water rinses them away.",
+   "headline": "WRAPPED AND RINSED",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try it tonight: rinse a greasy spoon with water, then add soap and watch. Share this with someone curious!",
+   "headline": "TRY IT TONIGHT",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why Soap Beats Grease and Water Doesn't 🧼",
+  "description": "Plain water slides off grease, but soap grabs it and carries it away. Here is the simple science behind washing up.",
+  "tags": [
+   "everyday science",
+   "soap",
+   "how things work",
+   "science for kids"
+  ]
+ },
+ "category": "science"
+}

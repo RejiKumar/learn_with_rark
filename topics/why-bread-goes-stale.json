@@ -1,0 +1,61 @@
+{
+ "id": "why-bread-goes-stale",
+ "title": "Stale Bread Science",
+ "label": "STALE BREAD IS NOT DRY",
+ "beats": [
+  {
+   "say": "Stale bread is not just dry bread. Here is what really happens.",
+   "headline": "NOT JUST DRY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Fresh bread is soft because baking makes its starch soak up water and loosen.",
+   "headline": "SOFT STARCH",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "As bread cools and sits, the starch slowly tightens back into firm, tidy shapes.",
+   "headline": "STARCH TIGHTENS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "That squeezes water out of the starch, so the bread feels hard and crumbly.",
+   "headline": "HARD AND CRUMBLY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The fridge actually speeds this up, but warming bread loosens the starch again for a while.",
+   "headline": "WARMTH HELPS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try toasting or warming a slightly stale slice and feel the difference. Share this with your family!",
+   "headline": "WARM A SLICE",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why Bread Goes Stale (It's Not Just Drying) 🍞",
+  "description": "Bread goes stale because its starch slowly tightens up again. Find out why warming it brings back some softness.",
+  "tags": [
+   "everyday science",
+   "bread",
+   "kitchen science",
+   "food science",
+   "how things work"
+  ]
+ },
+ "category": "science"
+}
