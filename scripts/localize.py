@@ -12,7 +12,7 @@ def choose_language():
     if os.environ.get("RARK_LANG"):
         return os.environ["RARK_LANG"]
     path = os.path.join(ROOT, "state", "published.json")
-    n = len(json.load(open(path))) if os.path.exists(path) else 0
+    n = (len(json.load(open(path))) if os.path.exists(path) else 0) + int(os.environ.get("RARK_LANG_OFFSET", "0") or 0)
     order = ["en", "ta", "ml"]
     random.Random(n // 3).shuffle(order)
     return order[n % 3]
