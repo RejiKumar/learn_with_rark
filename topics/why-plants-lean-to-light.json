@@ -1,0 +1,61 @@
+{
+ "id": "why-plants-lean-to-light",
+ "title": "Plants Chase Light",
+ "label": "WHY PLANTS LEAN TO WINDOWS",
+ "beats": [
+  {
+   "say": "Ever noticed a houseplant leaning toward the window? It is chasing the light.",
+   "headline": "LEANING PLANTS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Plants use light to make their own food, so more light means more energy.",
+   "headline": "LIGHT IS FOOD",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "A plant hormone gathers on the shady side of the stem.",
+   "headline": "SHADY SIDE SIGNAL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "That shady side grows longer cells, so the stem slowly bends toward the sun.",
+   "headline": "THE STEM BENDS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Turn the pot, and over a few days the plant leans back the other way.",
+   "headline": "TURN AND WATCH",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try turning a houseplant a little each week to keep it growing straight, and share this with a plant lover.",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why Your Houseplant Leans Toward the Window 🌱",
+  "description": "Plants bend toward light because of a clever growth trick in their stems. Here is how it works and how to keep your plant straight.",
+  "tags": [
+   "plants",
+   "houseplants",
+   "nature facts",
+   "science for kids",
+   "gardening"
+  ]
+ },
+ "category": "nature"
+}

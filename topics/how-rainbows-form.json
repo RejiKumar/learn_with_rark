@@ -1,0 +1,61 @@
+{
+ "id": "how-rainbows-form",
+ "title": "How Rainbows Form",
+ "label": "THE SECRET OF RAINBOWS",
+ "beats": [
+  {
+   "say": "Rainbows only appear when the sun is behind you. Here is why.",
+   "headline": "SUN AT YOUR BACK",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Sunlight looks white, but it is really a mix of many colors.",
+   "headline": "WHITE LIGHT MIX",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "When light enters a raindrop, it bends and the colors spread apart.",
+   "headline": "LIGHT BENDS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The light bounces off the back of the drop and comes out toward you.",
+   "headline": "BOUNCING BACK",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Each color leaves at a slightly different angle, so they line up in a curved band.",
+   "headline": "COLORS LINE UP",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try spraying a garden hose with the sun at your back to make your own rainbow, and share this video.",
+   "headline": "MAKE A RAINBOW",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "How Raindrops Make a Rainbow 🌈",
+  "description": "Rainbows happen when sunlight bends and bounces inside raindrops. Learn why you always see them with the sun behind you.",
+  "tags": [
+   "rainbow",
+   "weather",
+   "light",
+   "nature facts",
+   "science for kids"
+  ]
+ },
+ "category": "nature"
+}

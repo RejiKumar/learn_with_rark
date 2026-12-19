@@ -1,0 +1,61 @@
+{
+ "id": "why-morning-dew-forms",
+ "title": "Morning Dew",
+ "label": "WET GRASS BUT NO RAIN?",
+ "beats": [
+  {
+   "say": "Why is the grass wet on a clear morning when it never rained?",
+   "headline": "WET GRASS MYSTERY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The air always holds some water as an invisible gas called water vapor.",
+   "headline": "HIDDEN WATER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "On clear nights, grass and leaves lose heat and become colder than the air.",
+   "headline": "COLD LEAVES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "When warm air touches those cold surfaces, the vapor turns back into tiny droplets.",
+   "headline": "DROPLETS FORM",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Clouds act like a blanket, so cloudy nights usually bring less dew.",
+   "headline": "CLOUD BLANKET",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try taking a cold glass from the fridge and watch droplets form on it, then share this with someone curious.",
+   "headline": "SEE IT YOURSELF",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Where Does Morning Dew Come From? 💧",
+  "description": "Dew forms when water in the air meets cold grass overnight. A simple look at a small everyday wonder.",
+  "tags": [
+   "dew",
+   "weather",
+   "nature facts",
+   "science explained",
+   "family learning"
+  ]
+ },
+ "category": "nature"
+}
