@@ -1,0 +1,60 @@
+{
+ "id": "first-mirrors-water",
+ "title": "First Mirrors Ever",
+ "label": "THE FIRST MIRROR WAS WATER",
+ "beats": [
+  {
+   "say": "The very first mirrors were not glass at all. They were water.",
+   "headline": "WATER MIRRORS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "People looked at their reflection in still pools or in bowls of dark water.",
+   "headline": "STILL POOLS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Later, people polished a dark volcanic stone called obsidian until it shone.",
+   "headline": "SHINY STONE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Others polished metals like bronze and copper to make shiny handheld mirrors.",
+   "headline": "POLISHED METAL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Much later, glassmakers coated the back of clear glass with a thin layer of metal, giving clearer reflections.",
+   "headline": "GLASS ARRIVES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Today, look for your reflection in a spoon or a window. Then share this with a friend.",
+   "headline": "FIND YOURSELF",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The First Mirrors Were Water 🪞",
+  "description": "Before glass mirrors, people used still water, polished stone, and shiny metal. Here is how mirrors changed.",
+  "tags": [
+   "mirror history",
+   "inventions",
+   "everyday history",
+   "obsidian"
+  ]
+ },
+ "category": "history"
+}

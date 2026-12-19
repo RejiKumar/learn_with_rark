@@ -1,0 +1,61 @@
+{
+ "id": "star-colors-heat",
+ "title": "Star Colors Explained",
+ "label": "STAR COLORS REVEAL A SECRET",
+ "beats": [
+  {
+   "say": "Stars come in different colors, and each color tells a secret.",
+   "headline": "COLORFUL STARS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "A star's color shows how hot its surface is.",
+   "headline": "COLOR MEANS HEAT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Reddish stars are the coolest. They're still incredibly hot, just less than the rest.",
+   "headline": "RED IS COOLER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Bluish-white stars are the hottest of all, much hotter than our Sun.",
+   "headline": "BLUE IS HOTTEST",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Our Sun sits in the middle. It's a yellowish star, and it's the closest star to us.",
+   "headline": "OUR SUN'S PLACE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "On a clear night, compare a few bright stars and look for reddish and bluish ones. Share this with a stargazing friend!",
+   "headline": "SPOT THE COLORS",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "What Star Colors Tell Us 🔭",
+  "description": "Stars are not all the same color. Their color shows how hot they are, from cooler red to blazing blue.",
+  "tags": [
+   "stars",
+   "star colors",
+   "astronomy",
+   "night sky",
+   "space facts"
+  ]
+ },
+ "category": "space"
+}

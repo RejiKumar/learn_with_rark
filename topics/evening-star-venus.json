@@ -1,0 +1,61 @@
+{
+ "id": "evening-star-venus",
+ "title": "Evening Star Venus",
+ "label": "THAT STAR IS A PLANET",
+ "beats": [
+  {
+   "say": "That bright evening star after sunset? It's often not a star at all.",
+   "headline": "NOT A STAR",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "It's usually the planet Venus, which comes closer to Earth than any other planet.",
+   "headline": "MEET VENUS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Venus doesn't make its own light. It shines by reflecting sunlight like a giant mirror.",
+   "headline": "BORROWED SUNLIGHT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Thick, bright clouds cover the whole planet, so it bounces back lots of light.",
+   "headline": "SHINY CLOUD COVER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "That's why Venus is the brightest natural thing in the night sky after the Moon.",
+   "headline": "SUPER BRIGHT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Look west just after sunset, or east before sunrise, and try to spot Venus. Share this with someone who loves the sky!",
+   "headline": "FIND VENUS TONIGHT",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Evening Star Is Actually a Planet ✨",
+  "description": "That bright light after sunset is often Venus, not a star. Learn why it shines so brightly and where to look.",
+  "tags": [
+   "venus",
+   "evening star",
+   "astronomy",
+   "planets",
+   "stargazing"
+  ]
+ },
+ "category": "space"
+}

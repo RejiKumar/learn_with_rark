@@ -1,0 +1,60 @@
+{
+ "id": "paper-from-plant-fibers",
+ "title": "Story Of Paper",
+ "label": "BEFORE PAPER EXISTED",
+ "beats": [
+  {
+   "say": "Before paper existed, people wrote on stone, clay, bark, and even animal skins.",
+   "headline": "BEFORE PAPER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Paper was first made in ancient China, from plant fibers soaked in water.",
+   "headline": "BORN IN CHINA",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Workers mashed the fibers into pulp, spread it thin on a screen, and let it dry.",
+   "headline": "PULP TO SHEET",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "It was light, cheap, and easy to carry, so ideas could travel much farther.",
+   "headline": "IDEAS TRAVEL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Over many centuries, papermaking spread along trade routes to the Middle East and then Europe.",
+   "headline": "SPREADING WIDE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Today, tear a scrap of paper and look closely at its fuzzy fibers. Then share this with a curious friend.",
+   "headline": "LOOK CLOSER",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "How Paper Was First Made 📜",
+  "description": "Paper began as mashed plant fibers in ancient China. Here is how it changed the way ideas travel.",
+  "tags": [
+   "history of paper",
+   "inventions",
+   "everyday history",
+   "papermaking"
+  ]
+ },
+ "category": "history"
+}

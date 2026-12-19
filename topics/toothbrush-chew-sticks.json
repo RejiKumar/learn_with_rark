@@ -1,0 +1,60 @@
+{
+ "id": "toothbrush-chew-sticks",
+ "title": "Toothbrush Before Plastic",
+ "label": "TOOTHBRUSHES STARTED AS TWIGS",
+ "beats": [
+  {
+   "say": "Long before toothbrushes, people cleaned their teeth by chewing on twigs.",
+   "headline": "TWIGS FIRST",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "They frayed the end of a small stick until it was soft and brushy.",
+   "headline": "FRAYED ENDS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "These chew sticks were used in many parts of the world, and some people still use them.",
+   "headline": "STILL USED",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Centuries ago in China, people tied stiff animal hairs to a handle of bone or bamboo.",
+   "headline": "BRISTLES ARRIVE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Much later, plastic bristles replaced animal hair, and brushes became easy to make for everyone.",
+   "headline": "PLASTIC BRISTLES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Tonight, take a moment to look at your toothbrush bristles. Then share this with someone who brushes too.",
+   "headline": "TAKE A LOOK",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Toothbrushes Started As Twigs 🪥",
+  "description": "People once cleaned their teeth with chewed twigs. Here is how the toothbrush slowly took shape.",
+  "tags": [
+   "toothbrush history",
+   "inventions",
+   "everyday history",
+   "chew sticks"
+  ]
+ },
+ "category": "history"
+}

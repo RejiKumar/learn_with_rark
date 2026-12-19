@@ -1,0 +1,61 @@
+{
+ "id": "moon-same-face",
+ "title": "Moon's Same Face",
+ "label": "WHY WE NEVER SEE THE MOON'S BACK",
+ "beats": [
+  {
+   "say": "Have you noticed the Moon always shows us the same face?",
+   "headline": "SAME FACE ALWAYS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "It's not standing still. The Moon spins as it travels around Earth.",
+   "headline": "THE MOON SPINS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "But it spins at just the right speed to match its trip around us.",
+   "headline": "PERFECT MATCH",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "So the same side always points toward Earth, night after night, year after year.",
+   "headline": "FACING US FOREVER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Long ago, Earth's pull slowed the Moon's spin until both speeds matched. Scientists call this tidal locking.",
+   "headline": "TIDAL LOCKING",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Next clear night, find the dark patches on the Moon and check they stay put. Share this with a fellow sky-watcher!",
+   "headline": "SPOT THE PATCHES",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why We Always See the Same Side of the Moon 🌕",
+  "description": "The Moon spins, so why does it always show us the same face? Here is the simple answer, called tidal locking.",
+  "tags": [
+   "moon",
+   "astronomy",
+   "space facts",
+   "tidal locking",
+   "science for kids"
+  ]
+ },
+ "category": "space"
+}
