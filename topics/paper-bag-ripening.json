@@ -1,0 +1,61 @@
+{
+ "id": "paper-bag-ripening",
+ "title": "Paper Bag Ripening",
+ "label": "RIPEN FRUIT FASTER",
+ "beats": [
+  {
+   "say": "Got hard fruit that will not ripen? A paper bag can help.",
+   "headline": "HARD FRUIT?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Some fruits, like bananas and avocados, give off a natural gas as they ripen.",
+   "headline": "A NATURAL GAS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "That gas tells nearby fruit to ripen too, so they help each other along.",
+   "headline": "FRUIT HELPS FRUIT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Put the hard fruit in a paper bag and fold the top closed.",
+   "headline": "BAG IT UP",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The bag holds the gas close, and paper still lets the fruit breathe. Check it each day.",
+   "headline": "CHECK DAILY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try it with one hard avocado this week, and share this with someone who loves fruit.",
+   "headline": "TRY IT AND SHARE",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Ripen Hard Fruit With a Paper Bag 🥑",
+  "description": "A simple kitchen trick to help hard fruit ripen faster. All you need is a paper bag.",
+  "tags": [
+   "kitchen tips",
+   "fruit",
+   "ripening",
+   "food storage",
+   "cooking hacks"
+  ]
+ },
+ "category": "food"
+}

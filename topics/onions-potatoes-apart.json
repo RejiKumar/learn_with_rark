@@ -1,0 +1,61 @@
+{
+ "id": "onions-potatoes-apart",
+ "title": "Onions And Potatoes",
+ "label": "STOP STORING THESE TOGETHER",
+ "beats": [
+  {
+   "say": "Do your potatoes sprout fast? Their neighbor might be the problem.",
+   "headline": "SPROUTING POTATOES?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Many people store onions and potatoes together in one basket.",
+   "headline": "ONE BASKET",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "But onions give off moisture and gas that can make potatoes sprout and soften sooner.",
+   "headline": "BAD NEIGHBORS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Keep them in separate spots, each somewhere cool, dark and dry, away from the stove.",
+   "headline": "KEEP APART",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Potatoes like a dark cupboard or a paper bag. Onions like open air, so a basket works well.",
+   "headline": "WHERE EACH GOES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try moving them apart today, and share this with someone who keeps them together.",
+   "headline": "TRY IT AND SHARE",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why Onions and Potatoes Should Live Apart 🧅",
+  "description": "Storing onions and potatoes together can make potatoes sprout sooner. Here is a simple way to store them.",
+  "tags": [
+   "food storage",
+   "kitchen tips",
+   "potatoes",
+   "onions",
+   "pantry"
+  ]
+ },
+ "category": "food"
+}

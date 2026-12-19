@@ -1,0 +1,60 @@
+{
+ "id": "clean-as-you-go",
+ "title": "Clean As You Go",
+ "label": "NO MORE DISH MOUNTAIN",
+ "beats": [
+  {
+   "say": "Hate the big pile of dishes after dinner? Try cleaning as you go.",
+   "headline": "DISH PILE?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "While something simmers or bakes, you often have a few spare minutes.",
+   "headline": "SPARE MINUTES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Use them to wash a bowl, wipe the counter, or put ingredients back.",
+   "headline": "SMALL JOBS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Keep a sink of warm soapy water ready, so small jobs take seconds.",
+   "headline": "BE READY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "By the time you sit down to eat, most of the mess is already gone.",
+   "headline": "MESS GONE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try washing one thing while you wait next time you cook, and share this with a busy friend.",
+   "headline": "TRY IT AND SHARE",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Clean As You Cook, Relax After Dinner 🍽️",
+  "description": "A simple kitchen habit that saves you from a big pile of dishes. Use the waiting time while you cook.",
+  "tags": [
+   "kitchen habits",
+   "cooking tips",
+   "cleaning",
+   "home tips"
+  ]
+ },
+ "category": "food"
+}
