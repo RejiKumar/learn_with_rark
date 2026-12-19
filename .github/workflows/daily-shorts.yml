@@ -92,15 +92,6 @@ jobs:
           YT_PRIVACY: ${{ vars.YT_PRIVACY || 'public' }}
         run: python scripts/upload.py "out/${{ steps.pick.outputs.id }}/upload.json"
 
-      - name: Upload to Instagram (skipped until the IG secrets exist)
-        if: github.event_name == 'schedule' || inputs.upload
-        continue-on-error: true
-        env:
-          IG_USER_ID: ${{ secrets.IG_USER_ID }}
-          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
-          IG_HOST: ${{ secrets.IG_HOST || vars.IG_HOST || 'graph.facebook.com' }}
-        run: python scripts/upload_instagram.py "out/${{ steps.pick.outputs.id }}/upload.json"
-
       - name: Record it as published
         if: github.event_name == 'schedule' || inputs.upload
         run: |
@@ -113,6 +104,71 @@ jobs:
           git config user.email "rark-bot@users.noreply.github.com"
           git add state topics
           git commit -m "Published ${{ steps.pick.outputs.id }}"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push && exit 0
+            sleep 5
+          done
+          exit 1
+
+      # A second, different video for Instagram: another topic, language, cast and places.
+      - name: Pick the Instagram topic
+        id: pick2
+        continue-on-error: true
+        env:
+          RARK_SKIP: ${{ steps.pick.outputs.id }}
+        run: |
+          TOPIC=$(python scripts/pick_topic.py)
+          echo "topic=$TOPIC" >> "$GITHUB_OUTPUT"
+          echo "id=$(basename "$TOPIC" .json)" >> "$GITHUB_OUTPUT"
+
+      - name: Make the Instagram video
+        id: make2
+        if: steps.pick2.outcome == 'success'
+        continue-on-error: true
+        env:
+          RARK_DSF: ${{ vars.RARK_DSF || '0.5' }}
+          RARK_WORLD_SEED: ig
+          RARK_LANG_OFFSET: ${{ (github.event_name == 'schedule' || inputs.upload) && '0' || '1' }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
+          GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
+          GOOGLE_TTS_VOICE: ${{ vars.GOOGLE_TTS_VOICE }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: python scripts/make_video.py "${{ steps.pick2.outputs.topic }}" "out/${{ steps.pick2.outputs.id }}"
+
+      - name: Keep the Instagram video for 30 days
+        if: steps.make2.outcome == 'success'
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.pick2.outputs.id }}
+          path: |
+            out/${{ steps.pick2.outputs.id }}/final.mp4
+            out/${{ steps.pick2.outputs.id }}/upload.json
+          retention-days: 30
+
+      - name: Upload to Instagram
+        id: ig
+        if: steps.make2.outcome == 'success' && (github.event_name == 'schedule' || inputs.upload)
+        continue-on-error: true
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_HOST: ${{ secrets.IG_HOST || vars.IG_HOST || 'graph.facebook.com' }}
+        run: python scripts/upload_instagram.py "out/${{ steps.pick2.outputs.id }}/upload.json"
+
+      - name: Record the Instagram video as published
+        if: steps.ig.outcome == 'success'
+        run: |
+          python - <<'PY'
+          import json
+          p = "state/published.json"
+          d = json.load(open(p)); d.append("${{ steps.pick2.outputs.id }}"); json.dump(d, open(p, "w"), indent=1)
+          PY
+          git config user.name "rark-bot"
+          git config user.email "rark-bot@users.noreply.github.com"
+          git add state topics
+          git commit -m "Published ${{ steps.pick2.outputs.id }} (Instagram)"
           for i in 1 2 3 4 5; do
             git pull --rebase origin main && git push && exit 0
             sleep 5
