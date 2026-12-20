@@ -1,0 +1,60 @@
+{
+ "id": "window-means-wind-eye",
+ "title": "Window Means Wind Eye",
+ "label": "THE SECRET INSIDE WINDOW",
+ "beats": [
+  {
+   "say": "The word window hides a little picture inside it. Can you see it?",
+   "headline": "A HIDDEN PICTURE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Window comes from an old Norse word that meant wind eye.",
+   "headline": "WIND EYE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Long ago, many homes had a simple hole in the roof or wall.",
+   "headline": "A HOLE IN THE WALL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "It let smoke out, light in, and wind blow through, like an eye looking out.",
+   "headline": "AN EYE TO OUTSIDE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The daisy has a hidden picture too. Its name comes from day's eye, because it opens in the morning.",
+   "headline": "DAISY: DAY'S EYE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Next time you look out a window, picture a wind eye. And share this with a curious friend.",
+   "headline": "PICTURE IT",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Hidden Meaning of the Word Window 🪟",
+  "description": "Window comes from an old word meaning wind eye. Discover the picture hiding inside everyday words.",
+  "tags": [
+   "word origins",
+   "etymology",
+   "english words",
+   "fun facts"
+  ]
+ },
+ "category": "language"
+}

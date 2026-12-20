@@ -1,0 +1,60 @@
+{
+ "id": "fewer-or-less",
+ "title": "Fewer Or Less",
+ "label": "FEWER OR LESS?",
+ "beats": [
+  {
+   "say": "Fewer or less? Many people mix them up. Here is the easy trick.",
+   "headline": "FEWER OR LESS?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Use fewer for things you can count, like apples, chairs, or emails.",
+   "headline": "COUNT IT: FEWER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Use less for things you measure but cannot count, like water, time, or noise.",
+   "headline": "MEASURE IT: LESS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "So it's fewer cookies, but less sugar. Fewer cars, but less traffic.",
+   "headline": "SEE THE DIFFERENCE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "A quick test: if you could put a number in front of it, choose fewer.",
+   "headline": "THE NUMBER TEST",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Today, catch yourself saying less or fewer and check it. Then share this with someone who loves words.",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Fewer or Less? The Easy Trick 📝",
+  "description": "A simple way to know when to say fewer and when to say less. Never mix them up again.",
+  "tags": [
+   "english grammar",
+   "fewer vs less",
+   "common mistakes",
+   "learn english"
+  ]
+ },
+ "category": "language"
+}

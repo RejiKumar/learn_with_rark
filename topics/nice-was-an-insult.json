@@ -1,0 +1,61 @@
+{
+ "id": "nice-was-an-insult",
+ "title": "Nice Was An Insult",
+ "label": "NICE USED TO BE RUDE",
+ "beats": [
+  {
+   "say": "Calling someone nice was once an insult. Words can change a lot.",
+   "headline": "NICE WAS RUDE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Nice comes from a Latin word meaning not knowing, and it first meant foolish.",
+   "headline": "IT MEANT FOOLISH",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Over many centuries, it slowly shifted, and today it means kind and pleasant.",
+   "headline": "NOW IT MEANS KIND",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Silly went the other way. Long ago, it meant happy or blessed.",
+   "headline": "SILLY MEANT HAPPY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "So when old books use a word strangely, it may have had a different meaning back then.",
+   "headline": "OLD BOOKS, OLD MEANINGS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Pick a common word today and look up where it came from. Then share this with a word lover.",
+   "headline": "LOOK ONE UP",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Nice Used to Be an Insult 😮",
+  "description": "Some everyday words used to mean something very different. See how nice and silly changed over time.",
+  "tags": [
+   "word origins",
+   "etymology",
+   "english language",
+   "word history",
+   "fun facts"
+  ]
+ },
+ "category": "language"
+}
