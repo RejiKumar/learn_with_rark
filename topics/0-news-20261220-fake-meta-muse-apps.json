@@ -1,0 +1,74 @@
+{
+ "id": "0-news-20261220-fake-meta-muse-apps",
+ "title": "Fake Muse Apps",
+ "label": "FAKE AI APPS STEAL ACCOUNTS",
+ "item": 30,
+ "beats": [
+  {
+   "say": "Fake AI apps on the App Store can hijack your Facebook account.",
+   "headline": "FAKE AI APPS",
+   "footage": "hands holding smartphone",
+   "visual": {
+    "type": "phone",
+    "title": "FAKE AI APPS"
+   }
+  },
+  {
+   "say": "Reports say five fake Meta Muse apps appeared on Apple's App Store.",
+   "headline": "FIVE FAKE APPS",
+   "footage": "scrolling phone app store",
+   "visual": {
+    "type": "phone",
+    "title": "FIVE FAKE APPS"
+   }
+  },
+  {
+   "say": "They can hijack Facebook accounts, even when two-factor login is turned on.",
+   "headline": "2FA NOT ENOUGH",
+   "footage": "padlock on keyboard",
+   "visual": {
+    "type": "phone",
+    "title": "2FA NOT ENOUGH"
+   }
+  },
+  {
+   "say": "So before downloading any new AI app, check who made it. Real Meta apps come from Meta.",
+   "headline": "CHECK THE MAKER",
+   "footage": "person reading phone screen",
+   "visual": {
+    "type": "phone",
+    "title": "CHECK THE MAKER"
+   }
+  },
+  {
+   "say": "Already installed one? Delete it, change your Facebook password, and check which devices are logged in.",
+   "headline": "DELETE, CHANGE, CHECK",
+   "footage": "laptop on desk",
+   "visual": {
+    "type": "phone",
+    "title": "DELETE, CHANGE, CHECK"
+   }
+  },
+  {
+   "say": "Do that check today, and send this video to someone who loves trying new apps.",
+   "headline": "DO IT TODAY",
+   "footage": "city street at night",
+   "visual": {
+    "type": "phone",
+    "title": "DO IT TODAY"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Fake AI apps can hijack Facebook accounts 🚨",
+  "description": "Reports say five fake Meta Muse apps were found on Apple's App Store and can hijack Facebook accounts, even with two-factor login. Here is the simple check to do today.\n\nSource: The Hacker News - https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html\nMade with AI tools. Illustrated by RARK.\n#Shorts #TechNews #RARK",
+  "tags": [
+   "Facebook",
+   "App Store",
+   "scam",
+   "cybersecurity",
+   "AI apps"
+  ]
+ },
+ "source": "The Hacker News"
+}
