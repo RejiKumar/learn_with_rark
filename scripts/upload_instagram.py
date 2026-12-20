@@ -20,14 +20,20 @@ def main(path):
     caption = (meta["title"] + "\n\n" + meta["description"])[:2200]
     video = meta["video"]; size = os.path.getsize(video)
 
-    r = requests.post(f"{base}/{uid}/media", data={"media_type": "REELS", "upload_type": "resumable", "caption": caption,
-                                                   "share_to_feed": "true", "access_token": token}, timeout=60)
-    if r.status_code >= 400: sys.exit(f"Instagram: could not create the container: {r.text}")
-    c = r.json(); cid, uri = c["id"], c["uri"]
-
-    with open(video, "rb") as f:
-        up = requests.post(uri, headers={"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(size)}, data=f, timeout=600)
-    if up.status_code >= 400: sys.exit(f"Instagram: upload failed: {up.text}")
+    cid = None
+    for attempt in range(1, 4):  # a failed upload is retried with a fresh container
+        r = requests.post(f"{base}/{uid}/media", data={"media_type": "REELS", "upload_type": "resumable", "caption": caption,
+                                                       "share_to_feed": "true", "access_token": token}, timeout=60)
+        if r.status_code >= 400: sys.exit(f"Instagram: could not create the container: {r.text}")
+        c = r.json(); cid, uri = c["id"], c["uri"]
+        print(f"instagram: attempt {attempt}, container {cid}, {size} bytes -> {uri.split('?')[0]}", flush=True)
+        with open(video, "rb") as f:
+            up = requests.post(uri, headers={"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(size)},
+                               data=f, timeout=600)
+        print("instagram: upload http", up.status_code, up.text[:300], flush=True)
+        if up.status_code < 400: break
+        if attempt == 3: sys.exit(f"Instagram: upload failed: {up.text}")
+        time.sleep(20 * attempt)
 
     for _ in range(60):  # wait up to ~10 minutes for processing
         s = requests.get(f"{base}/{cid}", params={"fields": "status_code,status", "access_token": token}, timeout=60).json()
