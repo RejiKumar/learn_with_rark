@@ -1,0 +1,61 @@
+{
+ "id": "teach-to-learn",
+ "title": "Teach To Learn",
+ "label": "LEARN IT BY TEACHING IT",
+ "beats": [
+  {
+   "say": "The best way to learn something? Try teaching it to someone else.",
+   "headline": "TEACH TO LEARN",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "When you explain an idea out loud, you have to put it in your own words.",
+   "headline": "YOUR OWN WORDS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "That quickly shows you which parts you really understand, and which parts are still fuzzy.",
+   "headline": "FIND FUZZY PARTS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "No listener nearby? Explain it to a friend, a child, or even a patient pet.",
+   "headline": "ANY LISTENER WORKS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Then go back to the fuzzy parts, and explain again until it feels easy.",
+   "headline": "EXPLAIN AGAIN",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Today, teach someone a little thing you learned this week. And share this video with a fellow learner!",
+   "headline": "TEACH SOMEONE TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Want to Learn Faster? Teach It 📚",
+  "description": "Explaining an idea to someone else shows you what you really know. Try this simple learning habit today.",
+  "tags": [
+   "learning",
+   "study tips",
+   "life skills",
+   "teaching",
+   "memory"
+  ]
+ },
+ "category": "life"
+}

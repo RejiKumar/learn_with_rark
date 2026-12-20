@@ -1,0 +1,61 @@
+{
+ "id": "phone-down-listen",
+ "title": "Phone Down Listening",
+ "label": "HELP PEOPLE FEEL HEARD",
+ "beats": [
+  {
+   "say": "Want people to feel truly heard? Put your phone away.",
+   "headline": "FEEL TRULY HEARD",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "When someone talks while we glance at a screen, they can feel ignored, even if we are listening.",
+   "headline": "SCREENS DISTRACT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Placing your phone face down, or in a pocket, sends a kind, clear message: you matter.",
+   "headline": "YOU MATTER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "It also helps you notice their face, their tone, and the little things they mean.",
+   "headline": "NOTICE MORE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "At meals and in chats, try keeping phones out of sight together.",
+   "headline": "PHONES AWAY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Next time someone speaks to you, put your phone down first. Then share this with your family!",
+   "headline": "PHONE DOWN FIRST",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Simple Habit That Makes People Feel Heard 📱",
+  "description": "Putting your phone away while someone talks is a small act of good manners. It helps people feel they truly matter.",
+  "tags": [
+   "good manners",
+   "communication",
+   "listening",
+   "family",
+   "phone habits"
+  ]
+ },
+ "category": "life"
+}

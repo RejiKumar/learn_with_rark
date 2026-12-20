@@ -1,0 +1,61 @@
+{
+ "id": "night-before-setup",
+ "title": "Night Before Setup",
+ "label": "CALMER MORNINGS START TONIGHT",
+ "beats": [
+  {
+   "say": "Want calmer mornings? The secret starts the night before.",
+   "headline": "CALMER MORNINGS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Mornings are busy, and small choices pile up fast when you are rushing.",
+   "headline": "RUSHED CHOICES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "So each evening, lay out tomorrow's clothes, and pack your bag by the door.",
+   "headline": "PREP THE EVENING",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Put keys, lunch plans, and anything you must remember right where you will see them.",
+   "headline": "KEEP IT VISIBLE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Now your tired evening brain does the thinking, and your sleepy morning brain just follows.",
+   "headline": "THINK AHEAD",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Tonight, set out just your clothes for tomorrow and see how it feels. Share this with someone who hates rushing!",
+   "headline": "TRY IT TONIGHT",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Easy Trick for Calmer Mornings 🌙",
+  "description": "A little setup the night before can make busy mornings feel much smoother. Here is a simple way to start.",
+  "tags": [
+   "organising",
+   "morning routine",
+   "life skills",
+   "family tips",
+   "planning"
+  ]
+ },
+ "category": "life"
+}
