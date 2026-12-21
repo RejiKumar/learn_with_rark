@@ -95,7 +95,7 @@ def main(topic_path, out):
          "split[a][b];[a]scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,boxblur=25:5[bg];"
          "[b]scale=-2:720[fg];[bg][fg]overlay=(W-w)/2:0", "-q:v", "2", thumb])
     yt = t["youtube"]
-    json.dump({"title": yt["title"], "description": yt["description"], "tags": yt.get("tags", []), "categoryId": {"food": "26", "nature": "27", "kids": "27", "history": "27", "geography": "27", "language": "27", "life": "26"}.get(t.get("category"), "28"), "video": final, "thumbnail": thumb, "seconds": round(d, 1)},
+    json.dump({"title": yt["title"], "description": yt["description"], "tags": yt.get("tags", []), "categoryId": {"food": "26", "nature": "27", "kids": "27", "history": "27", "geography": "27", "language": "27", "life": "26", "safety": "27", "society": "27"}.get(t.get("category"), "28"), "video": final, "thumbnail": thumb, "seconds": round(d, 1)},
               open(os.path.join(out, "upload.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     print("done", final, f"{d:.1f}s")
 
