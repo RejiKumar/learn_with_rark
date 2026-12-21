@@ -401,7 +401,10 @@ SET_POOL = {"tech": ["office", "home", "courtyard", "city", "library", "classroo
             "history": ["courtyard", "library", "market", "night", "city"],
             "geography": ["mountain", "beach", "forest", "city", "farm", "market"],
             "language": ["classroom", "library", "office", "market", "courtyard"],
-            "life": ["home", "kitchen", "market", "city", "courtyard", "beach", "office"]}
+            "life": ["home", "kitchen", "market", "city", "courtyard", "beach", "office"],
+            "safety": ["office", "home", "city", "night", "library", "courtyard"],
+            "society": ["city", "classroom", "market", "courtyard", "library", "home", "office"]}
+ADULTS = [("woman", "man"), ("man", "woman"), ("grandpa", "woman"), ("woman", "grandma")]
 
 REGION_SETS = {"ml": ["backwater", "village", "tea_hills", "beach", "market", "home", "kitchen", "classroom", "forest"],
                "ta": ["temple_street", "farm", "beach", "tea_hills", "market", "city", "classroom", "home", "kitchen", "courtyard"]}
@@ -744,6 +747,86 @@ def prop_lock(c, t, mood):
     oval(c, 540, y + 180, 48, 48, "5a3414"); box(c, 516, y + 190, 48, 100, 20, "5a3414")
 
 
+def mascot(c, x, y, s, mood, t, talk=0.0, look=0.0, hat=False):
+    """The channel host: an original red-panda character. (x, y) is the point between the feet; height is about 800*s."""
+    bob = math.sin(t * 2.4) * 5
+    blink = (t % 3.6) < .13
+    sway = math.sin(t * 1.7) * 10
+    c.save(); c.translate(x, y); c.scale(s, s)
+    sh = cairo.RadialGradient(0, 0, 10, 0, 0, 200)
+    sh.add_color_stop_rgba(0, .15, .07, .02, .42); sh.add_color_stop_rgba(1, .15, .07, .02, 0)
+    c.save(); c.scale(1, .17); c.set_source(sh); c.arc(0, 0, 200, 0, 2 * math.pi); c.fill(); c.restore()
+    # striped tail behind the body
+    c.new_path(); c.move_to(70, -140); c.curve_to(250 + sway, -150, 310 + sway, -330, 215 + sway, -430)
+    c.curve_to(190 + sway, -300, 150, -250, 60, -250); c.close_path(); fill(c, "e8782f")
+    for ty, tx in ((-190, 232), (-260, 262), (-340, 262)):
+        oval(c, tx + sway * .8, ty, 30, 11, "a94f1c", .75)
+    # legs and boots
+    for dx in (-62, 62):
+        box(c, dx - 42, -110, 84, 80, 30, "2a58d4")
+        box(c, dx - 54, -52, 108, 54, 26, "e9ecf8"); box(c, dx - 54, -62, 108, 20, 8, "7d96e8")
+    # jacket
+    box(c, -135, -370 + bob, 270, 280, 74, "2f66e8")
+    oval(c, 100, -230 + bob, 38, 110, "1d3fa8", .35); oval(c, -86, -300 + bob, 28, 70, "7aa4ff", .35)
+    box(c, -72, -378 + bob, 144, 52, 24, "1d3fa8")
+    line(c, [(0, -330 + bob), (0, -100)], 6, "1a2f80", .8)
+    box(c, -135, -196, 270, 40, 14, "c9d6ff"); box(c, -54, -204, 108, 56, 16, "6b7790")
+    for dx, col in ((-26, "3ddc84"), (0, "ff5a5a"), (26, "4aa3ff")):
+        oval(c, dx, -176, 8, 8, col)
+    # arms: left hand on the hip, right arm lifts while the host talks
+    line(c, [(-128, -335 + bob), (-188, -250), (-122, -176)], 58, "2f66e8")
+    oval(c, -118, -172, 30, 27, "f08a3c")
+    lift = talk * 70 + 18 * math.sin(t * 3.0) * (1 if talk else 0)
+    line(c, [(128, -335 + bob), (196, -255 - lift * .6), (150 + lift * .3, -180 - lift)], 58, "2f66e8")
+    oval(c, 150 + lift * .3, -176 - lift, 30, 27, "f08a3c")
+    # head
+    c.save(); c.translate(0, bob)
+    for ex in (-108, 108):
+        oval(c, ex, -592, 54, 58, "e8782f"); oval(c, ex * .98, -588, 32, 36, "3b66d9")
+    oval(c, 0, -470, 152, 128, "f08a3c")
+    for sx, ln in ((-34, 34), (0, 46), (34, 34)):
+        line(c, [(sx, -592), (sx * .8, -592 + ln)], 9, "a94f1c", .85)
+    oval(c, -100, -438, 60, 52, "fff4e6"); oval(c, 100, -438, 60, 52, "fff4e6"); oval(c, 0, -416, 84, 62, "fff4e6")
+    for ex in (-54, 54):
+        oval(c, ex, -508, 36, 26, "fff4e6")
+        ey = -478
+        if blink or mood == "happy":
+            c.new_path(); c.arc(ex + look * 5, ey + 8, 16, math.pi * 1.1, math.pi * 1.9)
+            c.set_line_width(7); c.set_source_rgba(*rgb("2a1a14")); c.stroke()
+        else:
+            ry = 24 if mood == "surprised" else 19
+            oval(c, ex + look * 6, ey, 15, ry, "2a1a14"); oval(c, ex + look * 6 + 5, ey - 7, 5, 5, "ffffff")
+    if mood == "worried":
+        line(c, [(-78, -532), (-34, -520)], 7, "a94f1c"); line(c, [(78, -532), (34, -520)], 7, "a94f1c")
+    oval(c, 0, -446, 16, 11, "2a1a14")
+    if talk > .08:
+        oval(c, 0, -414, 24, 8 + talk * 24, "5a1a20"); oval(c, 0, -404 + talk * 8, 13, 5 + talk * 4, "e8667a")
+    else:
+        c.new_path(); c.move_to(-30, -428); c.curve_to(-15, -405, 15, -405, 30, -428)
+        c.set_line_width(6); c.set_source_rgba(*rgb("2a1a14")); c.stroke()
+    if hat:  # a Santa hat for the winter holidays
+        c.new_path(); c.move_to(-142, -562); c.curve_to(-130, -700, 20, -775, 112, -735)
+        c.curve_to(165, -712, 192 + sway, -650, 190 + sway, -606); c.curve_to(172, -590, 152, -574, 142, -562); c.close_path()
+        fill(c, "d63a35"); oval(c, -50, -650, 40, 70, "f06a60", .4)
+        box(c, -154, -592, 308, 56, 28, "fff8f0")
+        oval(c, 190 + sway, -604, 30, 30, "fff8f0")
+    c.restore()
+    c.restore()
+
+
+def bubble(c, x, y, text, tx, ty, t):
+    """A speech bubble centred on (x, y) with its tail pointing at (tx, ty)."""
+    k = min(1.0, t / .35); k = 1 - (1 - k) ** 3
+    w, h = 600, 150
+    c.save(); c.translate(x, y); c.scale(.7 + .3 * k, .7 + .3 * k)
+    px, py = (tx - x) * .6, ty - y
+    box(c, -w / 2 + 6, -h / 2 + 10, w, h, 52, "1a1208", .22)
+    c.new_path(); c.move_to(px - 34, h / 2 - 6); c.line_to(px, py * .5 + h / 2 - 10); c.line_to(px + 34, h / 2 - 6); c.close_path(); fill(c, "fffdf6", .97)
+    box(c, -w / 2, -h / 2, w, h, 52, "fffdf6", .97)
+    fit_text(c, text, 0, 20, 56, w - 80, "24324a")
+    c.restore()
+
+
 CARDS = {"paper": dict(bg="f7ecd2", ink="4a2a14", ac="3f5f8a", lf="5f8a48", frame=None, tilt=0),
          "chalk": dict(bg="2f4a3e", ink="f2f0e4", ac="9fd0e8", lf="9fcf7a", frame="7a4a28", tilt=0),
          "note": dict(bg="f6e07a", ink="4a3414", ac="3f5f8a", lf="4f7a3a", frame=None, tilt=-.045)}
@@ -806,6 +889,19 @@ def prop_card(c, t, title, category, style="paper"):
     elif category == "life":
         c.move_to(0, 170); c.curve_to(-260, -20, -120, -200, 0, -80); c.curve_to(120, -200, 260, -20, 0, 170); fill(c, "c9462e")
         oval(c, -80, -60, 40, 26, "ff9a8a", .6)
+    elif category == "safety":  # a shield with a tick
+        c.new_path(); c.move_to(0, -200); c.line_to(150, -150); c.curve_to(150, 40, 90, 140, 0, 200)
+        c.curve_to(-90, 140, -150, 40, -150, -150); c.close_path(); fill(c, "3b66d9")
+        c.new_path(); c.move_to(0, -160); c.line_to(110, -122); c.curve_to(110, 20, 66, 108, 0, 150)
+        c.curve_to(-66, 108, -110, 20, -110, -122); c.close_path(); fill(c, "6f98f0")
+        line(c, [(-58, 0), (-14, 52), (66, -50)], 28, "ffffff")
+    elif category == "society":  # two talking bubbles
+        box(c, -210, -160, 270, 170, 54, "e8782f")
+        c.new_path(); c.move_to(-150, 6); c.line_to(-190, 84); c.line_to(-90, 6); c.close_path(); fill(c, "e8782f")
+        box(c, -60, -50, 270, 170, 54, "3b66d9")
+        c.new_path(); c.move_to(120, 112); c.line_to(170, 186); c.line_to(60, 112); c.close_path(); fill(c, "3b66d9")
+        for dx in (-30, 25, 80):
+            oval(c, dx + 40, 35, 13, 13, "ffffff")
     elif category == "history":
         box(c, -190, -170, 380, 50, 10, "d9c9a0")
         for dx in (-130, -45, 45, 130):
@@ -845,14 +941,15 @@ def make_world(topic, category, rnd, lang="en"):
         rnd.shuffle(sets)
     else:
         sets = rnd.sample(pool, 3)
-    kinds = rnd.choice(KID_PAIRS if category == "kids" else PAIRS)
+    kinds = rnd.choice(KID_PAIRS if category == "kids" else ADULTS if category in ("safety", "society") else PAIRS)
     taken, cast = [], []
     for kd in kinds:
         cast.append(make_person(rnd, kd, taken, region)); taken.append(cast[-1]["top"])
     return {"region": region, "sets": sets, "cast": cast, "grade": rnd.choice(GRADES), "pat": rnd.choice(PATTERNS),
             "tpat": rnd.choice(TECH_PATTERNS), "first": rnd.choice(["single", "single", "wide"]), "trans": rnd.choice(["fade", "push", "zoom", "fade"]),
             "cam": rnd.choice(CAMS), "card": rnd.choice(list(CARDS)), "cap": rnd.randrange(len(CAPS)), "flip": rnd.random() < .5,
-            "seed": rnd.randrange(1000)}
+            "seed": rnd.randrange(1000), "host": category in ("safety", "society") or rnd.random() < .3,
+            "hat": {"1": True, "0": False}.get(os.environ.get("RARK_HAT", ""), __import__("datetime").date.today().month in (12, 1))}
 
 
 # ---------------------------------------------------------------- directing
@@ -881,7 +978,10 @@ def direct(beat, i, n, world, category="tech"):
         pat = world["pat"]; shot = pat[i % len(pat)]
         if i == n - 1 and shot not in ("duo", "wide"):
             shot = "duo"
-        st = {"set": sets[i % len(sets)], "shot": shot, "mood": "surprised" if i == 0 else "happy" if i >= n - 2 else "calm"}
+        st = {"set": "night" if category == "safety" and mood == "worried" and i % 2 else sets[i % len(sets)], "shot": shot,
+              "mood": mood if category == "safety" else "surprised" if i == 0 else "happy" if i >= n - 2 else "calm"}
+    if world.get("host") and i == 0:
+        st["shot"] = "host"
     st.update({k: v for k, v in (beat.get("story") or {}).items() if v})
     return st
 
@@ -952,18 +1052,39 @@ class Scene:
         talk = self.mouth(now)
         enter = (1 - min(1.0, t / .6)) ** 3  # ease in at the start of each scene
         tech = self.category == "tech"
+        host, serious = wd.get("host"), self.category in ("safety", "society")
         if shot == "phone":
             prop_phone(c, t, self.title, mood, lead["skin"])
         elif shot == "card":
             prop_card(c, t, self.title, self.category, wd["card"])
         elif shot == "lock":
             prop_lock(c, t, mood)
+        elif shot == "host":
+            mascot(c, 540, 1660 + 90 * enter, 1.32, mood, t, talk=talk, hat=wd["hat"])
+            if serious:
+                bubble(c, 540, 400, self.title, 540, 600, t)
         elif shot == "duo":
-            person(c, lead, 540 - 220 * fl, 1540, .96, mood, t, look=fl, phone=tech, talk=talk, speaking=True)
-            person(c, friend, 540 + 250 * fl + 260 * fl * enter, 1540, .9, "happy" if mood == "happy" else "surprised", t, look=-fl)
+            host_talks = host and self.i % 2 == 1
+            person(c, lead, 540 - 220 * fl, 1540, .96, mood, t, look=fl, phone=tech, talk=0 if host_talks else talk, speaking=not host_talks)
+            fx2, fm = 540 + 250 * fl + 260 * fl * enter, "happy" if mood == "happy" else "surprised"
+            if host:
+                mascot(c, fx2, 1540, 1.02, fm, t, talk=talk if host_talks else 0, look=-fl, hat=wd["hat"])
+            else:
+                person(c, friend, fx2, 1540, .9, fm, t, look=-fl)
+            if serious:
+                bx = fx2 if host_talks else 540 - 220 * fl
+                bubble(c, min(max(bx, 360), 720), 470, self.title, bx, 690, t)
         elif shot == "wide":
-            person(c, lead, 540 - 215 * fl - 330 * fl * enter, 1400, .74, mood, t, look=fl, talk=talk, speaking=True)
-            person(c, friend, 540 + 215 * fl + 330 * fl * enter, 1400, .7, "happy" if mood == "happy" else "calm", t, look=-fl)
+            host_talks = host and self.i % 2 == 1
+            person(c, lead, 540 - 215 * fl - 330 * fl * enter, 1400, .74, mood, t, look=fl, talk=0 if host_talks else talk, speaking=not host_talks)
+            fx2, fm = 540 + 215 * fl + 330 * fl * enter, "happy" if mood == "happy" else "calm"
+            if host:
+                mascot(c, fx2, 1400, .8, fm, t, talk=talk if host_talks else 0, look=-fl, hat=wd["hat"])
+            else:
+                person(c, friend, fx2, 1400, .7, fm, t, look=-fl)
+            if serious:
+                bx = fx2 if host_talks else 540 - 215 * fl
+                bubble(c, min(max(bx, 360), 720), 560, self.title, bx, 760, t)
         elif shot == "close":
             person(c, lead, 540, 2080 + 60 * enter, 1.9, mood, t, talk=talk, speaking=True)
         else:
