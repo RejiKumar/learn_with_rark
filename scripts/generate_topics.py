@@ -75,7 +75,9 @@ EVERYDAY = {"food": "food and cooking: kitchen habits, storing ingredients, simp
             "history": "history of everyday things and inventions. Settled facts only, no wars, politics or religion",
             "geography": "geography: rivers, mountains, oceans, maps and climates. No disputed borders",
             "language": "English words and everyday expressions: meanings, common mistakes, where words come from",
-            "life": "life skills: organising, learning, communication and good manners"}
+            "life": "life skills: organising, learning, communication and good manners",
+            "safety": "staying safe in the real world: common scams and how to spot them, phone and account safety, privacy, spotting fake news, safe habits for families. Describe the trick and the simple protective step, calmly",
+            "society": "balanced explainers of widely debated everyday social questions, such as phones in schools, remote work, artificial intelligence and jobs, social media and teenagers, online privacy. Present each side fairly in plain words and never pick a side. Beat 2 gives one side, beat 3 gives the other, beat 4 says what both care about, beat 5 gives a practical middle path. No political parties, politicians, elections, religion, wars or any hot-button identity issue"}
 EVERYDAY_SYSTEM = """You write scripts for the YouTube Shorts channel RARK: short, useful, friendly videos for adults and families, in plain simple English.
 Return ONLY a JSON array of topic objects, no prose and no code fences. Each object:
 {"id": "kebab-case-slug", "title": "2-4 word working name", "label": "on-screen hook, max 6 words, ALL CAPS",
@@ -117,6 +119,9 @@ def stock_everyday(client, per=3, low=2):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--min", type=int, default=6); ap.add_argument("--count", type=int, default=6)
     a = ap.parse_args()
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from seed_topics import ensure
+    ensure()  # the starter safety and society topics
     if os.environ.get("ANTHROPIC_API_KEY"):
         import anthropic
         stock_everyday(anthropic.Anthropic())
