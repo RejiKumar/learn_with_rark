@@ -2,7 +2,7 @@
 """Print the path of the next unpublished topic, taking the categories in turn. Exits non-zero when the bank is empty."""
 import glob, json, os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ORDER = ["tech", "food", "nature", "science", "kids", "space", "history", "geography", "language", "life"]
+ORDER = ["tech", "food", "nature", "science", "kids", "space", "history", "geography", "language", "life", "safety", "society"]
 
 
 def category(topic_id):
@@ -13,6 +13,9 @@ def category(topic_id):
         return "tech"
 
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from seed_topics import ensure
+ensure()  # the starter safety and society topics
 state = os.path.join(ROOT, "state", "published.json")
 done = json.load(open(state)) if os.path.exists(state) else []
 done += [x for x in os.environ.get("RARK_SKIP", "").split(",") if x]  # e.g. the video just made for YouTube
