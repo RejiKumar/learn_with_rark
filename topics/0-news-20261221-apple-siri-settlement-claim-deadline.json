@@ -1,0 +1,74 @@
+{
+ "id": "0-news-20261221-apple-siri-settlement-claim-deadline",
+ "title": "Apple Settlement Deadline",
+ "label": "CLAIM MONEY FROM APPLE",
+ "item": 4,
+ "beats": [
+  {
+   "say": "Own an iPhone? You might be able to claim money from Apple.",
+   "headline": "APPLE OWES YOU?",
+   "footage": "hands holding smartphone",
+   "visual": {
+    "type": "phone",
+    "title": "APPLE OWES YOU?"
+   }
+  },
+  {
+   "say": "Apple has agreed to a $250 million settlement over delayed Siri and Apple Intelligence features.",
+   "headline": "$250 MILLION",
+   "footage": "person talking to phone",
+   "visual": {
+    "type": "phone",
+    "title": "$250 MILLION"
+   }
+  },
+  {
+   "say": "If you bought one of seven eligible iPhone models, you could be entitled to a payment.",
+   "headline": "7 IPHONE MODELS",
+   "footage": "row of smartphones on table",
+   "visual": {
+    "type": "phone",
+    "title": "7 IPHONE MODELS"
+   }
+  },
+  {
+   "say": "The deadline to submit a claim is Monday, December 21.",
+   "headline": "DEADLINE MONDAY",
+   "footage": "calendar on desk",
+   "visual": {
+    "type": "phone",
+    "title": "DEADLINE MONDAY"
+   }
+  },
+  {
+   "say": "Not sure if yours counts? Check the list of eligible models on the official claim page, not a link in a random text.",
+   "headline": "USE OFFICIAL PAGE",
+   "footage": "laptop on desk typing",
+   "visual": {
+    "type": "phone",
+    "title": "USE OFFICIAL PAGE"
+   }
+  },
+  {
+   "say": "Do it today before time runs out, and send this video to someone with an iPhone.",
+   "headline": "CLAIM TODAY",
+   "footage": "person sharing phone screen",
+   "visual": {
+    "type": "phone",
+    "title": "CLAIM TODAY"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "iPhone owners: claim your Apple payout 📱",
+  "description": "Apple's $250 million settlement over delayed Siri and Apple Intelligence features has a claim deadline of Monday, December 21. Check if your iPhone is one of the seven eligible models.\n\nSource: 9to5Mac - https://9to5mac.com/2026/12/20/apple-siri-settlement-claim-deadline/\nMade with AI tools. Illustrated by RARK.\n#Shorts #TechNews #RARK",
+  "tags": [
+   "iPhone",
+   "Apple settlement",
+   "Siri",
+   "tech news",
+   "claim deadline"
+  ]
+ },
+ "source": "9to5Mac"
+}
