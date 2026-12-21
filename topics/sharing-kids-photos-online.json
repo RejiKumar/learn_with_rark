@@ -1,0 +1,60 @@
+{
+ "id": "sharing-kids-photos-online",
+ "title": "Posting Children Online",
+ "label": "SHOULD YOU POST KIDS PHOTOS",
+ "category": "society",
+ "beats": [
+  {
+   "say": "Is it fine to post your child's photos online? Families feel differently.",
+   "headline": "POST OR NOT?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Many parents say sharing helps relatives far away feel close to the child.",
+   "headline": "STAYING CLOSE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Others worry that photos stay online for years, and the child never agreed.",
+   "headline": "NO CONSENT YET",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Both are loving views. The question is who can see the pictures, and for how long.",
+   "headline": "WHO CAN SEE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Many families choose private groups, skip school names and places, and ask the child once they are older.",
+   "headline": "PRIVATE AND CAREFUL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Check who can see your last family post, and share this with a relative.",
+   "headline": "CHECK YOUR LAST POST",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Posting kids' photos: both sides 👶",
+  "description": "Parents disagree about posting children's photos online. Here are both views and careful habits many families adopt.",
+  "tags": [
+   "parenting",
+   "privacy",
+   "social media",
+   "debate explained"
+  ]
+ }
+}

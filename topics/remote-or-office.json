@@ -1,0 +1,60 @@
+{
+ "id": "remote-or-office",
+ "title": "Remote Or Office",
+ "label": "OFFICE OR HOME WORK",
+ "category": "society",
+ "beats": [
+  {
+   "say": "Is it better to work from home or from the office? Smart people disagree.",
+   "headline": "HOME OR OFFICE?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Fans of remote work like the saved travel time, quiet focus and flexible days.",
+   "headline": "WHY HOME WORKS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Fans of the office like quick chats, easier mentoring and a clear line between work and rest.",
+   "headline": "WHY OFFICE WORKS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The right answer often depends on the job, the team and the person.",
+   "headline": "IT DEPENDS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Many teams now mix the two, meeting in person for some days and working apart on others.",
+   "headline": "A MIXED WEEK",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Think about when you do your best work, and share this with a colleague.",
+   "headline": "KNOW YOUR BEST",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Home or office? Both sides 💼",
+  "description": "Remote and office work each have real strengths. Here is a balanced look at both sides and the mixed approach many teams choose.",
+  "tags": [
+   "remote work",
+   "work life",
+   "career tips",
+   "debate explained"
+  ]
+ }
+}

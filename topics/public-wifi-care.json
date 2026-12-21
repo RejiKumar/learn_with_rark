@@ -1,0 +1,60 @@
+{
+ "id": "public-wifi-care",
+ "title": "Public Wifi Care",
+ "label": "FREE WIFI HAS A CATCH",
+ "category": "safety",
+ "beats": [
+  {
+   "say": "Free wifi at a cafe or station feels like a gift. Is it?",
+   "headline": "FREE WIFI?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Anyone can set up a network with a friendly name and watch what passes through.",
+   "headline": "FRIENDLY FAKES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "So keep banking, shopping and password changes for your own mobile data.",
+   "headline": "USE YOUR OWN DATA",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Ask the staff for the exact network name, so you do not join a lookalike.",
+   "headline": "ASK FOR THE NAME",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Turn off automatic joining, so your phone does not connect to networks on its own.",
+   "headline": "SWITCH OFF AUTO JOIN",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Check that setting on your phone today, and send this to a friend who travels a lot.",
+   "headline": "CHECK TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Free wifi has a catch 📶",
+  "description": "Public wifi can be copied by lookalike networks. Keep banking for your own data, confirm the network name, and turn off auto join.",
+  "tags": [
+   "public wifi",
+   "online safety",
+   "cyber security",
+   "travel tips"
+  ]
+ }
+}

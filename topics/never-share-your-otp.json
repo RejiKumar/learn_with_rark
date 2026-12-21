@@ -1,0 +1,60 @@
+{
+ "id": "never-share-your-otp",
+ "title": "One Time Codes",
+ "label": "NEVER SHARE THAT CODE",
+ "category": "safety",
+ "beats": [
+  {
+   "say": "Someone asks for the code that just reached your phone. Stop right there.",
+   "headline": "STOP RIGHT THERE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "That one time code is the key to your bank, your chats and your accounts.",
+   "headline": "IT IS A KEY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Scammers call, pretend to be a bank, a courier or an office, and sound very urgent.",
+   "headline": "FAKE URGENCY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "A real company never needs you to read that code out loud to them.",
+   "headline": "NEVER NEEDED",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "If you are unsure, hang up and call the number printed on your card or official website.",
+   "headline": "CALL BACK YOURSELF",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Tell your family this rule tonight, and share this video with someone who trusts every caller.",
+   "headline": "TELL YOUR FAMILY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Never share this code with anyone 🔐",
+  "description": "A one time code is a key to your account. No real bank or company needs you to read it out. Hang up and call the official number instead.",
+  "tags": [
+   "scam safety",
+   "otp",
+   "phone safety",
+   "online safety"
+  ]
+ }
+}

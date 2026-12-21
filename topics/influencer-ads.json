@@ -1,0 +1,60 @@
+{
+ "id": "influencer-ads",
+ "title": "Influencers And Ads",
+ "label": "CAN YOU TRUST INFLUENCERS",
+ "category": "society",
+ "beats": [
+  {
+   "say": "Do you trust the products your favourite creator recommends?",
+   "headline": "TRUST THE PICK?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Creators say recommendations are part of their work, and honest ones can really help viewers.",
+   "headline": "THE CREATOR VIEW",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Critics say paid promotions blur into friendly advice, and viewers may not notice.",
+   "headline": "THE CRITIC VIEW",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Many places now expect creators to say clearly when a post is paid.",
+   "headline": "SAY IF PAID",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Look for that label, compare more than one opinion, and wait a day before buying.",
+   "headline": "COMPARE AND WAIT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Next time you want something you saw online, wait one day, and share this with a friend.",
+   "headline": "WAIT ONE DAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Can you trust influencers? Both sides 🎬",
+  "description": "A balanced look at creator recommendations and paid promotions, with simple ways to shop wisely.",
+  "tags": [
+   "influencers",
+   "shopping tips",
+   "online life",
+   "debate explained"
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "id": "phones-in-schools",
+ "title": "Phones In Schools",
+ "label": "SHOULD SCHOOLS BAN PHONES",
+ "category": "society",
+ "beats": [
+  {
+   "say": "Should children carry phones into the classroom? People really disagree.",
+   "headline": "PHONES IN CLASS?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Supporters of a ban say phones distract, tempt students to scroll, and hurt face to face talk.",
+   "headline": "THE BAN SIDE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Others say phones help families reach children, and can be useful learning tools.",
+   "headline": "THE KEEP SIDE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Both sides care about children. They weigh safety, focus and fairness differently.",
+   "headline": "SAME GOAL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Many schools try a middle path, such as phones away in class and allowed at breaks.",
+   "headline": "A MIDDLE PATH",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Ask your school how it decides, and share this with a parent or teacher.",
+   "headline": "ASK YOUR SCHOOL",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Phones in school: two sides 📱",
+  "description": "A fair look at the phone ban debate: why some want phones out of class, why others want them kept, and the middle paths schools try.",
+  "tags": [
+   "school phones",
+   "parenting",
+   "education",
+   "debate explained"
+  ]
+ }
+}

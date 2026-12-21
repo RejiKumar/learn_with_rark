@@ -1,0 +1,60 @@
+{
+ "id": "fake-voice-family-call",
+ "title": "Cloned Voice Calls",
+ "label": "THAT VOICE MAY BE FAKE",
+ "category": "safety",
+ "beats": [
+  {
+   "say": "A call comes in. It sounds exactly like your child, crying and asking for money.",
+   "headline": "IT SOUNDS REAL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Today a few seconds of someone's voice can be copied by software.",
+   "headline": "VOICES CAN BE COPIED",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Scammers use that voice, then push you to send money before you can think.",
+   "headline": "RUSHED TO PAY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Pause, hang up, and call the person back on the number you already have.",
+   "headline": "CALL BACK",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Agree on a family code word that only your close people know, and ask for it.",
+   "headline": "A FAMILY CODE WORD",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Pick that word with your family tonight, and share this with someone who has grandparents at home.",
+   "headline": "PICK A WORD TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "A cloned voice can fool you 📞",
+  "description": "Software can copy a voice from a short clip. If a worried call asks for money, hang up and call back on a number you know, and agree on a family code word.",
+  "tags": [
+   "voice scam",
+   "ai safety",
+   "family safety",
+   "scam awareness"
+  ]
+ }
+}

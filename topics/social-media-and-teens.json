@@ -1,0 +1,60 @@
+{
+ "id": "social-media-and-teens",
+ "title": "Social Media And Teens",
+ "label": "IS SOCIAL MEDIA BAD FOR TEENS",
+ "category": "society",
+ "beats": [
+  {
+   "say": "Is social media bad for teenagers? Parents, teachers and researchers argue about it.",
+   "headline": "GOOD OR BAD?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Worried voices mention comparison, lost sleep, bullying and endless scrolling.",
+   "headline": "THE CONCERNS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Supportive voices mention friendship, creativity, learning and finding people who understand you.",
+   "headline": "THE BENEFITS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Studies point in different directions, and how it is used seems to matter a lot.",
+   "headline": "HOW IT IS USED",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Talking openly at home, and agreeing on phone free times such as meals and bedtime, helps many families.",
+   "headline": "TALK AND AGREE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Start one phone free meal this week, and share this with another parent.",
+   "headline": "ONE PHONE FREE MEAL",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Social media and teens: both sides 👨‍👩‍👧",
+  "description": "A fair look at worries and benefits of social media for teenagers, and simple family habits that many find helpful.",
+  "tags": [
+   "social media",
+   "parenting",
+   "teen life",
+   "debate explained"
+  ]
+ }
+}

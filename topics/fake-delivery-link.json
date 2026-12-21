@@ -1,0 +1,60 @@
+{
+ "id": "fake-delivery-link",
+ "title": "Fake Delivery Messages",
+ "label": "THAT PARCEL MESSAGE IS A TRAP",
+ "category": "safety",
+ "beats": [
+  {
+   "say": "A message says your parcel is stuck and asks you to pay a small fee.",
+   "headline": "PARCEL STUCK",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "It looks small and harmless, and that is exactly why people tap it.",
+   "headline": "SMALL FEE TRAP",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The link leads to a copy of a real site that collects your card details.",
+   "headline": "A COPY SITE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Real couriers do not need your card details through a random message link.",
+   "headline": "NO CARD VIA LINKS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Open the shopping app you used, or the courier's own app, and check the order there.",
+   "headline": "CHECK IN THE APP",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Delete the message, then warn someone at home who waits for deliveries.",
+   "headline": "DELETE AND WARN",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "That parcel message is a trap 📦",
+  "description": "Fake delivery texts lead to copy sites that collect card details. Check your order in the official shopping or courier app instead of tapping the link.",
+  "tags": [
+   "scam alert",
+   "phishing",
+   "online shopping",
+   "online safety"
+  ]
+ }
+}

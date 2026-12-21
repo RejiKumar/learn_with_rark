@@ -1,0 +1,60 @@
+{
+ "id": "ai-and-jobs",
+ "title": "Artificial Intelligence And Jobs",
+ "label": "WILL AI TAKE MY JOB",
+ "category": "society",
+ "beats": [
+  {
+   "say": "Will artificial intelligence take our jobs? Nobody knows for sure.",
+   "headline": "WILL AI TAKE JOBS?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Worried people point out that software can already do some tasks that people once did.",
+   "headline": "THE WORRY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Hopeful people point out that new tools have also created new kinds of work before.",
+   "headline": "THE HOPE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Experts agree on one thing. Some tasks will change faster than whole jobs.",
+   "headline": "TASKS CHANGE FIRST",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Learning to use new tools well, and keeping human skills like care and judgment, helps in either case.",
+   "headline": "KEEP LEARNING",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try one new tool this week, and share this with someone who feels worried.",
+   "headline": "TRY ONE THIS WEEK",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Will AI take your job? 🤖",
+  "description": "A balanced look at the worry and the hope around artificial intelligence and work, and the simple habit that helps in either case.",
+  "tags": [
+   "artificial intelligence",
+   "future of work",
+   "career tips",
+   "debate explained"
+  ]
+ }
+}

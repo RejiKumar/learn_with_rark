@@ -1,0 +1,60 @@
+{
+ "id": "stop-before-you-share",
+ "title": "Check Before Sharing",
+ "label": "PAUSE BEFORE YOU FORWARD",
+ "category": "safety",
+ "beats": [
+  {
+   "say": "That shocking message in your family group might not be true.",
+   "headline": "MAYBE NOT TRUE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "False stories spread fast because they make us angry, scared or amazed.",
+   "headline": "STRONG FEELINGS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Before forwarding, ask who wrote it, where it first appeared, and whether others report it.",
+   "headline": "ASK THREE THINGS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Photos and videos can be edited or old, so look for the original source.",
+   "headline": "CHECK THE SOURCE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "If you cannot confirm it, do not forward it. Silence is a perfectly good answer.",
+   "headline": "NO PROOF, NO SHARE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Next time you feel the urge to forward something, wait one minute, and share this with your group.",
+   "headline": "WAIT ONE MINUTE",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Pause before you forward 🛑",
+  "description": "Shocking forwards spread because they stir strong feelings. Check who wrote it, find the original source, and wait a minute before sharing.",
+  "tags": [
+   "fake news",
+   "media literacy",
+   "online safety",
+   "fact check"
+  ]
+ }
+}

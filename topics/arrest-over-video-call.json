@@ -1,0 +1,60 @@
+{
+ "id": "arrest-over-video-call",
+ "title": "Video Call Arrest Scam",
+ "label": "NO ONE ARRESTS BY VIDEO CALL",
+ "category": "safety",
+ "beats": [
+  {
+   "say": "A stranger on a video call says you are under arrest. Do not panic.",
+   "headline": "DO NOT PANIC",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "They wear uniforms, show official looking papers and warn you not to tell anyone.",
+   "headline": "LOOKS OFFICIAL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "That secrecy is the trick. Scammers want you scared, alone and acting fast.",
+   "headline": "SCARED AND ALONE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Real officers do not arrest people over a call, and they never ask you to pay to clear a case.",
+   "headline": "NO ARREST BY CALL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "End the call, speak to a family member, and contact your local police station directly.",
+   "headline": "END THE CALL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Warn your parents about this today, and share this video with anyone who gets scary calls.",
+   "headline": "WARN YOUR PARENTS",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "No one can arrest you on a video call 🚨",
+  "description": "Scammers pose as officers on video calls to frighten people into paying. Real authorities do not arrest people by call. End the call and talk to someone you trust.",
+  "tags": [
+   "scam alert",
+   "online safety",
+   "fraud awareness",
+   "digital safety"
+  ]
+ }
+}
