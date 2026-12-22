@@ -119,6 +119,10 @@ class Pres:
         self.bg = background(world_seed)
         r = random.Random(world_seed)
         self.conf = [(r.uniform(0, W), r.uniform(0, H), r.uniform(120, 340), r.uniform(0, 6.3), r.choice(CONF), r.uniform(10, 20)) for _ in range(70)]
+        self.human = None
+        if os.environ.get("RARK_PRESENTER", "human") != "panda":   # a person-like presenter, in the look of the topic's language
+            kind = os.environ.get("RARK_PRESENTER_KIND") or ("woman" if world_seed % 2 else "man")
+            self.human = sv.make_person(random.Random(world_seed), kind, [], topic.get("language") or "en")
         self.buf = self.bg.copy()
         self.surf = cairo.ImageSurface.create_for_data(memoryview(self.buf).cast("B"), cairo.FORMAT_ARGB32, W, H)
 
@@ -149,7 +153,11 @@ class Pres:
         pop = max(0.0, 1 - t / .35)
         mood = "surprised" if i == 0 else "happy"
         sc = 1.5 * (1 + .045 * pop * pop)
-        sv.mascot(c, W / 2 - 40 + 14 * math.sin(now * .9), 1800, sc, mood, now, talk=self.mouth(i, now), look=.3 * math.sin(now * .8), hat=self.hat)
+        if self.human:
+            sv.person(c, self.human, W / 2 - 40 + 10 * math.sin(now * .9), 2180, 1.75 * (1 + .03 * pop * pop), mood, now, look=.25 * math.sin(now * .8),
+                      talk=self.mouth(i, now), speaking=True)
+        else:
+            sv.mascot(c, W / 2 - 40 + 14 * math.sin(now * .9), 1800, sc, mood, now, talk=self.mouth(i, now), look=.3 * math.sin(now * .8), hat=self.hat)
         if i == 0:   # the hook: the topic title pops up above the host
             k = 1 - (1 - min(1, t / .4)) ** 3
             c.save(); c.translate(W / 2, 330); c.scale(.7 + .3 * k, .7 + .3 * k)
