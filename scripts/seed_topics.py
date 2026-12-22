@@ -130,6 +130,7 @@ add("tech", "gemini-tasks-free-video-maker", "Gemini Tasks For Video", "FREE AI 
  ("Try it on one short idea today, and save this video for later.", "TRY ONE IDEA")],
  "Make Reels free with Gemini Tasks 🎬", "Gemini Tasks lets you hand a multi step job to Gemini. Add a video skill, describe your Reel, and keep all edits in one task. Availability depends on your country." + SRC,
  ["gemini", "gemini tasks", "free ai tools", "reels", "ai video"],
+ style="presenter",
  cta={"keyword": "GeminiVideo"},
  guide={"title": "Free Reels with Gemini Tasks",
   "intro": "A short checklist for making Reels with Gemini Tasks and a video skill. Check what works in your own account.",
@@ -150,7 +151,7 @@ add("tech", "gemini-skills-upload-skill-md", "Skills In Gemini", "TEACH GEMINI A
  ("Then mention the skill in your task, and Gemini follows your rules from the start.", "MENTION IT"),
  ("Write one skill for your most repeated job this week, and share this with a friend.", "WRITE ONE TODAY")],
  "Teach Gemini once, reuse forever 🧠", "A Gemini skill is a saved set of instructions you can upload as a SKILL.md file from Settings. Name it clearly, then mention it in your task." + SRC,
- ["gemini skills", "ai productivity", "prompt tips", "free ai tools"])
+ ["gemini skills", "ai productivity", "prompt tips", "free ai tools"], style="presenter")
 
 add("tech", "hyperframes-html-to-video", "HTML To Video", "VIDEO FROM A WEB PAGE", [
  ("What if a web page could become a video file? That is the idea behind HyperFrames.", "PAGE TO VIDEO"),
@@ -160,7 +161,7 @@ add("tech", "hyperframes-html-to-video", "HTML To Video", "VIDEO FROM A WEB PAGE
  ("AI helpers are good at writing HTML, which is why this suits them so well.", "AI KNOWS HTML"),
  ("If you can edit a web page, you can edit a video. Save this and try it.", "TRY IT")],
  "Turn HTML into a video 🎞️", "HyperFrames is an open source tool that renders HTML into video by capturing frames in a headless browser and encoding them with FFmpeg." + SRC,
- ["hyperframes", "html", "open source", "ai video", "coding"])
+ ["hyperframes", "html", "open source", "ai video", "coding"], style="presenter")
 
 add("tech", "reels-safe-zone-and-sound", "Reels Text And Sound", "STOP LOSING YOUR TEXT", [
  ("Your captions look perfect, then Instagram covers them with buttons.", "TEXT HIDDEN"),
@@ -170,7 +171,7 @@ add("tech", "reels-safe-zone-and-sound", "Reels Text And Sound", "STOP LOSING YO
  ("And make the voice first, then time your captions to it, never the other way round.", "VOICE THEN CAPTIONS"),
  ("Check one video on your phone today, and share this with a creator friend.", "CHECK ON YOUR PHONE")],
  "Why your Reel text gets hidden 📱", "Keep key text away from the top and bottom edges of a vertical video, keep music quiet under speech, and time captions to the voice." + SRC,
- ["reels tips", "instagram tips", "video editing", "creator tips"])
+ ["reels tips", "instagram tips", "video editing", "creator tips"], style="presenter")
 
 
 def ensure():
