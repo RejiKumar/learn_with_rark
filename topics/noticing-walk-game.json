@@ -1,0 +1,60 @@
+{
+ "id": "noticing-walk-game",
+ "title": "The Noticing Walk",
+ "label": "MAKE ANY WALK AN ADVENTURE",
+ "beats": [
+  {
+   "say": "Turn any ordinary walk into a curiosity game your kids will love.",
+   "headline": "A CURIOSITY GAME",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Pick a route you take every day, like the walk to school.",
+   "headline": "PICK A ROUTE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Before you set off, everyone agrees to find something they never noticed before.",
+   "headline": "FIND SOMETHING NEW",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "It might be a door colour, a bird nest, or a funny shaped cloud.",
+   "headline": "BIG OR SMALL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Share your finds as you go, and ask each other what you wonder about them.",
+   "headline": "SHARE AND WONDER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Familiar places become fresh again. Try one noticing walk this week, and share this video with another parent.",
+   "headline": "TRY IT THIS WEEK",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Noticing Walk: A Curiosity Game for Kids 🚶",
+  "description": "A simple way to turn an everyday walk into a fun game that builds curiosity. Each person looks for one thing they never noticed before.",
+  "tags": [
+   "parenting tips",
+   "curiosity",
+   "family activities",
+   "kids games"
+  ]
+ },
+ "category": "kids"
+}

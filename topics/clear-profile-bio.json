@@ -1,0 +1,61 @@
+{
+ "id": "clear-profile-bio",
+ "title": "Profile Bio",
+ "label": "FIX YOUR BIO TODAY",
+ "category": "tech",
+ "beats": [
+  {
+   "say": "A new viewer taps your profile. What do they learn in three seconds?",
+   "headline": "THREE SECONDS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Say clearly who you help and what they will get from you.",
+   "headline": "WHO AND WHAT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Use a clear photo of your face or your logo, and a name people can search.",
+   "headline": "CLEAR PHOTO",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Add one link or one simple next step, not ten.",
+   "headline": "ONE NEXT STEP",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Pin your best three videos, so new viewers start with your strongest work.",
+   "headline": "PIN YOUR BEST",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Rewrite your bio in one line today, and save this video to check later.",
+   "headline": "ONE LINE BIO",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Fix your profile in a minute 👤",
+  "description": "Tell new visitors who you help, use a clear photo, add one next step, and pin your best videos.\n\nMade with AI tools.\n#Shorts #CreatorTips #RARK",
+  "tags": [
+   "instagram bio",
+   "profile tips",
+   "creator tips",
+   "grow your account"
+  ]
+ },
+ "style": "presenter"
+}

@@ -1,0 +1,61 @@
+{
+ "id": "same-time-every-day",
+ "title": "Post On A Schedule",
+ "label": "BE EASY TO FOLLOW",
+ "category": "tech",
+ "beats": [
+  {
+   "say": "Posting once in a while makes it hard for people to remember you.",
+   "headline": "HARD TO REMEMBER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "A simple routine, like the same few times each day, gives viewers something to expect.",
+   "headline": "A SIMPLE ROUTINE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Pick a number you can keep, even on a busy week.",
+   "headline": "KEEP IT REALISTIC",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Prepare videos ahead, so one bad day does not break the habit.",
+   "headline": "PREPARE AHEAD",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Watch which videos people like most, and make more of that kind.",
+   "headline": "LEARN FROM VIEWS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Choose your schedule today, and write it where you can see it.",
+   "headline": "WRITE IT DOWN",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "A simple posting routine helps 📅",
+  "description": "Choose a posting routine you can keep, prepare videos ahead, and make more of what your viewers like most.\n\nMade with AI tools.\n#Shorts #CreatorTips #RARK",
+  "tags": [
+   "posting schedule",
+   "creator tips",
+   "consistency",
+   "reels tips"
+  ]
+ },
+ "style": "presenter"
+}

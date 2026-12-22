@@ -1,0 +1,60 @@
+{
+ "id": "why-popcorn-pops",
+ "title": "Why Popcorn Pops",
+ "label": "WHAT MAKES POPCORN POP?",
+ "beats": [
+  {
+   "say": "Why does a hard little corn kernel suddenly burst into fluffy popcorn?",
+   "headline": "THE POPCORN PUZZLE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Inside every kernel is a tiny bit of water, sealed in by a tough shell.",
+   "headline": "WATER INSIDE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "When the kernel heats up, that water turns into steam and pushes hard from inside.",
+   "headline": "STEAM BUILDS UP",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The shell holds tight until the pressure gets too strong, then it bursts open with a pop.",
+   "headline": "POP!",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The soft starch inside puffs out and sets into the light, crunchy foam we love.",
+   "headline": "FLUFFY STARCH",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Next time you make popcorn, listen for the pops speeding up. Share this with a snack lover!",
+   "headline": "LISTEN AND SHARE",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why Does Popcorn Pop? The Simple Science 🍿",
+  "description": "A tiny bit of water inside each kernel turns to steam and bursts the shell open. Here is how ordinary corn becomes fluffy popcorn.",
+  "tags": [
+   "popcorn",
+   "everyday science",
+   "kitchen science",
+   "science for kids"
+  ]
+ },
+ "category": "science"
+}

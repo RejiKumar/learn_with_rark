@@ -1,0 +1,61 @@
+{
+ "id": "reels-hook-first-three-seconds",
+ "title": "Reel Hooks",
+ "label": "WIN THE FIRST SECONDS",
+ "category": "tech",
+ "beats": [
+  {
+   "say": "People decide in a moment whether to keep watching your Reel.",
+   "headline": "THE FIRST MOMENT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "So start with the result or the question, not with your name or a long hello.",
+   "headline": "START WITH THE POINT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Say something specific, like a problem your viewer really has.",
+   "headline": "BE SPECIFIC",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Show movement or a bold line of text on screen straight away.",
+   "headline": "SHOW SOMETHING NOW",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Then keep every sentence short, and cut any pause that adds nothing.",
+   "headline": "CUT THE PAUSES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Rewrite the first line of your next video five times, and save this for later.",
+   "headline": "REWRITE THE HOOK",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Fix the first seconds of your Reels 🎬",
+  "description": "Open with the result or a clear question, show something straight away, and cut pauses. A strong first line helps people keep watching.\n\nMade with AI tools.\n#Shorts #CreatorTips #RARK",
+  "tags": [
+   "reels tips",
+   "video hooks",
+   "creator tips",
+   "instagram growth"
+  ]
+ },
+ "style": "presenter"
+}

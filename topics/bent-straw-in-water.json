@@ -1,0 +1,61 @@
+{
+ "id": "bent-straw-in-water",
+ "title": "Bent Straw Illusion",
+ "label": "WHY THE STRAW LOOKS BROKEN",
+ "beats": [
+  {
+   "say": "Why does a straw look broken in a glass of water?",
+   "headline": "BROKEN STRAW?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Light travels to your eyes from the straw, but it does not always travel straight.",
+   "headline": "FOLLOW THE LIGHT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Light moves more slowly in water than in air, so it bends when it crosses between them.",
+   "headline": "LIGHT BENDS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "That bend changes the path the light takes, so the underwater part seems shifted to the side.",
+   "headline": "A SHIFTED VIEW",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Your brain expects light to travel straight, so the straw looks snapped.",
+   "headline": "BRAIN IS FOOLED",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try it with a spoon and a clear glass of water. Then share this with a curious friend!",
+   "headline": "TRY IT AND SHARE",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why a Straw Looks Broken in Water 🥤",
+  "description": "Light bends when it moves between water and air, and that tricks your eyes. Try this simple kitchen experiment yourself.",
+  "tags": [
+   "refraction",
+   "light",
+   "everyday science",
+   "optical illusion",
+   "science experiment"
+  ]
+ },
+ "category": "science"
+}

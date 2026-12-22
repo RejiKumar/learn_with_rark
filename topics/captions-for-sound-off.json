@@ -1,0 +1,61 @@
+{
+ "id": "captions-for-sound-off",
+ "title": "Captions Help",
+ "label": "MANY WATCH WITHOUT SOUND",
+ "category": "tech",
+ "beats": [
+  {
+   "say": "Many people watch videos on silent, on a bus or in a quiet room.",
+   "headline": "SOUND IS OFF",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Without captions, they scroll past, even if your video is great.",
+   "headline": "THEY SCROLL AWAY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Add large captions, a few words at a time, and highlight the key word.",
+   "headline": "BIG SHORT CAPTIONS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Keep them in the middle of the screen, away from the app buttons.",
+   "headline": "STAY IN THE MIDDLE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Captions also help people who find it hard to hear, so more people can enjoy your video.",
+   "headline": "FOR EVERYONE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Watch your last video on mute today, and see if it still makes sense.",
+   "headline": "TRY IT ON MUTE",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Add captions so more people can watch 💬",
+  "description": "Many people watch on silent. Big, short captions in the middle of the screen keep them watching and make your video easier for everyone.\n\nMade with AI tools.\n#Shorts #CreatorTips #RARK",
+  "tags": [
+   "captions",
+   "reels tips",
+   "accessibility",
+   "creator tips"
+  ]
+ },
+ "style": "presenter"
+}

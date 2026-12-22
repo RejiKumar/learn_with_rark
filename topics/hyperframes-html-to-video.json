@@ -1,0 +1,62 @@
+{
+ "id": "hyperframes-html-to-video",
+ "title": "HTML To Video",
+ "label": "VIDEO FROM A WEB PAGE",
+ "category": "tech",
+ "beats": [
+  {
+   "say": "What if a web page could become a video file? That is the idea behind HyperFrames.",
+   "headline": "PAGE TO VIDEO",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "It is an open source tool. You write HTML, and it renders the frames into an MP4.",
+   "headline": "WRITE HTML",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "A headless browser captures each frame, then FFmpeg stitches them together.",
+   "headline": "FRAME BY FRAME",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Because each frame is captured the same way, the same input gives the same video.",
+   "headline": "SAME INPUT, SAME VIDEO",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "AI helpers are good at writing HTML, which is why this suits them so well.",
+   "headline": "AI KNOWS HTML",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "If you can edit a web page, you can edit a video. Save this and try it.",
+   "headline": "TRY IT",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Turn HTML into a video 🎞️",
+  "description": "HyperFrames is an open source tool that renders HTML into video by capturing frames in a headless browser and encoding them with FFmpeg.\n\nSource: the HyperFrames project on GitHub.\nMade with AI tools.\n#Shorts #AI #RARK",
+  "tags": [
+   "hyperframes",
+   "html",
+   "open source",
+   "ai video",
+   "coding"
+  ]
+ },
+ "style": "presenter"
+}

@@ -1,0 +1,60 @@
+{
+ "id": "dinner-highs-and-lows",
+ "title": "Highs And Lows",
+ "label": "ONE QUESTION FOR DINNER",
+ "beats": [
+  {
+   "say": "One simple dinner question can get your family talking every night.",
+   "headline": "ONE SIMPLE QUESTION",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Ask everyone to share a high and a low from their day.",
+   "headline": "HIGH AND LOW",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The high is the best moment. The low is something that felt hard.",
+   "headline": "BEST AND HARDEST",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Parents take a turn too, so children see that everyone has tough moments.",
+   "headline": "PARENTS SHARE TOO",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Just listen. You do not need to fix every low straight away.",
+   "headline": "JUST LISTEN",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Over time it becomes a habit that keeps you close. Try it at dinner tonight, and share this video with your family.",
+   "headline": "TRY IT TONIGHT",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "One Dinner Question That Gets Families Talking 🍽️",
+  "description": "Sharing a high and a low from the day is an easy family habit. It helps everyone feel heard and connected.",
+  "tags": [
+   "family habits",
+   "parenting tips",
+   "family dinner",
+   "connection"
+  ]
+ },
+ "category": "kids"
+}

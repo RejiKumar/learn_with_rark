@@ -1,0 +1,60 @@
+{
+ "id": "guess-then-check",
+ "title": "Guess Then Check",
+ "label": "ASK THEM TO GUESS FIRST",
+ "beats": [
+  {
+   "say": "Before you show a child the answer, ask them to guess first.",
+   "headline": "GUESS FIRST",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Will the toy car roll faster down a steep ramp or a gentle one?",
+   "headline": "ASK A QUESTION",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Let them say what they think will happen, and why.",
+   "headline": "WHAT AND WHY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Then test it together and watch closely. Being wrong is fine, it is part of the fun.",
+   "headline": "TEST IT TOGETHER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Guessing first helps children pay closer attention to what really happens.",
+   "headline": "SHARPER ATTENTION",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "This is how scientists think. Try one guess-then-check moment today, and share this video with a friend.",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Guess Then Check: Turn Kids into Little Scientists 🔬",
+  "description": "Asking children to guess before they find out makes learning more fun. Here is an easy way to try it at home.",
+  "tags": [
+   "parenting tips",
+   "learning games",
+   "kids science",
+   "curiosity"
+  ]
+ },
+ "category": "kids"
+}

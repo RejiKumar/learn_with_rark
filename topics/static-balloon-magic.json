@@ -1,0 +1,60 @@
+{
+ "id": "static-balloon-magic",
+ "title": "Sticky Balloon Science",
+ "label": "WHY BALLOONS STICK TO WALLS",
+ "beats": [
+  {
+   "say": "Why does a balloon stick to the wall after you rub it on hair?",
+   "headline": "STICKY BALLOON",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Everything is made of tiny particles, and some of them carry an electric charge.",
+   "headline": "TINY CHARGES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Rubbing moves tiny charged bits called electrons from your hair onto the balloon.",
+   "headline": "ELECTRONS MOVE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Now the balloon has extra charge, and your hair is left with the opposite kind.",
+   "headline": "OPPOSITE CHARGES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Opposite charges attract, so your hair rises toward the balloon, and the balloon can cling to a wall.",
+   "headline": "THEY ATTRACT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try rubbing a balloon on a wool jumper and sticking it to a wall. Share this with your family!",
+   "headline": "TRY IT AND SHARE",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why Does a Balloon Stick to the Wall? 🎈",
+  "description": "Rubbing a balloon moves tiny electric charges, and opposite charges pull together. It is static electricity you can try at home.",
+  "tags": [
+   "static electricity",
+   "balloon experiment",
+   "everyday science",
+   "science for families"
+  ]
+ },
+ "category": "science"
+}

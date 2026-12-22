@@ -1,0 +1,61 @@
+{
+ "id": "reply-to-your-comments",
+ "title": "Reply To Comments",
+ "label": "TALK TO YOUR VIEWERS",
+ "category": "tech",
+ "beats": [
+  {
+   "say": "Someone left a comment on your video. That person is paying attention.",
+   "headline": "SOMEONE IS LISTENING",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "A quick, friendly reply shows that a real person is behind the account.",
+   "headline": "A REAL PERSON",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Answer questions in a short sentence, and thank people who say something kind.",
+   "headline": "ANSWER AND THANK",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Good questions can become your next video idea.",
+   "headline": "NEXT VIDEO IDEA",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Do not argue with rude comments. Hide or delete them and move on.",
+   "headline": "STAY CALM",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Reply to five comments today, and share this with a creator friend.",
+   "headline": "REPLY TO FIVE",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Reply to your comments 💬",
+  "description": "A friendly reply shows a real person is behind the account, and good questions can become new videos. Stay calm with rude comments.\n\nMade with AI tools.\n#Shorts #CreatorTips #RARK",
+  "tags": [
+   "creator tips",
+   "community",
+   "instagram tips",
+   "youtube tips"
+  ]
+ },
+ "style": "presenter"
+}

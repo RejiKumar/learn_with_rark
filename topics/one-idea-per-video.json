@@ -1,0 +1,61 @@
+{
+ "id": "one-idea-per-video",
+ "title": "One Idea Per Video",
+ "label": "ONE VIDEO, ONE IDEA",
+ "category": "tech",
+ "beats": [
+  {
+   "say": "Your video explains five things, and viewers remember none of them.",
+   "headline": "TOO MUCH",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "A short video works best when it teaches exactly one idea.",
+   "headline": "ONE IDEA",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Write that idea as a single sentence before you record anything.",
+   "headline": "ONE SENTENCE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Then keep only the lines that help that sentence, and delete the rest.",
+   "headline": "DELETE THE REST",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Extra ideas are not wasted. Each one can become its own video.",
+   "headline": "MORE VIDEOS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Pick one idea you know well, and make a video about only that.",
+   "headline": "PICK ONE TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "One idea per video works better 💡",
+  "description": "Short videos stick when they teach one clear idea. Write it as one sentence, cut the rest, and turn extra ideas into new videos.\n\nMade with AI tools.\n#Shorts #CreatorTips #RARK",
+  "tags": [
+   "creator tips",
+   "short video tips",
+   "content ideas",
+   "reels tips"
+  ]
+ },
+ "style": "presenter"
+}

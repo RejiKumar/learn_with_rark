@@ -1,0 +1,91 @@
+{
+ "id": "reels-safe-zone-and-sound",
+ "title": "Reels Text And Sound",
+ "label": "STOP LOSING YOUR TEXT",
+ "category": "tech",
+ "beats": [
+  {
+   "say": "Your captions look perfect, then Instagram covers them with buttons.",
+   "headline": "TEXT HIDDEN",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The top and the bottom of a Reel are crowded by the app's own icons and captions.",
+   "headline": "CROWDED EDGES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Keep important words away from those edges, in the middle of the screen.",
+   "headline": "STAY IN THE MIDDLE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Next, music should sit quietly under your voice, so the speech is always clear.",
+   "headline": "VOICE FIRST",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "And make the voice first, then time your captions to it, never the other way round.",
+   "headline": "VOICE THEN CAPTIONS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Check one video on your phone today, and share this with a creator friend.",
+   "headline": "CHECK ON YOUR PHONE",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why your Reel text gets hidden 📱",
+  "description": "Keep key text away from the top and bottom edges of a vertical video, keep music quiet under speech, and time captions to the voice.\n\nSource: the HyperFrames project on GitHub.\nMade with AI tools.\n#Shorts #AI #RARK",
+  "tags": [
+   "reels tips",
+   "instagram tips",
+   "video editing",
+   "creator tips"
+  ]
+ },
+ "style": "presenter",
+ "cta": {
+  "keyword": "ReelsTips"
+ },
+ "guide": {
+  "title": "Reels Text and Sound Checklist",
+  "intro": "A short checklist so your text is never hidden and your voice is always clear.",
+  "steps": [
+   {
+    "h": "Mind the edges",
+    "t": "The top and bottom of a Reel are covered by the app's own icons and captions. Keep key words in the middle."
+   },
+   {
+    "h": "Voice first",
+    "t": "Record or generate the voice first, then time your captions and pictures to it."
+   },
+   {
+    "h": "Quiet music",
+    "t": "Keep music well below the voice so every word is easy to hear."
+   },
+   {
+    "h": "Big, short captions",
+    "t": "Use large text, a few words at a time, with one highlighted word."
+   },
+   {
+    "h": "Check on a phone",
+    "t": "Watch the video on a real phone before you post, with the sound on."
+   }
+  ],
+  "today": "Open your last Reel on your phone and check that no text is hidden."
+ }
+}
