@@ -20,3 +20,5 @@ jobs:
           echo "--- account"; curl -s -H "$H" "$B/$IG_USER_ID?fields=username,media_count" | sed 's/"access_token":"[^"]*"//g'; echo
           echo "--- permissions"; curl -s -H "$H" "$B/me/permissions" | sed 's/"access_token":"[^"]*"//g'; echo
           echo "--- publishing limit"; curl -s -H "$H" "$B/$IG_USER_ID/content_publishing_limit?fields=quota_usage,config" ; echo
+          echo "--- last posts"; curl -s -H "$H" "$B/$IG_USER_ID/media?fields=id,timestamp,media_type,permalink&limit=8"; echo
+          echo "--- linked page"; curl -s -H "$H" "$B/me/accounts?fields=name,id" | sed 's/"access_token":"[^"]*"/"access_token":"hidden"/g'; echo
