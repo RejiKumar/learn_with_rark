@@ -121,6 +121,68 @@ add("society", "influencer-ads", "Influencers And Ads", "CAN YOU TRUST INFLUENCE
 
 SRC = "\n\nSource: the HyperFrames project on GitHub.\nMade with AI tools.\n#Shorts #AI #RARK"
 
+SRC2 = "\n\nMade with AI tools.\n#Shorts #CreatorTips #RARK"
+
+add("tech", "reels-hook-first-three-seconds", "Reel Hooks", "WIN THE FIRST SECONDS", [
+ ("People decide in a moment whether to keep watching your Reel.", "THE FIRST MOMENT"),
+ ("So start with the result or the question, not with your name or a long hello.", "START WITH THE POINT"),
+ ("Say something specific, like a problem your viewer really has.", "BE SPECIFIC"),
+ ("Show movement or a bold line of text on screen straight away.", "SHOW SOMETHING NOW"),
+ ("Then keep every sentence short, and cut any pause that adds nothing.", "CUT THE PAUSES"),
+ ("Rewrite the first line of your next video five times, and save this for later.", "REWRITE THE HOOK")],
+ "Fix the first seconds of your Reels \U0001f3ac", "Open with the result or a clear question, show something straight away, and cut pauses. A strong first line helps people keep watching." + SRC2,
+ ["reels tips", "video hooks", "creator tips", "instagram growth"], style="presenter")
+
+add("tech", "one-idea-per-video", "One Idea Per Video", "ONE VIDEO, ONE IDEA", [
+ ("Your video explains five things, and viewers remember none of them.", "TOO MUCH"),
+ ("A short video works best when it teaches exactly one idea.", "ONE IDEA"),
+ ("Write that idea as a single sentence before you record anything.", "ONE SENTENCE"),
+ ("Then keep only the lines that help that sentence, and delete the rest.", "DELETE THE REST"),
+ ("Extra ideas are not wasted. Each one can become its own video.", "MORE VIDEOS"),
+ ("Pick one idea you know well, and make a video about only that.", "PICK ONE TODAY")],
+ "One idea per video works better \U0001f4a1", "Short videos stick when they teach one clear idea. Write it as one sentence, cut the rest, and turn extra ideas into new videos." + SRC2,
+ ["creator tips", "short video tips", "content ideas", "reels tips"], style="presenter")
+
+add("tech", "captions-for-sound-off", "Captions Help", "MANY WATCH WITHOUT SOUND", [
+ ("Many people watch videos on silent, on a bus or in a quiet room.", "SOUND IS OFF"),
+ ("Without captions, they scroll past, even if your video is great.", "THEY SCROLL AWAY"),
+ ("Add large captions, a few words at a time, and highlight the key word.", "BIG SHORT CAPTIONS"),
+ ("Keep them in the middle of the screen, away from the app buttons.", "STAY IN THE MIDDLE"),
+ ("Captions also help people who find it hard to hear, so more people can enjoy your video.", "FOR EVERYONE"),
+ ("Watch your last video on mute today, and see if it still makes sense.", "TRY IT ON MUTE")],
+ "Add captions so more people can watch \U0001f4ac", "Many people watch on silent. Big, short captions in the middle of the screen keep them watching and make your video easier for everyone." + SRC2,
+ ["captions", "reels tips", "accessibility", "creator tips"], style="presenter")
+
+add("tech", "reply-to-your-comments", "Reply To Comments", "TALK TO YOUR VIEWERS", [
+ ("Someone left a comment on your video. That person is paying attention.", "SOMEONE IS LISTENING"),
+ ("A quick, friendly reply shows that a real person is behind the account.", "A REAL PERSON"),
+ ("Answer questions in a short sentence, and thank people who say something kind.", "ANSWER AND THANK"),
+ ("Good questions can become your next video idea.", "NEXT VIDEO IDEA"),
+ ("Do not argue with rude comments. Hide or delete them and move on.", "STAY CALM"),
+ ("Reply to five comments today, and share this with a creator friend.", "REPLY TO FIVE")],
+ "Reply to your comments \U0001f4ac", "A friendly reply shows a real person is behind the account, and good questions can become new videos. Stay calm with rude comments." + SRC2,
+ ["creator tips", "community", "instagram tips", "youtube tips"], style="presenter")
+
+add("tech", "same-time-every-day", "Post On A Schedule", "BE EASY TO FOLLOW", [
+ ("Posting once in a while makes it hard for people to remember you.", "HARD TO REMEMBER"),
+ ("A simple routine, like the same few times each day, gives viewers something to expect.", "A SIMPLE ROUTINE"),
+ ("Pick a number you can keep, even on a busy week.", "KEEP IT REALISTIC"),
+ ("Prepare videos ahead, so one bad day does not break the habit.", "PREPARE AHEAD"),
+ ("Watch which videos people like most, and make more of that kind.", "LEARN FROM VIEWS"),
+ ("Choose your schedule today, and write it where you can see it.", "WRITE IT DOWN")],
+ "A simple posting routine helps \U0001f4c5", "Choose a posting routine you can keep, prepare videos ahead, and make more of what your viewers like most." + SRC2,
+ ["posting schedule", "creator tips", "consistency", "reels tips"], style="presenter")
+
+add("tech", "clear-profile-bio", "Profile Bio", "FIX YOUR BIO TODAY", [
+ ("A new viewer taps your profile. What do they learn in three seconds?", "THREE SECONDS"),
+ ("Say clearly who you help and what they will get from you.", "WHO AND WHAT"),
+ ("Use a clear photo of your face or your logo, and a name people can search.", "CLEAR PHOTO"),
+ ("Add one link or one simple next step, not ten.", "ONE NEXT STEP"),
+ ("Pin your best three videos, so new viewers start with your strongest work.", "PIN YOUR BEST"),
+ ("Rewrite your bio in one line today, and save this video to check later.", "ONE LINE BIO")],
+ "Fix your profile in a minute \U0001f464", "Tell new visitors who you help, use a clear photo, add one next step, and pin your best videos." + SRC2,
+ ["instagram bio", "profile tips", "creator tips", "grow your account"], style="presenter")
+
 add("tech", "hyperframes-html-to-video", "HTML To Video", "VIDEO FROM A WEB PAGE", [
  ("What if a web page could become a video file? That is the idea behind HyperFrames.", "PAGE TO VIDEO"),
  ("It is an open source tool. You write HTML, and it renders the frames into an MP4.", "WRITE HTML"),
