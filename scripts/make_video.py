@@ -83,7 +83,8 @@ def main(topic_path, out):
         sys.exit(f"could not fit the voice into 31-39 s (last {d:.1f}s). Edit the script.")
 
     # The picture: illustrated story scenes by default. RARK_STYLE=footage brings back the stock-footage look.
-    script_name = "footage_video.py" if os.environ.get("RARK_STYLE") == "footage" else "story_video.py"
+    style = os.environ.get("RARK_STYLE") or t.get("style") or "story"
+    script_name = {"footage": "footage_video.py", "presenter": "presenter_video.py"}.get(style, "story_video.py")
     run([sys.executable, os.path.join(ROOT, "scripts", script_name), os.path.abspath(topic_path), out], stdin=subprocess.DEVNULL)
     run([sys.executable, os.path.join(SK, "viral-voice", "finish.py"), out, "--no-render"], stdin=subprocess.DEVNULL)
     final = os.path.join(out, "final.mp4")
