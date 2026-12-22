@@ -119,39 +119,7 @@ add("society", "influencer-ads", "Influencers And Ads", "CAN YOU TRUST INFLUENCE
  "Can you trust influencers? Both sides 🎬", "A balanced look at creator recommendations and paid promotions, with simple ways to shop wisely.", ["influencers", "shopping tips", "online life", "debate explained"])
 
 
-SRC = "\n\nSource: Google Gemini help and the HyperFrames project on GitHub.\nMade with AI tools.\n#Shorts #AI #RARK"
-
-add("tech", "gemini-tasks-free-video-maker", "Gemini Tasks For Video", "FREE AI VIDEO HELPER", [
- ("Want to make Reels without paying for an editor? Meet Gemini Tasks.", "FREE VIDEO HELPER"),
- ("In the Gemini app, you switch from Chat to Task, and it works through multi step jobs for you.", "CHAT TO TASK"),
- ("Google has made Tasks free in many countries, including India.", "FREE IN INDIA"),
- ("Add a skill that explains how to render video, then describe the Reel you want.", "ADD A SKILL"),
- ("Say the size, ask for the voice first, and keep every edit in the same task.", "ONE TASK PER VIDEO"),
- ("Try it on one short idea today, and save this video for later.", "TRY ONE IDEA")],
- "Make Reels free with Gemini Tasks 🎬", "Gemini Tasks lets you hand a multi step job to Gemini. Add a video skill, describe your Reel, and keep all edits in one task. Availability depends on your country." + SRC,
- ["gemini", "gemini tasks", "free ai tools", "reels", "ai video"],
- style="presenter",
- cta={"keyword": "GeminiVideo"},
- guide={"title": "Free Reels with Gemini Tasks",
-  "intro": "A short checklist for making Reels with Gemini Tasks and a video skill. Check what works in your own account.",
-  "steps": [
-   {"h": "Open a Task", "t": "In the Gemini app, switch from Chat to Task. Keep one video per task so your files stay together."},
-   {"h": "Add a video skill", "t": "Go to Settings, then Skills, then Upload, and add a SKILL.md that explains how to build and render video."},
-   {"h": "State the format first", "t": "Say 1080 by 1920 at 30 frames per second for Reels and Shorts, before anything else."},
-   {"h": "Voice first, pictures second", "t": "Ask for the voiceover clips first, measure their length, then time the captions to the speech."},
-   {"h": "Mix the sound", "t": "Keep music quiet under the voice so every word is easy to hear."},
-   {"h": "Edit by chat", "t": "Change one scene at a time, for example only the opening line, and keep the rest as it is."}],
-  "today": "Pick one 30 second idea, write a hook line, and run your first task before you sleep."})
-
-add("tech", "gemini-skills-upload-skill-md", "Skills In Gemini", "TEACH GEMINI A TRICK", [
- ("Tired of typing the same long instructions to your AI again and again?", "SAME PROMPT AGAIN"),
- ("Gemini has skills. A skill is a saved set of instructions for a job you repeat.", "WHAT A SKILL IS"),
- ("You can upload a skill file straight into Gemini from the settings.", "SETTINGS, THEN SKILLS"),
- ("Give it a clear name and a short description, so Gemini knows when to use it.", "NAME AND DESCRIPTION"),
- ("Then mention the skill in your task, and Gemini follows your rules from the start.", "MENTION IT"),
- ("Write one skill for your most repeated job this week, and share this with a friend.", "WRITE ONE TODAY")],
- "Teach Gemini once, reuse forever 🧠", "A Gemini skill is a saved set of instructions you can upload as a SKILL.md file from Settings. Name it clearly, then mention it in your task." + SRC,
- ["gemini skills", "ai productivity", "prompt tips", "free ai tools"], style="presenter")
+SRC = "\n\nSource: the HyperFrames project on GitHub.\nMade with AI tools.\n#Shorts #AI #RARK"
 
 add("tech", "hyperframes-html-to-video", "HTML To Video", "VIDEO FROM A WEB PAGE", [
  ("What if a web page could become a video file? That is the idea behind HyperFrames.", "PAGE TO VIDEO"),
@@ -171,7 +139,17 @@ add("tech", "reels-safe-zone-and-sound", "Reels Text And Sound", "STOP LOSING YO
  ("And make the voice first, then time your captions to it, never the other way round.", "VOICE THEN CAPTIONS"),
  ("Check one video on your phone today, and share this with a creator friend.", "CHECK ON YOUR PHONE")],
  "Why your Reel text gets hidden 📱", "Keep key text away from the top and bottom edges of a vertical video, keep music quiet under speech, and time captions to the voice." + SRC,
- ["reels tips", "instagram tips", "video editing", "creator tips"], style="presenter")
+ ["reels tips", "instagram tips", "video editing", "creator tips"], style="presenter",
+ cta={"keyword": "ReelsTips"},
+ guide={"title": "Reels Text and Sound Checklist",
+  "intro": "A short checklist so your text is never hidden and your voice is always clear.",
+  "steps": [
+   {"h": "Mind the edges", "t": "The top and bottom of a Reel are covered by the app's own icons and captions. Keep key words in the middle."},
+   {"h": "Voice first", "t": "Record or generate the voice first, then time your captions and pictures to it."},
+   {"h": "Quiet music", "t": "Keep music well below the voice so every word is easy to hear."},
+   {"h": "Big, short captions", "t": "Use large text, a few words at a time, with one highlighted word."},
+   {"h": "Check on a phone", "t": "Watch the video on a real phone before you post, with the sound on."}],
+  "today": "Open your last Reel on your phone and check that no text is hidden."})
 
 
 def ensure():
