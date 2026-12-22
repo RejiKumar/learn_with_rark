@@ -81,12 +81,12 @@ def build_pdf(topic, kw, kind, path):
     y = max(y, 150) + 30
     c.set_source_rgb(.2, .2, .25)
     if intro:
-        for ln in _wrap(c, intro, 515, 14)[:3]:
+        for ln in _wrap(c, intro, 420, 14)[:4]:
             c.move_to(40, y); c.show_text(ln); y += 20
         y += 14
     for i, st in enumerate(steps[:6], 1):
         lines = ([("b", x) for x in _wrap(c, st["h"], 470, 16, True)] if st.get("h") else []) + [("n", x) for x in _wrap(c, st["t"], 470, 15)]
-        if y + 22 * len(lines) > 640:
+        if y + 22 * len(lines) > 705:
             break
         c.new_path(); c.set_source_rgb(*col); c.arc(54, y - 5, 14, 0, 6.2832); c.fill()
         c.set_source_rgb(1, 1, 1); c.select_font_face("DejaVu Sans", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); c.set_font_size(13)
@@ -96,7 +96,7 @@ def build_pdf(topic, kw, kind, path):
             c.select_font_face("DejaVu Sans", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD if kind_ == "b" else cairo.FONT_WEIGHT_NORMAL)
             c.set_font_size(16 if kind_ == "b" else 15)
             c.move_to(80, y); c.show_text(ln); y += 22
-        y += 20
+        y += 12
     if today:  # the do-this-today box
         lines = _wrap(c, today, 480, 14)[:4]
         h = 46 + 19 * len(lines)
@@ -109,8 +109,8 @@ def build_pdf(topic, kw, kind, path):
         for k, ln in enumerate(lines):
             c.move_to(60, y + 46 + 19 * k); c.show_text(ln)
     c.set_source_rgb(.45, .45, .5); c.set_font_size(10)
-    c.move_to(40, 800); c.show_text(f"Free from RARK Shorts. Comment {kw} on a video to get more guides like this.")
-    c.move_to(40, 814); c.show_text("Share it with someone who needs it.")
+    c.move_to(40, 811); c.show_text(f"Free from RARK Shorts. Comment {kw} on a video to get more guides like this.")
+    c.move_to(40, 824); c.show_text("Share it with someone who needs it.")
     s.finish()
 
 
