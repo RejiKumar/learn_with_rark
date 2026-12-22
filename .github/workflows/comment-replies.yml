@@ -1,0 +1,49 @@
+name: Reply to guide comments
+
+on:
+  schedule:
+    - cron: "*/20 * * * *"   # every 20 minutes
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only print what would be sent (no messages)"
+        type: boolean
+        default: true
+
+concurrency:
+  group: rark-comment-replies
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  reply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+
+      - name: Send the guide to new keyword commenters
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_HOST: ${{ secrets.IG_HOST || vars.IG_HOST || 'graph.facebook.com' }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '' }}
+        run: python scripts/reply_comments.py
+
+      - name: Save who already got the guide
+        run: |
+          git config user.name "rark-bot"
+          git config user.email "rark-bot@users.noreply.github.com"
+          git add state/comment_replies.json || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Record guide replies"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push && exit 0
+            sleep 5
+          done
+          exit 1
