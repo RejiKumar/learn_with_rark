@@ -88,7 +88,13 @@ def main(path):
         sys.exit("Instagram: processing timed out")
 
     if hosted: print("instagram: processing finished", flush=True)
-    pub = requests.post(f"{base}/{uid}/media_publish", data={"creation_id": cid, "access_token": token}, timeout=60)
+    for pt in range(1, 5):  # Meta sometimes answers the publish call with a generic internal error: try again
+        pub = requests.post(f"{base}/{uid}/media_publish", data={"creation_id": cid, "access_token": token}, timeout=60)
+        if pub.status_code < 400:
+            break
+        print(f"instagram: publish try {pt} failed: {pub.text[:300]}", flush=True)
+        if pt < 4:
+            time.sleep(30)
     if hosted: unhost()
     if pub.status_code >= 400: sys.exit(f"Instagram: publish failed: {pub.text}")
     print("INSTAGRAM_MEDIA_ID", pub.json().get("id"))
