@@ -1,0 +1,61 @@
+{
+ "id": "tree-rings-diary",
+ "title": "Tree Ring Diary",
+ "label": "TREES KEEP A SECRET DIARY",
+ "beats": [
+  {
+   "say": "Every tree trunk hides a secret diary written in rings.",
+   "headline": "A HIDDEN DIARY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "When a tree is cut across, you can see circles inside the wood.",
+   "headline": "CIRCLES INSIDE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Each year, the tree grows a new layer just under its bark.",
+   "headline": "A NEW LAYER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "In spring it grows fast, making pale wood. Later it slows, making darker wood.",
+   "headline": "PALE THEN DARK",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Count the pairs to find its age. Wide rings mean good years, and thin rings mean hard ones.",
+   "headline": "COUNT THE YEARS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Next time you see a stump, try counting its rings, and share this with a nature lover.",
+   "headline": "COUNT A STUMP",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "How Trees Keep a Diary in Their Rings 🌳",
+  "description": "Every tree adds a new ring each year. Learn how to read a tree's age and history from a simple stump.",
+  "tags": [
+   "tree rings",
+   "nature facts",
+   "how trees grow",
+   "science for kids",
+   "outdoor learning"
+  ]
+ },
+ "category": "nature"
+}

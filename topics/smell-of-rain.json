@@ -1,0 +1,61 @@
+{
+ "id": "smell-of-rain",
+ "title": "Smell Of Rain",
+ "label": "WHY RAIN SMELLS SO GOOD",
+ "beats": [
+  {
+   "say": "That lovely smell after rain has a name: petrichor.",
+   "headline": "IT HAS A NAME",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "During dry weather, plants release oils that settle into soil and rocks.",
+   "headline": "PLANT OILS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Tiny living things in the soil also make an earthy-smelling substance.",
+   "headline": "SOIL HELPERS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "When raindrops land, they push these scents up into the air as a fine mist.",
+   "headline": "RAIN LIFTS SCENT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Our noses are very good at noticing that earthy smell, even when only a little is there.",
+   "headline": "SHARP NOSES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "After the next shower, step outside and take a deep breath, then share this with a friend.",
+   "headline": "BREATHE IT IN",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why Rain Has That Lovely Smell 🌧️",
+  "description": "The fresh smell after rain comes from plant oils and soil, lifted into the air by raindrops. Here is how it works.",
+  "tags": [
+   "petrichor",
+   "smell of rain",
+   "weather facts",
+   "nature science",
+   "family learning"
+  ]
+ },
+ "category": "nature"
+}

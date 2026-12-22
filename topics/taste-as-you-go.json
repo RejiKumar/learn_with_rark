@@ -1,0 +1,60 @@
+{
+ "id": "taste-as-you-go",
+ "title": "Taste As You Go",
+ "label": "THE HABIT GREAT COOKS SHARE",
+ "beats": [
+  {
+   "say": "Great cooks have a simple habit: they taste while they cook.",
+   "headline": "TASTE WHILE COOKING",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Flavors change as food simmers, so the start rarely tastes like the finish.",
+   "headline": "FLAVORS CHANGE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Add salt, herbs, or spice a little at a time, then stir and taste again.",
+   "headline": "A LITTLE AT A TIME",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "It is easy to add more, but very hard to take seasoning back out.",
+   "headline": "YOU CAN'T UNDO IT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Use a clean spoon for every taste, and let hot food cool slightly first.",
+   "headline": "CLEAN SPOON EACH TIME",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Tonight, taste your dish a few times before serving and adjust. Share this with someone who cooks!",
+   "headline": "TASTE AND SHARE",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Simple Habit of Great Cooks 🥄",
+  "description": "Tasting as you cook helps you season a little at a time and get the flavor just right. Use a clean spoon each time.",
+  "tags": [
+   "cooking tips",
+   "seasoning",
+   "home cooking",
+   "kitchen habits"
+  ]
+ },
+ "category": "food"
+}

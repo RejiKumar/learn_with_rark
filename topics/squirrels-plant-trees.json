@@ -1,0 +1,61 @@
+{
+ "id": "squirrels-plant-trees",
+ "title": "Squirrels Plant Forests",
+ "label": "SQUIRRELS ACCIDENTALLY PLANT TREES",
+ "beats": [
+  {
+   "say": "Forgetful squirrels might be some of the best tree planters around.",
+   "headline": "SECRET GARDENERS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "In autumn, many squirrels bury nuts and acorns to eat during winter.",
+   "headline": "WINTER SNACKS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "They hide them in lots of small spots, scattered across the ground.",
+   "headline": "HIDDEN EVERYWHERE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "They find many again later, using memory and their strong sense of smell.",
+   "headline": "MEMORY AND SMELL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "But some are never dug up. Safe in the soil, those seeds can sprout into new trees.",
+   "headline": "NEW TREES GROW",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Watch a squirrel in your park this week, and share this with someone who loves trees.",
+   "headline": "GO SQUIRREL WATCHING",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "How Squirrels Accidentally Plant Trees 🐿️",
+  "description": "Squirrels bury nuts for winter, and the ones they forget can grow into new trees. A small animal with a big job.",
+  "tags": [
+   "squirrels",
+   "nature facts",
+   "how forests grow",
+   "animal behavior",
+   "family learning"
+  ]
+ },
+ "category": "nature"
+}

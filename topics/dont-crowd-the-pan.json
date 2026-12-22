@@ -1,0 +1,60 @@
+{
+ "id": "dont-crowd-the-pan",
+ "title": "Don't Crowd The Pan",
+ "label": "WHY YOUR FOOD GOES SOGGY",
+ "beats": [
+  {
+   "say": "Your food goes soggy in the pan? You might be crowding it.",
+   "headline": "SOGGY FOOD?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "When food is packed tightly, steam from each piece gets trapped between them.",
+   "headline": "TRAPPED STEAM",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "That steam keeps the surface wet, so it cooks gently instead of turning golden.",
+   "headline": "WET MEANS PALE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Give every piece a little space, so moisture can escape into the air.",
+   "headline": "LEAVE SOME SPACE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "If everything will not fit, cook in smaller batches and keep the earlier batch warm.",
+   "headline": "COOK IN BATCHES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Next time you fry, leave gaps and watch the color change. Share this with a home cook!",
+   "headline": "TRY IT TONIGHT",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why Your Food Won't Brown in the Pan 🍳",
+  "description": "Packing a pan too full traps steam and stops food from turning golden. Give each piece some space and cook in batches.",
+  "tags": [
+   "cooking tips",
+   "kitchen hacks",
+   "frying",
+   "home cooking"
+  ]
+ },
+ "category": "food"
+}

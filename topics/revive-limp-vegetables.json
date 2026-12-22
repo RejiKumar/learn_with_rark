@@ -1,0 +1,60 @@
+{
+ "id": "revive-limp-vegetables",
+ "title": "Revive Limp Vegetables",
+ "label": "DON'T TOSS LIMP CELERY",
+ "beats": [
+  {
+   "say": "Do not toss that limp celery yet. Cold water can bring it back.",
+   "headline": "DON'T TOSS IT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Vegetables go floppy when they lose water from their cells.",
+   "headline": "WHY THEY GO LIMP",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Trim the ends, then stand them in a bowl of cold water.",
+   "headline": "TRIM AND SOAK",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The cells soak water back up, and after a while the stalks feel firm again.",
+   "headline": "CRISP AGAIN",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "This works well for celery, lettuce, carrots, and radishes that have started to wilt.",
+   "headline": "WORKS ON MANY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Rescue something from your fridge this week instead of throwing it out. Share this tip with a friend!",
+   "headline": "RESCUE AND SHARE",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Bring Limp Vegetables Back to Life 🥬",
+  "description": "Floppy celery, lettuce and carrots can crisp up again in a bowl of cold water. A simple way to waste less food.",
+  "tags": [
+   "kitchen tips",
+   "food waste",
+   "vegetables",
+   "cooking hacks"
+  ]
+ },
+ "category": "food"
+}
