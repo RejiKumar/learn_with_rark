@@ -1,0 +1,74 @@
+{
+ "id": "0-news-20261222-yazio-data-breach",
+ "title": "Yazio Data Breach",
+ "label": "CALORIE APP DATA LEAK",
+ "item": 3,
+ "beats": [
+  {
+   "say": "A calorie-tracking app just exposed personal data from over 26 million people.",
+   "headline": "26 MILLION EXPOSED",
+   "footage": "hands using phone",
+   "visual": {
+    "type": "phone",
+    "title": "26 MILLION EXPOSED"
+   }
+  },
+  {
+   "say": "The app is called Yazio, and the breach happened in an internal data analytics environment.",
+   "headline": "YAZIO BREACH",
+   "footage": "laptop on desk",
+   "visual": {
+    "type": "phone",
+    "title": "YAZIO BREACH"
+   }
+  },
+  {
+   "say": "If you use Yazio, some of your personal information may now be in the wrong hands.",
+   "headline": "CHECK YOUR APPS",
+   "footage": "city street night",
+   "visual": {
+    "type": "phone",
+    "title": "CHECK YOUR APPS"
+   }
+  },
+  {
+   "say": "Stay calm. The main thing to watch for is scam emails or messages that use your details to look real.",
+   "headline": "WATCH FOR SCAMS",
+   "footage": "person reading email",
+   "visual": {
+    "type": "phone",
+    "title": "WATCH FOR SCAMS"
+   }
+  },
+  {
+   "say": "Change your Yazio password, and never reuse it anywhere else. Be careful with unexpected links.",
+   "headline": "CHANGE PASSWORD",
+   "footage": "padlock close up",
+   "visual": {
+    "type": "phone",
+    "title": "CHANGE PASSWORD"
+   }
+  },
+  {
+   "say": "Do that today, and send this video to a friend who counts calories.",
+   "headline": "DO IT TODAY",
+   "footage": "friends looking at phone",
+   "visual": {
+    "type": "phone",
+    "title": "DO IT TODAY"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Calorie app leaks 26M users' data 🔒",
+  "description": "The calorie-tracking app Yazio has had a data breach affecting more than 26 million users. Here is the simple thing to do today to stay safe.\n\nSource: BleepingComputer - https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/\nMade with AI tools. Illustrated by RARK.\n#Shorts #TechNews #RARK",
+  "tags": [
+   "data breach",
+   "Yazio",
+   "password safety",
+   "online security",
+   "tech news"
+  ]
+ },
+ "source": "BleepingComputer"
+}
