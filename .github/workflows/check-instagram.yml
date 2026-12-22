@@ -8,17 +8,19 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Show token permissions and publishing limit (never prints the token)
+      - name: Try the token on both Instagram hosts (never prints the token)
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_HOST: ${{ secrets.IG_HOST || vars.IG_HOST || 'graph.facebook.com' }}
         run: |
-          B="https://$IG_HOST/v23.0"
           H="Authorization: Bearer $IG_ACCESS_TOKEN"
-          echo "host: $IG_HOST"
-          echo "--- account"; curl -s -H "$H" "$B/$IG_USER_ID?fields=username,media_count" | sed 's/"access_token":"[^"]*"//g'; echo
-          echo "--- permissions"; curl -s -H "$H" "$B/me/permissions" | sed 's/"access_token":"[^"]*"//g'; echo
-          echo "--- publishing limit"; curl -s -H "$H" "$B/$IG_USER_ID/content_publishing_limit?fields=quota_usage,config" ; echo
-          echo "--- last posts"; curl -s -H "$H" "$B/$IG_USER_ID/media?fields=id,timestamp,media_type,permalink&limit=8"; echo
-          echo "--- linked page"; curl -s -H "$H" "$B/me/accounts?fields=name,id" | sed 's/"access_token":"[^"]*"/"access_token":"hidden"/g'; echo
+          echo "token starts with: ${IG_ACCESS_TOKEN:0:4}  length: ${#IG_ACCESS_TOKEN}  configured host: $IG_HOST"
+          for HOST in graph.instagram.com graph.facebook.com; do
+            B="https://$HOST/v23.0"
+            echo "=== $HOST"
+            echo "--- me";        curl -s -H "$H" "$B/me?fields=user_id,username,account_type"; echo
+            echo "--- account";   curl -s -H "$H" "$B/$IG_USER_ID?fields=username,media_count"; echo
+            echo "--- limit";     curl -s -H "$H" "$B/$IG_USER_ID/content_publishing_limit?fields=quota_usage,config"; echo
+            echo "--- permissions"; curl -s -H "$H" "$B/me/permissions" | sed 's/"access_token":"[^"]*"//g'; echo
+          done
