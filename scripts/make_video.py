@@ -6,7 +6,7 @@ Builds one 30-40 s, 1080x1920 tech Short from a topic file, using the free local
 """
 import json, os, re, subprocess, sys
 
-import localize
+import lead_magnet, localize
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SK = os.path.join(ROOT, "skills")
@@ -48,7 +48,11 @@ def main(topic_path, out):
     t = json.load(open(topic_path, encoding="utf-8"))
     os.makedirs(out, exist_ok=True)
     t, lang = localize.localize(t, localize.choose_language())
-    if lang != "en":
+    cta = lead_magnet.plan(t, lang)  # now and then the video ends with "comment KEYWORD for the free guide"
+    if cta:
+        t["beats"].append(cta["beat"])
+        print("call to action:", cta["keyword"], flush=True)
+    if lang != "en" or cta:
         topic_path = os.path.join(out, "topic.json")
         json.dump(t, open(topic_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("language:", lang, flush=True)
@@ -95,7 +99,7 @@ def main(topic_path, out):
          "split[a][b];[a]scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,boxblur=25:5[bg];"
          "[b]scale=-2:720[fg];[bg][fg]overlay=(W-w)/2:0", "-q:v", "2", thumb])
     yt = t["youtube"]
-    json.dump({"title": yt["title"], "description": yt["description"], "tags": yt.get("tags", []), "categoryId": {"food": "26", "nature": "27", "kids": "27", "history": "27", "geography": "27", "language": "27", "life": "26", "safety": "27", "society": "27"}.get(t.get("category"), "28"), "video": final, "thumbnail": thumb, "seconds": round(d, 1)},
+    json.dump({"title": yt["title"], "description": yt["description"] + (cta["note"] if cta else ""), "tags": yt.get("tags", []), "categoryId": {"food": "26", "nature": "27", "kids": "27", "history": "27", "geography": "27", "language": "27", "life": "26", "safety": "27", "society": "27"}.get(t.get("category"), "28"), "video": final, "thumbnail": thumb, "seconds": round(d, 1)},
               open(os.path.join(out, "upload.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     print("done", final, f"{d:.1f}s")
 
