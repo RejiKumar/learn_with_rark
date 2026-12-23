@@ -83,9 +83,15 @@ def main(topic_path, out):
         sys.exit(f"could not fit the voice into 31-39 s (last {d:.1f}s). Edit the script.")
 
     # The picture: illustrated story scenes by default. RARK_STYLE=footage brings back the stock-footage look.
-    style = os.environ.get("RARK_STYLE") or t.get("style") or "story"
-    script_name = {"footage": "footage_video.py", "presenter": "presenter_video.py"}.get(style, "story_video.py")
-    run([sys.executable, os.path.join(ROOT, "scripts", script_name), os.path.abspath(topic_path), out], stdin=subprocess.DEVNULL)
+    style = os.environ.get("RARK_STYLE") or t.get("style") or ("screen" if t.get("category") == "ai" else "story")
+    script_name = {"footage": "footage_video.py", "presenter": "presenter_video.py", "screen": "screen_video.py"}.get(style, "story_video.py")
+    if script_name == "screen_video.py":  # AI topics look like a screen recording; fall back to the storybook picture if it fails
+        r = subprocess.run([sys.executable, os.path.join(ROOT, "scripts", script_name), os.path.abspath(topic_path), out], env=ENV, stdin=subprocess.DEVNULL)
+        if r.returncode:
+            print("screen picture failed, using the storybook picture", flush=True)
+            script_name = "story_video.py"
+    if script_name != "screen_video.py":
+        run([sys.executable, os.path.join(ROOT, "scripts", script_name), os.path.abspath(topic_path), out], stdin=subprocess.DEVNULL)
     run([sys.executable, os.path.join(SK, "viral-voice", "finish.py"), out, "--no-render"], stdin=subprocess.DEVNULL)
     final = os.path.join(out, "final.mp4")
     d = duration(final)
