@@ -17,7 +17,7 @@ BASE = f"https://{HOST}/{os.environ.get('IG_GRAPH_VERSION', 'v23.0') or 'v23.0'}
 DRY = os.environ.get("DRY_RUN", "") == "1"
 DAYS = 6  # Meta only allows a private reply within 7 days of the comment
 MAX_TRIES = 3
-TEXT = "Thanks for commenting {kw}! Here is your free guide: {url}"
+TEXT = "{url}"  # the reply is just the direct PDF link
 
 
 def call(method, path, params=None, body=None):
@@ -99,7 +99,7 @@ def main():
                 done[cid] = {"kw": kw, "user": c.get("username"), "at": int(time.time()), "dup": 1}  # same person, same guide: one DM is enough
                 continue
             try:
-                call("POST", f"{UID}/messages", body={"recipient": {"comment_id": cid}, "message": {"text": TEXT.format(kw=kw, url=url)}})
+                call("POST", f"{UID}/messages", body={"recipient": {"comment_id": cid}, "message": {"text": TEXT.format(kw=kw, url=url.replace("github.com/", "raw.githubusercontent.com/").replace("/blob/", "/"))}})
                 done[cid] = {"kw": kw, "user": c.get("username"), "at": int(time.time())}
                 sent += 1
                 print(f"sent the {kw} guide to {c.get('username')}")
