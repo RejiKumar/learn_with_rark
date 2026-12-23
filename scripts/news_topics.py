@@ -23,7 +23,8 @@ FEEDS = [
 ]
 USED = os.path.join(ROOT, "state", "news_used.json")
 SYSTEM = """You write scripts for RARK, a YouTube Shorts channel of useful, current tech news for everyday people worldwide, in plain simple English.
-You are given recent news items. Pick the ONE item that matters most to ordinary phone and computer users (security warnings,
+You are given recent news items. Prefer an item about artificial intelligence that ordinary people can use or must watch out for (a new AI feature,
+an AI scam, a safe-use warning, a free tool). Only if there is none, pick the ONE item that matters most to ordinary phone and computer users (security warnings,
 new features people can use, important changes, scams). Avoid gossip, funding rounds, deals, stock news and anything political.
 Return ONLY one JSON object, no prose and no code fences:
 {
@@ -157,6 +158,7 @@ def main():
         b["headline"] = str(b.get("headline", "")).strip()
         b["visual"] = {"type": "phone", "title": b["headline"] or t["title"]}
     t["id"] = tid
+    t["category"] = "ai"
     t["source"] = item["source"]
     t["youtube"]["description"] = (t["youtube"]["description"].strip() + f"\n\nSource: {item['source']} - {item['link']}"
                                    "\nMade with AI tools. Illustrated by RARK.\n#Shorts #TechNews #RARK")
