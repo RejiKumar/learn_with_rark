@@ -1,0 +1,60 @@
+{
+ "id": "keep-face-in-ai-photo-edit",
+ "title": "Keep Your Face",
+ "label": "AI CHANGING YOUR FACE?",
+ "beats": [
+  {
+   "say": "Does your face change when an AI edits your photo? One line fixes it.",
+   "headline": "FACE CHANGING?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Most people type only what they want changed, so the tool redraws everything.",
+   "headline": "IT REDRAWS ALL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Add this line: keep my face, hair and skin exactly the same, change only the background.",
+   "headline": "ADD ONE LINE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Telling the tool what must stay gives it a clear limit to respect.",
+   "headline": "SAY WHAT STAYS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Check the result closely, because AI can still make small mistakes. Try again with clearer words.",
+   "headline": "CHECK THE RESULT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try that line on one photo today, and send this video to a friend who edits pictures.",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Stop AI Changing Your Face In Photos 📸",
+  "description": "One short line to type so an AI photo tool keeps your face the same while it edits the rest.",
+  "tags": [
+   "AI tips",
+   "photo editing",
+   "AI tools",
+   "RARK"
+  ]
+ },
+ "category": "ai"
+}
