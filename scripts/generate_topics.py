@@ -67,7 +67,8 @@ def validate(t, existing):
     if not t.get("label") or len(t["label"].split()) > 7: errs.append("bad label")
     return errs
 
-EVERYDAY = {"food": "food and cooking: kitchen habits, storing ingredients, simple cooking ideas. No health or diet claims",
+EVERYDAY = {"ai": "practical, useful artificial intelligence for ordinary people: one real problem solved with one short instruction typed into an AI chatbot or AI photo tool",
+            "food": "food and cooking: kitchen habits, storing ingredients, simple cooking ideas. No health or diet claims",
             "nature": "nature: how plants, animals, weather and the seasons work",
             "science": "everyday science: why ordinary things happen",
             "kids": "ideas for parents and families: learning games, curiosity, good habits. Speak to the adult, not the child",
@@ -87,6 +88,20 @@ Rules: exactly 6 beats; the six "say" lines total 80 to 95 words; beat 1 is a ho
 to try one small thing and to share the video. Only well-established facts. No numbers, statistics or brand names. No medical,
 legal, financial or political claims. Nothing frightening or risky to copy at home."""
 
+AI_SYSTEM = """You write scripts for the YouTube Shorts channel RARK: short, genuinely useful AI tips for everyday people, in plain simple English.
+Return ONLY a JSON array of topic objects, no prose and no code fences. Each object:
+{"id": "kebab-case-slug", "title": "2-4 word working name", "label": "on-screen hook, max 6 words, ALL CAPS",
+ "beats": [ {"say": "...", "headline": "2-4 words, ALL CAPS"} ],
+ "youtube": {"title": "under 60 characters, one emoji at the end", "description": "1-2 plain sentences", "tags": ["3 to 5 tags"]}}
+Each topic solves ONE real everyday problem with ONE short line the viewer can type into any AI chatbot or AI photo tool, for example
+keeping a face unchanged when editing a photo, turning a long message into three lines, writing a polite complaint, learning a new
+word every day, planning a week of meals, checking whether a picture is AI-made, or keeping private details out of a chat.
+Rules: exactly 6 beats; the six "say" lines total 80 to 95 words; beat 1 is a hook of 14 words or fewer that names the problem;
+beat 2 or 3 gives the exact line to type, in plain words; the last beat asks the viewer to try it today and to share the video.
+Never name a company or product, say "an AI chatbot" or "an AI photo tool". No numbers or statistics. Only claims that are
+generally true; say that AI can make mistakes and the answer should be checked. Never tell people to share passwords, bank
+details or private photos with an AI. No medical, legal, financial or political advice. Nothing frightening. Suitable for all ages."""
+
 
 def stock_everyday(client, per=3, low=2):
     """Keeps at least `low` unpublished topics in every everyday category."""
@@ -96,11 +111,12 @@ def stock_everyday(client, per=3, low=2):
             for i in unpublished():
                 with open(os.path.join(ROOT, "topics", i + ".json"), encoding="utf-8") as f:
                     ready += json.load(f).get("category") == cat
-            if ready >= low:
+            lo, n = (8, 6) if cat == "ai" else (low, per)
+            if ready >= lo:
                 continue
             ids, titles = load_ids()
-            msg = client.messages.create(model=MODEL, max_tokens=16000, system=EVERYDAY_SYSTEM, messages=[{"role": "user", "content":
-                f"Write {per} NEW topics about {brief}. Do not repeat or closely overlap these: " + "; ".join(titles) + "."}])
+            msg = client.messages.create(model=MODEL, max_tokens=16000, system=AI_SYSTEM if cat == "ai" else EVERYDAY_SYSTEM, messages=[{"role": "user", "content":
+                f"Write {n} NEW topics about {brief}. Do not repeat or closely overlap these: " + "; ".join(titles) + "."}])
             text = "".join(b.text for b in msg.content if b.type == "text").strip()
             for t in json.loads(re.sub(r"^```(?:json)?|```$", "", text, flags=re.M).strip()):
                 t["category"] = cat
