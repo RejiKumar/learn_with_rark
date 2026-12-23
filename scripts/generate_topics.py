@@ -92,12 +92,14 @@ AI_SYSTEM = """You write scripts for the YouTube Shorts channel RARK: short, gen
 Return ONLY a JSON array of topic objects, no prose and no code fences. Each object:
 {"id": "kebab-case-slug", "title": "2-4 word working name", "label": "on-screen hook, max 6 words, ALL CAPS",
  "beats": [ {"say": "...", "headline": "2-4 words, ALL CAPS"} ],
+ "prompt": "the exact line to type into the AI tool, one or two short sentences, plain words",
+ "reply": ["two short lines showing what a good answer looks like"],
  "youtube": {"title": "under 60 characters, one emoji at the end", "description": "1-2 plain sentences", "tags": ["3 to 5 tags"]}}
 Each topic solves ONE real everyday problem with ONE short line the viewer can type into any AI chatbot or AI photo tool, for example
 keeping a face unchanged when editing a photo, turning a long message into three lines, writing a polite complaint, learning a new
 word every day, planning a week of meals, checking whether a picture is AI-made, or keeping private details out of a chat.
 Rules: exactly 6 beats; the six "say" lines total 80 to 95 words; beat 1 is a hook of 14 words or fewer that names the problem;
-beat 2 or 3 gives the exact line to type, in plain words; the last beat asks the viewer to try it today and to share the video.
+beat 2 or 3 says the line to type, and the same line goes into "prompt"; the last beat asks the viewer to try it today and to share the video.
 Never name a company or product, say "an AI chatbot" or "an AI photo tool". No numbers or statistics. Only claims that are
 generally true; say that AI can make mistakes and the answer should be checked. Never tell people to share passwords, bank
 details or private photos with an AI. No medical, legal, financial or political advice. Nothing frightening. Suitable for all ages."""
