@@ -107,7 +107,7 @@ def main():
                 done[cid] = {"kw": kw, "user": c.get("username"), "at": int(time.time()), "dup": 1}  # same person, same guide: one DM is enough
                 continue
             try:
-                call("POST", f"{UID}/messages", body={"recipient": {"comment_id": cid}, "message": {"text": TEXT.format(kw=kw, url=url.replace("github.com/", "raw.githubusercontent.com/").replace("/blob/", "/"))}})
+                call("POST", f"{UID}/messages", body={"recipient": {"comment_id": cid}, "message": {"text": TEXT.format(kw=kw, url=url.replace("https://github.com/RejiKumar/learn_with_rark/blob/main/", "https://rejikumar.github.io/learn_with_rark/"))}})
                 done[cid] = {"kw": kw, "user": c.get("username"), "at": int(time.time())}
                 sent += 1
                 print(f"sent the {kw} guide to {c.get('username')}")
