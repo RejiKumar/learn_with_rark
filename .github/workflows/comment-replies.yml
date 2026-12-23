@@ -2,48 +2,67 @@ name: Reply to guide comments
 
 on:
   schedule:
-    - cron: "3,23,43 * * * *"   # every 20 minutes, off the busy :00 mark
+    - cron: "3,23,43 * * * *"   # fallback: makes sure a watcher is always running
   workflow_dispatch:
     inputs:
       dry_run:
-        description: "Only print what would be sent (no messages)"
+        description: "Only print what would be sent (one pass, no messages)"
         type: boolean
         default: true
 
+# Only one watcher at a time. A new one waits until the running one ends.
 concurrency:
   group: rark-comment-replies
   cancel-in-progress: false
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   reply:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 350
+    env:
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '' }}
     steps:
       - uses: actions/checkout@v4
 
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
 
-      - name: Send the guide to new keyword commenters
+      # Watches the comments about once a minute for ~5.5 hours (one pass when DRY_RUN is on),
+      # so a keyword comment gets its guide within about a minute.
+      - name: Watch comments and send the guide
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_HOST: ${{ secrets.IG_HOST || vars.IG_HOST || 'graph.facebook.com' }}
-          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '' }}
-        run: python scripts/reply_comments.py
-
-      - name: Save who already got the guide
+          COUNT_CACHE: /tmp/comment_counts.json
         run: |
           git config user.name "rark-bot"
           git config user.email "rark-bot@users.noreply.github.com"
-          git add state/comment_replies.json || true
-          git diff --cached --quiet && exit 0
-          git commit -m "Record guide replies"
-          for i in 1 2 3 4 5; do
-            git pull --rebase origin main && git push && exit 0
-            sleep 5
+          LIMIT=19800
+          [ -n "$DRY_RUN" ] && LIMIT=0
+          END=$(( $(date +%s) + LIMIT ))
+          while true; do
+            git pull -q --rebase origin main || true
+            python scripts/reply_comments.py || true
+            if [ -z "$DRY_RUN" ] && ! git diff --quiet state/comment_replies.json 2>/dev/null; then
+              git add state/comment_replies.json
+              git commit -q -m "Record guide replies"
+              for i in 1 2 3 4 5; do
+                git pull -q --rebase origin main && git push -q && break
+                sleep 5
+              done
+            fi
+            [ "$(date +%s)" -ge "$END" ] && break
+            sleep 50
           done
-          exit 1
+
+      # Start the next watcher so there is no gap.
+      - name: Start the next watcher
+        if: ${{ always() && env.DRY_RUN == '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run comment-replies.yml -f dry_run=false
