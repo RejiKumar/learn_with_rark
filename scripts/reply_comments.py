@@ -95,6 +95,9 @@ def main():
             if DRY:
                 print(f"DRY RUN: would reply to {c.get('username')} for {kw}")
                 continue
+            if any(x.get("user") == c.get("username") and x.get("kw") == kw for x in done.values()):
+                done[cid] = {"kw": kw, "user": c.get("username"), "at": int(time.time()), "dup": 1}  # same person, same guide: one DM is enough
+                continue
             try:
                 call("POST", f"{UID}/messages", body={"recipient": {"comment_id": cid}, "message": {"text": TEXT.format(kw=kw, url=url)}})
                 done[cid] = {"kw": kw, "user": c.get("username"), "at": int(time.time())}
