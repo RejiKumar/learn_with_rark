@@ -17,6 +17,7 @@ BASE = f"https://{HOST}/{os.environ.get('IG_GRAPH_VERSION', 'v23.0') or 'v23.0'}
 DRY = os.environ.get("DRY_RUN", "") == "1"
 DAYS = 6  # Meta only allows a private reply within 7 days of the comment
 MAX_TRIES = 3
+CACHE = os.environ.get("COUNT_CACHE", "")  # optional file that remembers comment counts between passes of a polling loop
 TEXT = "{url}"  # the reply is just the direct PDF link
 
 
@@ -69,8 +70,12 @@ def main():
         return 0
     state = load(STATE, {"done": {}, "tries": {}})
     done, tries = state.setdefault("done", {}), state.setdefault("tries", {})
-    me = call("GET", UID, {"fields": "username"}).get("username", "")
-    media = call("GET", f"{UID}/media", {"fields": "id,timestamp", "limit": 25}).get("data", [])
+    cache = load(CACHE, {}) if CACHE else {}
+    counts = cache.setdefault("counts", {})
+    if not cache.get("me"):
+        cache["me"] = call("GET", UID, {"fields": "username"}).get("username", "")
+    me = cache["me"]
+    media = call("GET", f"{UID}/media", {"fields": "id,timestamp,comments_count", "limit": 25}).get("data", [])
     cutoff = time.time() - DAYS * 86400
     sent = seen = 0
     for m in media:
@@ -80,6 +85,9 @@ def main():
             ts = time.time()
         if ts < cutoff - 86400:
             continue
+        if CACHE and m.get("comments_count") is not None and counts.get(m["id"]) == m["comments_count"]:
+            continue  # nothing new on this post since the last pass
+        failed = False
         try:
             comments = call("GET", f"{m['id']}/comments", {"fields": "id,text,username,timestamp", "limit": 50}).get("data", [])
         except RuntimeError as e:
@@ -106,13 +114,18 @@ def main():
             except RuntimeError as e:
                 tries[cid] = tries.get(cid, 0) + 1
                 print(f"could not reply to {c.get('username')} ({tries[cid]}/{MAX_TRIES}): {e}")
+                failed = True
             time.sleep(1.5)
+        if CACHE and not failed and m.get("comments_count") is not None:
+            counts[m["id"]] = m["comments_count"]
     # forget ids that are too old to matter, so the file stays small
     for k in [k for k, v in done.items() if v.get("at", 0) < time.time() - 30 * 86400]:
         done.pop(k)
     if not DRY:
         os.makedirs(os.path.dirname(STATE), exist_ok=True)
         json.dump(state, open(STATE, "w", encoding="utf-8"), indent=1)
+    if CACHE:
+        json.dump(cache, open(CACHE, "w", encoding="utf-8"))
     print(f"checked {seen} comments on {len(media)} posts, sent {sent}")
     return 0
 
