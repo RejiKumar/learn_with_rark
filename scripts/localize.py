@@ -26,6 +26,8 @@ def localize(topic, lang):
         import anthropic
         src = {"beats": [{"say": b["say"], "headline": b.get("headline") or (b.get("visual") or {}).get("title", "")} for b in topic["beats"]],
                "youtube": {"title": topic["youtube"]["title"], "description": topic["youtube"]["description"].split("\n")[0]}}
+        if topic.get("prompt"):  # the line typed into the AI chat, and the answer shown on screen
+            src["prompt"], src["reply"] = topic["prompt"], topic.get("reply") or []
         system = (f"Translate this YouTube Short into natural, everyday spoken {NAMES[lang]}, in {NAMES[lang]} script. "
                   "Keep it short: the six spoken lines must be readable aloud in about 32 seconds, so use 55 to 70 words in total, "
                   "shortening where needed without adding facts. Headlines are 1 to 3 words. Keep product names in English. "
@@ -39,6 +41,8 @@ def localize(topic, lang):
         out["language"] = lang
         for b, n in zip(out["beats"], new["beats"]):
             b["say_en"], b["say"], b["headline"] = b["say"], str(n["say"]), str(n["headline"])
+        if topic.get("prompt") and new.get("prompt"):
+            out["prompt"], out["reply"] = str(new["prompt"]), [str(x) for x in (new.get("reply") or topic.get("reply") or [])]
         out["youtube"]["title"] = str(new["youtube"]["title"])[:90]
         out["youtube"]["description"] = str(new["youtube"]["description"]) + "\n\n" + topic["youtube"]["description"]
         return out, lang
