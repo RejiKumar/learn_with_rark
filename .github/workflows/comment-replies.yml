@@ -2,7 +2,7 @@ name: Reply to guide comments
 
 on:
   schedule:
-    - cron: "*/20 * * * *"   # every 20 minutes
+    - cron: "3,23,43 * * * *"   # every 20 minutes, off the busy :00 mark
   workflow_dispatch:
     inputs:
       dry_run:
