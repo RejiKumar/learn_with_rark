@@ -56,5 +56,10 @@
    "RARK"
   ]
  },
- "category": "ai"
+ "category": "ai",
+ "prompt": "Edit the background only. Keep my face, hair and skin exactly the same.",
+ "reply": [
+  "Done! I changed only the background.",
+  "Your face, hair and skin are untouched."
+ ]
 }
