@@ -68,7 +68,9 @@ def validate(t, existing):
     if t.get("category") == "story" and (len(t.get("cast") or []) < 2 or not all(b.get("scene") for b in beats)): errs.append("story needs a cast and scenes")
     return errs
 
-EVERYDAY = {"story": "tiny cartoon stories with one clear lesson, one story for each of these four themes: (1) safety and awareness, a daily habit that protects people; (2) money and scam awareness, an everyday trap and the simple habit that avoids it; (3) life lessons and values, such as honesty, kindness, patience or keeping a promise; (4) technology and AI in daily life, where one smart habit solves a problem",
+EVERYDAY = {"aiinfo": "how to use AI tools on a phone: assistants, AI inside everyday apps, tools that edit or create photos, videos, songs and voices, and the simple skills that give good results",
+            "heritage": "famous heritage places of India and the world (temples, churches, mosques, shrines, forts, palaces): little-known documented facts about their building, setting, craft and history, told respectfully",
+            "story": "tiny cartoon stories with one clear lesson, one story for each of these four themes: (1) safety and awareness, a daily habit that protects people; (2) money and scam awareness, an everyday trap and the simple habit that avoids it; (3) life lessons and values, such as honesty, kindness, patience or keeping a promise; (4) technology and AI in daily life, where one smart habit solves a problem",
             "ai": "practical, useful artificial intelligence for ordinary people: one real problem solved with one short instruction typed into an AI chatbot or AI photo tool",
             "food": "food and cooking: kitchen habits, storing ingredients, simple cooking ideas. No health or diet claims",
             "nature": "nature: how plants, animals, weather and the seasons work",
@@ -169,6 +171,33 @@ Use a prop only where it helps the story (a phone for a call, a thermometer for 
 Vary the sets and show 1 to 3 characters per scene. Do not copy the plot of any existing film, book, advert or video; invent your own."""
 
 
+AIINFO_SYSTEM = """You write scripts for the YouTube Shorts channel RARK: short, practical explainers about using AI tools on a phone, for ordinary people, in plain simple English.
+Return ONLY a JSON array of topic objects, no prose and no code fences. Each object:
+{"id": "kebab-case-slug", "title": "2-4 word working name", "label": "on-screen hook, max 6 words, ALL CAPS",
+ "beats": [ {"say": "...", "headline": "2-4 words, ALL CAPS, naming the step or the tool"} ],
+ "youtube": {"title": "under 60 characters, one emoji at the end", "description": "1-2 plain sentences", "tags": ["3 to 5 tags"]}}
+Each topic answers ONE practical question, for example: how to use an AI assistant on your phone, how AI helps inside the apps you already use, which kinds of AI tools edit
+or create photos and videos and the simple skills that give good results, which kinds of AI tools make songs or voices and how to use only your own voice or one you have permission for.
+Rules: exactly 6 beats; the six "say" lines total 80 to 95 words; beat 1 is a hook of 14 words or fewer that names the question; beats 2 to 5 give the answer as clear simple steps or
+the main kinds of tools; the last beat asks the viewer to try one thing today, says that apps change so they should check the app, and asks them to share the video.
+You may name well-known tools (for example Claude, ChatGPT, Gemini, Suno, Kling, CapCut, Canva) when it helps, but only say what each is for. Never state prices, limits, version names, release
+dates or that anything is free. No numbers or statistics in the spoken lines. Say that AI can make mistakes. Never tell people to share passwords, bank details or private photos with an AI, and
+never to copy a real singer or someone else's voice without permission. No medical, legal, financial or political advice. Nothing frightening. Suitable for all ages."""
+
+HERITAGE_SYSTEM = """You write scripts for the YouTube Shorts channel RARK: short, respectful, factual videos about famous heritage places and the history, craft and architecture behind them, for curious families, in plain simple English.
+Return ONLY a JSON array of topic objects, no prose and no code fences. Each object:
+{"id": "kebab-case-slug", "title": "2-4 word working name", "label": "on-screen hook, max 6 words, ALL CAPS",
+ "beats": [ {"say": "...", "headline": "2-4 words, ALL CAPS"} ],
+ "youtube": {"title": "under 60 characters, one emoji at the end", "description": "1-2 plain sentences", "tags": ["3 to 5 tags"]}}
+Each topic is about ONE famous place, such as a temple, church, mosque, shrine, fort, palace or monument in India or elsewhere, and shares little-known but well documented facts about its
+building, setting, craft, history or the way visitors travel there. Rules: exactly 6 beats; the six "say" lines total 80 to 95 words; beat 1 is a hook of 14 words or fewer that makes people curious;
+the last beat asks the viewer to share the video with someone who would like to visit or learn more.
+Strict rules: state only facts that the site itself or standard encyclopedias document. Never claim miracles, curses, conspiracies, hidden treasure or "secrets"; say "little-known facts" instead.
+Describe beliefs as what devotees or pilgrims believe, never as proven fact. Never compare or rank faiths, never take sides in any dispute, controversy or court case, no politics. Show no deity, prophet or holy
+figure: the pictures show only ordinary visitors. Speak with respect to people of every faith. No numbers, dates or statistics in the spoken lines (say "centuries ago", "many").
+Do not choose the Kaaba or any place where picturing visitors would be disrespectful. Nothing frightening. Suitable for all ages."""
+
+
 def stock_everyday(client, per=3, low=2):
     """Keeps at least `low` unpublished topics in every everyday category."""
     for cat, brief in EVERYDAY.items():
@@ -177,11 +206,11 @@ def stock_everyday(client, per=3, low=2):
             for i in unpublished():
                 with open(os.path.join(ROOT, "topics", i + ".json"), encoding="utf-8") as f:
                     ready += json.load(f).get("category") == cat
-            lo, n = (8, 6) if cat == "ai" else (8, 4) if cat == "story" else (low, per)
+            lo, n = (8, 6) if cat == "ai" else (8, 4) if cat == "story" else (6, 3) if cat in ("aiinfo", "heritage") else (low, per)
             if ready >= lo:
                 continue
             ids, titles = load_ids()
-            msg = client.messages.create(model=MODEL, max_tokens=16000, system=AI_SYSTEM if cat == "ai" else STORY_SYSTEM if cat == "story" else EVERYDAY_SYSTEM, messages=[{"role": "user", "content":
+            msg = client.messages.create(model=MODEL, max_tokens=16000, system={"ai": AI_SYSTEM, "story": STORY_SYSTEM, "aiinfo": AIINFO_SYSTEM, "heritage": HERITAGE_SYSTEM}.get(cat, EVERYDAY_SYSTEM), messages=[{"role": "user", "content":
                 f"Write {n} NEW topics about {brief}. Do not repeat or closely overlap these: " + "; ".join(titles) + "."}])
             text = "".join(b.text for b in msg.content if b.type == "text").strip()
             for t in json.loads(re.sub(r"^```(?:json)?|```$", "", text, flags=re.M).strip()):
