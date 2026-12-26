@@ -166,7 +166,7 @@ class Look:
         self.seed = rnd.randrange(1 << 30)
 
 
-CHAT_CAPS = [dict(CAPS[i], mv=1450) for i in range(len(CAPS))]
+CHAT_CAPS = [dict(CAPS[i], mv=1450) for i in (0, 1, 3)]  # not the boxed style: its box shows behind unspoken words
 
 
 def background(theme):
