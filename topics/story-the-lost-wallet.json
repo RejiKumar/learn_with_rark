@@ -1,0 +1,214 @@
+{
+ "id": "story-the-lost-wallet",
+ "title": "The Lost Wallet",
+ "label": "THE WALLET ON THE ROAD",
+ "category": "story",
+ "cast": [
+  {
+   "name": "Arjun",
+   "kind": "boy"
+  },
+  {
+   "name": "Mohan",
+   "kind": "elder"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Arjun was walking home when he saw a wallet lying on the road.",
+   "headline": "A WALLET",
+   "visual": {
+    "type": "bulb"
+   },
+   "scene": [
+    {
+     "set": "road",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "walk"
+      }
+     ],
+     "props": [],
+     "badge": "question"
+    }
+   ]
+  },
+  {
+   "say": "It was full of money. Nobody was watching, and he could have kept it.",
+   "headline": "NOBODY WATCHING",
+   "visual": {
+    "type": "bulb"
+   },
+   "scene": [
+    {
+     "set": "road",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "money",
+       "x": 0.6
+      }
+     ],
+     "badge": "none"
+    }
+   ]
+  },
+  {
+   "say": "But he thought of the owner, maybe someone who needed it for the whole month.",
+   "headline": "THE OWNER",
+   "visual": {
+    "type": "bulb"
+   },
+   "scene": [
+    {
+     "set": "road",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "house",
+       "x": 0.7,
+       "s": 0.8
+      }
+     ],
+     "badge": "bulb"
+    }
+   ]
+  },
+  {
+   "say": "So he found a name inside and walked all the way to the shop.",
+   "headline": "A LONG WALK",
+   "visual": {
+    "type": "bulb"
+   },
+   "scene": [
+    {
+     "set": "road",
+     "time": "noon",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "sun",
+       "x": 0.7
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "shop",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand",
+       "at": -0.4
+      },
+      {
+       "who": 1,
+       "mood": "worry",
+       "pose": "stand",
+       "at": 0.5
+      }
+     ],
+     "props": [],
+     "badge": "none"
+    }
+   ]
+  },
+  {
+   "say": "The old shopkeeper cried with joy. Every note was still inside, and he hugged Arjun.",
+   "headline": "TEARS OF JOY",
+   "visual": {
+    "type": "bulb"
+   },
+   "scene": [
+    {
+     "set": "shop",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand",
+       "at": -0.4
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave",
+       "at": 0.5
+      }
+     ],
+     "props": [
+      {
+       "t": "money",
+       "x": 0.0
+      }
+     ],
+     "badge": "heart"
+    }
+   ]
+  },
+  {
+   "say": "Doing the right thing costs nothing, and it can make someone's whole day. Share this with a kind friend.",
+   "headline": "BE HONEST",
+   "visual": {
+    "type": "bulb"
+   },
+   "scene": [
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand",
+       "at": 0.5
+      }
+     ],
+     "props": [],
+     "badge": "heart"
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "He Found a Wallet Full of Money 💛",
+  "description": "A short story about a boy, a lost wallet and a choice that cost nothing.",
+  "tags": [
+   "kindness",
+   "honesty",
+   "short story",
+   "life lessons"
+  ]
+ }
+}

@@ -1,0 +1,238 @@
+{
+ "id": "story-the-bank-call",
+ "title": "The Bank Call",
+ "label": "A CALL FROM THE BANK",
+ "category": "story",
+ "cast": [
+  {
+   "name": "Ravi",
+   "kind": "man"
+  },
+  {
+   "name": "Meera",
+   "kind": "girl"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Ravi's phone rang. A voice said, your bank account will be closed today.",
+   "headline": "THE CALL",
+   "visual": {
+    "type": "bulb"
+   },
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.6,
+       "text": "BANK"
+      }
+     ],
+     "badge": "alert"
+    }
+   ]
+  },
+  {
+   "say": "The caller sounded calm and sure. He needed only one small thing, the code that just arrived.",
+   "headline": "ONE SMALL THING",
+   "visual": {
+    "type": "bulb"
+   },
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand",
+       "at": -0.4
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.6,
+       "text": "CODE"
+      }
+     ],
+     "badge": "question"
+    },
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "scared"
+      }
+     ],
+     "props": [
+      {
+       "t": "clock",
+       "x": 0.7
+      }
+     ],
+     "badge": "alert"
+    }
+   ]
+  },
+  {
+   "say": "Ravi's hands began to shake. He almost read the code out loud.",
+   "headline": "ALMOST",
+   "visual": {
+    "type": "bulb"
+   },
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "scared"
+      }
+     ],
+     "props": [],
+     "badge": "alert"
+    }
+   ]
+  },
+  {
+   "say": "Then he remembered his daughter Meera's rule: a real bank never asks for your code.",
+   "headline": "MEERA'S RULE",
+   "visual": {
+    "type": "bulb"
+   },
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand",
+       "at": -0.5
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave",
+       "at": 0.5
+      }
+     ],
+     "props": [
+      {
+       "t": "lock",
+       "x": 0.0
+      }
+     ],
+     "badge": "bulb"
+    }
+   ]
+  },
+  {
+   "say": "He hung up, called the number on his bank card, and found his money was safe.",
+   "headline": "HE HUNG UP",
+   "visual": {
+    "type": "bulb"
+   },
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "cross",
+       "x": 0.7
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "shop",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "money",
+       "x": 0.6
+      }
+     ],
+     "badge": "tick"
+    }
+   ]
+  },
+  {
+   "say": "Never share your code with anyone. Hang up, call the bank yourself, and tell your family. Share this video.",
+   "headline": "NEVER SHARE",
+   "visual": {
+    "type": "bulb"
+   },
+   "scene": [
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave",
+       "at": -0.5
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand",
+       "at": 0.5
+      }
+     ],
+     "props": [
+      {
+       "t": "lock",
+       "x": 0.0
+      }
+     ],
+     "badge": "heart"
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "He Almost Shared His Bank Code 📞",
+  "description": "A tiny story about one phone call and one rule: never share your one time code, and always call the bank yourself.",
+  "tags": [
+   "scam awareness",
+   "otp",
+   "bank safety",
+   "short story"
+  ]
+ }
+}
