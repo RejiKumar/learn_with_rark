@@ -1,0 +1,46 @@
+name: Reply to YouTube guide comments
+
+on:
+  schedule:
+    - cron: "7,27,47 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only print what would be sent"
+        type: boolean
+        default: true
+
+concurrency:
+  group: rark-youtube-replies
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  reply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install google-api-python-client google-auth
+      - name: Answer keyword comments with the guide link
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_COMMENT_REFRESH_TOKEN: ${{ secrets.YT_COMMENT_REFRESH_TOKEN }}
+        run: python scripts/reply_youtube.py
+      - name: Save the done list
+        if: ${{ env.DRY_RUN == '' }}
+        run: |
+          git config user.name "rark-bot"
+          git config user.email "rark-bot@users.noreply.github.com"
+          if ! git diff --quiet state/youtube_replies.json 2>/dev/null || [ -n "$(git ls-files --others --exclude-standard state/youtube_replies.json)" ]; then
+            git add state/youtube_replies.json
+            git commit -q -m "Record YouTube guide replies"
+            for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && break; sleep 5; done
+          fi
