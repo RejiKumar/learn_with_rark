@@ -83,7 +83,7 @@ def main(topic_path, out):
         sys.exit(f"could not fit the voice into 31-39 s (last {d:.1f}s). Edit the script.")
 
     # The picture: illustrated story scenes by default. RARK_STYLE=footage brings back the stock-footage look.
-    style = os.environ.get("RARK_STYLE") or t.get("style") or {"ai": "screen", "story": "tale"}.get(t.get("category"), "story")
+    style = os.environ.get("RARK_STYLE") or t.get("style") or {"ai": "screen", "aiinfo": "screen", "story": "tale"}.get(t.get("category"), "story")
     script_name = {"footage": "footage_video.py", "presenter": "presenter_video.py", "screen": "screen_video.py", "tale": "tale_video.py"}.get(style, "story_video.py")
     if script_name in ("screen_video.py", "tale_video.py"):  # AI tips look like a screen recording, stories like cartoons; fall back to the storybook picture if it fails
         r = subprocess.run([sys.executable, os.path.join(ROOT, "scripts", script_name), os.path.abspath(topic_path), out], env=ENV, stdin=subprocess.DEVNULL)
@@ -106,7 +106,7 @@ def main(topic_path, out):
          "split[a][b];[a]scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,boxblur=25:5[bg];"
          "[b]scale=-2:720[fg];[bg][fg]overlay=(W-w)/2:0", "-q:v", "2", thumb])
     yt = t["youtube"]
-    json.dump({"title": yt["title"], "description": yt["description"] + (cta["note"] if cta else ""), "tags": yt.get("tags", []), "categoryId": {"food": "26", "nature": "27", "kids": "27", "history": "27", "geography": "27", "language": "27", "life": "26", "safety": "27", "society": "27", "story": "27"}.get(t.get("category"), "28"), "video": final, "thumbnail": thumb, "seconds": round(d, 1)},
+    json.dump({"title": yt["title"], "description": yt["description"] + (cta["note"] if cta else ""), "tags": yt.get("tags", []), "categoryId": {"food": "26", "nature": "27", "kids": "27", "history": "27", "geography": "27", "language": "27", "life": "26", "safety": "27", "society": "27", "story": "27", "heritage": "27"}.get(t.get("category"), "28"), "video": final, "thumbnail": thumb, "seconds": round(d, 1)},
               open(os.path.join(out, "upload.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     print("done", final, f"{d:.1f}s")
 
