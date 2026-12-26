@@ -932,7 +932,7 @@ CAPS = [dict(size=76, prim="&H00F4FBFF", out="&H00101C30", back="&H78000000", bs
 
 def make_world(topic, category, rnd, lang="en"):
     region = lang if lang in ("ml", "ta") else "world"
-    pool = SET_POOL.get(category) or SET_POOL["life"]
+    pool = SET_POOL.get(category) or SET_POOL["history" if category == "heritage" else "life"]
     if region != "world":  # Kerala / Tamil Nadu: mostly local places, one that suits the topic
         ok = [x for x in pool if x in REGION_SETS[region]]
         sets = rnd.sample(REGION_HOME[region], 2) + [rnd.choice(ok or REGION_SETS[region])]
