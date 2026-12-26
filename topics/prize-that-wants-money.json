@@ -1,0 +1,249 @@
+{
+ "id": "prize-that-wants-money",
+ "title": "The Fake Prize",
+ "label": "YOU WON A CAR?",
+ "cast": [
+  {
+   "name": "Maya",
+   "kind": "woman"
+  },
+  {
+   "name": "Ben",
+   "kind": "man"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Maya got a message: You won a new car! Just pay a small fee.",
+   "headline": "YOU WON?",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "WINNER"
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [],
+     "props": [
+      {
+       "t": "car",
+       "x": 0.0,
+       "text": ""
+      },
+      {
+       "t": "gift",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "She was so excited. But she could not remember entering any contest at all.",
+   "headline": "WAIT...",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "question",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The message said, Hurry, the prize ends tonight! Her finger hovered over the pay button.",
+   "headline": "HURRY!",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "clock",
+       "x": -0.6,
+       "text": ""
+      },
+      {
+       "t": "money",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "She called her brother Ben first. He smiled and said, A real prize never asks you to pay.",
+   "headline": "CALL FIRST",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "BEN"
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "office",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "MAYA"
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Maya deleted the message and blocked the number. Her money stayed safe.",
+   "headline": "BLOCKED",
+   "scene": [
+    {
+     "set": "home",
+     "time": "night",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "lock",
+       "x": -0.5,
+       "text": ""
+      },
+      {
+       "t": "money",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "If a prize asks for money, it is a trick. Share this so a friend never pays for a fake prize.",
+   "headline": "NO PAY PRIZES",
+   "scene": [
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "A Real Prize Never Asks You To Pay 🎁",
+  "description": "Maya wins a car she never tried to win. One phone call shows her it is a trick.",
+  "tags": [
+   "scam awareness",
+   "fake prize",
+   "money tips",
+   "online safety",
+   "family"
+  ]
+ },
+ "category": "story"
+}

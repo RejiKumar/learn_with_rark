@@ -1,0 +1,243 @@
+{
+ "id": "the-broken-flower-pot",
+ "title": "The Broken Pot",
+ "label": "NOBODY SAW IT",
+ "cast": [
+  {
+   "name": "Toby",
+   "kind": "boy"
+  },
+  {
+   "name": "Arthur",
+   "kind": "elder"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Toby kicked his ball too hard, and it smashed Arthur's flower pot.",
+   "headline": "CRASH!",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "sun",
+       "x": 0.7,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "scared"
+      }
+     ],
+     "props": [
+      {
+       "t": "house",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Nobody saw it happen. Toby's feet wanted to run home and hide.",
+   "headline": "RUN?",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "question",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "But his tummy felt heavy. He took a deep breath and knocked on Arthur's door.",
+   "headline": "BE BRAVE",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "sad",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "house",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "I broke your pot, Toby said. I am sorry. Arthur was quiet, then smiled. Thank you for telling me.",
+   "headline": "THE TRUTH",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "sad",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "none"
+    },
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "On Saturday, they planted the flowers in a new pot together.",
+   "headline": "FIXED TOGETHER",
+   "scene": [
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "calendar",
+       "x": 0.6,
+       "text": "SAT"
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Telling the truth fast makes mistakes easier to fix. Share this with a child who needs courage today.",
+   "headline": "TELL THE TRUTH",
+   "scene": [
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Nobody Saw, But He Told The Truth 🌷",
+  "description": "Toby breaks a neighbour's flower pot and nobody sees. He chooses to tell the truth, and something kind happens.",
+  "tags": [
+   "honesty",
+   "kids values",
+   "life lessons",
+   "kindness",
+   "family"
+  ]
+ },
+ "category": "story"
+}

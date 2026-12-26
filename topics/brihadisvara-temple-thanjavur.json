@@ -1,0 +1,61 @@
+{
+ "id": "brihadisvara-temple-thanjavur",
+ "title": "Thanjavur Stone Giant",
+ "label": "STONE BROUGHT FROM FAR AWAY",
+ "beats": [
+  {
+   "say": "This giant temple tower was built from stone found far away.",
+   "headline": "STONE FROM AFAR",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The Brihadisvara Temple in Thanjavur, South India, was built by Chola rulers centuries ago.",
+   "headline": "CHOLA TEMPLE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The area has little granite, so huge blocks were brought from distant quarries.",
+   "headline": "HAULING GRANITE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Its tall tower rises in many stacked levels and is topped by a heavy stone crown.",
+   "headline": "STACKED TOWER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Its walls carry old carved inscriptions that list gifts, dancers and workers who served the temple.",
+   "headline": "WRITTEN WALLS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Today devotees still worship here. Share this with someone who loves grand old temples.",
+   "headline": "SHARE THE WONDER",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Temple Built From Faraway Granite 🛕",
+  "description": "Little-known facts about the Brihadisvara Temple in Thanjavur, built by Chola rulers centuries ago. Discover its granite, tower and carved inscriptions.",
+  "tags": [
+   "Brihadisvara Temple",
+   "Thanjavur",
+   "Indian heritage",
+   "Chola architecture",
+   "temples of India"
+  ]
+ },
+ "category": "heritage"
+}

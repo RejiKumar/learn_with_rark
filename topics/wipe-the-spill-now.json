@@ -1,0 +1,252 @@
+{
+ "id": "wipe-the-spill-now",
+ "title": "Wipe It Now",
+ "label": "I WILL CLEAN IT LATER",
+ "cast": [
+  {
+   "name": "Sam",
+   "kind": "man"
+  },
+  {
+   "name": "Rosa",
+   "kind": "granny"
+  },
+  {
+   "name": "Leo",
+   "kind": "boy"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Sam spilled water on the kitchen floor and said, I will wipe it later.",
+   "headline": "LATER?",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "cup",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    },
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "clock",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "He went to watch the game. The little puddle sat there, shiny and quiet.",
+   "headline": "FORGOTTEN",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "laugh",
+       "pose": "stand"
+      },
+      {
+       "who": 2,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Then Granny Rosa walked in with her tea. Her foot slid, but she grabbed the table.",
+   "headline": "SLIP!",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "cup",
+       "x": 0.4,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "shock",
+       "pose": "scared"
+      }
+     ],
+     "props": [
+      {
+       "t": "alert",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Sam jumped up. Granny was fine, but his heart was racing. He grabbed a towel right away.",
+   "headline": "CLEAN IT NOW",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "walk"
+      },
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Now, when anything spills, Sam wipes it at once, and Leo helps him.",
+   "headline": "AT ONCE",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 2,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "tick",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Wet floors are easy to miss, so clean spills right away. Share this to keep someone you love safe.",
+   "headline": "WIPE SPILLS NOW",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 2,
+       "mood": "laugh",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why You Should Wipe Spills Right Away 💧",
+  "description": "Sam leaves a little spill for later, and Granny almost slips. One quick habit keeps the whole family safe.",
+  "tags": [
+   "home safety",
+   "family",
+   "daily habits",
+   "kids cartoon",
+   "safety tips"
+  ]
+ },
+ "category": "story"
+}

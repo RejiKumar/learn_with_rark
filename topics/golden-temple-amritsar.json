@@ -1,0 +1,61 @@
+{
+ "id": "golden-temple-amritsar",
+ "title": "Golden Temple Welcome",
+ "label": "DOORS FACING EVERY DIRECTION",
+ "beats": [
+  {
+   "say": "Why does this golden shrine have doors facing every direction?",
+   "headline": "OPEN ALL SIDES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Harmandir Sahib in Amritsar, often called the Golden Temple, stands in the middle of a sacred pool.",
+   "headline": "SHRINE IN WATER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Its entrances on all sides are seen by Sikhs as a welcome to people of every background.",
+   "headline": "ALL ARE WELCOME",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Its upper floors are covered in gilded copper, which gives the famous golden shine.",
+   "headline": "GOLDEN SHINE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "A community kitchen, called the langar, serves free meals to huge crowds every day.",
+   "headline": "FREE MEALS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Visitors cover their heads and remove shoes. Share this with someone who would love to visit.",
+   "headline": "SHARE AND VISIT",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why the Golden Temple Opens on All Sides ✨",
+  "description": "Little-known facts about Harmandir Sahib in Amritsar, from its sacred pool to its free community kitchen.",
+  "tags": [
+   "Golden Temple",
+   "Amritsar",
+   "Harmandir Sahib",
+   "langar",
+   "Indian heritage"
+  ]
+ },
+ "category": "heritage"
+}

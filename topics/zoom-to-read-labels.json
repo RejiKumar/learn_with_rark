@@ -1,0 +1,243 @@
+{
+ "id": "zoom-to-read-labels",
+ "title": "Tiny Label Trick",
+ "label": "WORDS TOO SMALL?",
+ "cast": [
+  {
+   "name": "Edna",
+   "kind": "granny"
+  },
+  {
+   "name": "Mia",
+   "kind": "girl"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Granny Edna squinted at a tiny jar label in the shop.",
+   "headline": "SO SMALL",
+   "scene": [
+    {
+     "set": "shop",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "sign",
+       "x": 0.6,
+       "text": "JAM SALE"
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "She wanted to know if the jam had nuts. But the words were so small.",
+   "headline": "ANY NUTS?",
+   "scene": [
+    {
+     "set": "shop",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "question",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "She had left her glasses at home. She almost put the jar back, feeling sad.",
+   "headline": "NO GLASSES",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [],
+     "props": [
+      {
+       "t": "house",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "shop",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "sad",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "cross"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Her granddaughter Mia opened the phone camera. Just zoom in, Granny, like this.",
+   "headline": "ZOOM IN",
+   "scene": [
+    {
+     "set": "shop",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "ZOOM"
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The words grew big and clear. No nuts! Edna laughed and bought two jars.",
+   "headline": "CLEAR!",
+   "scene": [
+    {
+     "set": "shop",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "laugh",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "NO NUTS"
+      }
+     ],
+     "badge": "tick"
+    },
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "walk"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "bag",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Your phone camera can zoom in to read tiny words, so try it. Share this with someone who needs it.",
+   "headline": "ZOOM TO READ",
+   "scene": [
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Read Tiny Labels With Your Phone 🔍",
+  "description": "Granny Edna cannot read a tiny jar label without her glasses. Mia shows her a simple phone camera trick.",
+  "tags": [
+   "phone tips",
+   "tech for seniors",
+   "everyday tech",
+   "grandparents",
+   "smart habits"
+  ]
+ },
+ "category": "story"
+}

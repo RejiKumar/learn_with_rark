@@ -1,0 +1,61 @@
+{
+ "id": "alhambra-palace-granada",
+ "title": "Alhambra Poem Walls",
+ "label": "A PALACE COVERED IN POEMS",
+ "beats": [
+  {
+   "say": "This palace has poems written all over its walls.",
+   "headline": "POETRY WALLS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The Alhambra in Granada, Spain, was a palace and fortress built by Nasrid rulers centuries ago.",
+   "headline": "PALACE FORTRESS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Its name comes from Arabic words meaning the red one, for its reddish walls.",
+   "headline": "THE RED ONE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Carved plaster and colourful tiles carry elegant Arabic poetry and patterns across many rooms.",
+   "headline": "CARVED CRAFT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Clever channels bring water from nearby mountains to fountains and pools, cooling the gardens and courtyards.",
+   "headline": "FLOWING WATER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Many visitors book ahead to see it. Share this with someone who loves beautiful palaces.",
+   "headline": "SHARE THE BEAUTY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Palace With Poems on Its Walls 🏰",
+  "description": "Little-known facts about the Alhambra in Granada, Spain. Learn about its name, carved poetry and clever water channels.",
+  "tags": [
+   "Alhambra",
+   "Granada",
+   "Spain heritage",
+   "palace architecture",
+   "world heritage"
+  ]
+ },
+ "category": "heritage"
+}
