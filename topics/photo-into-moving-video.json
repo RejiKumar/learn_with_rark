@@ -1,0 +1,61 @@
+{
+ "id": "photo-into-moving-video",
+ "title": "Photo Comes Alive",
+ "label": "MAKE YOUR PHOTO MOVE",
+ "beats": [
+  {
+   "say": "How do you turn one photo into a short moving video?",
+   "headline": "PHOTO TO VIDEO",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Use an AI video tool like Kling or CapCut to bring a still picture to life.",
+   "headline": "PICK A VIDEO TOOL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Pick a clear, bright photo that you took yourself, with one main subject.",
+   "headline": "CHOOSE YOUR PHOTO",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Then describe the movement simply, like 'the waves roll gently' or 'the leaves sway in the wind.'",
+   "headline": "DESCRIBE THE MOVEMENT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Watch closely. AI can make mistakes, like odd hands, so try again with clearer words.",
+   "headline": "CHECK AND RETRY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Today, animate one photo of a view or a pet. Apps change, so check the app, and share this video.",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Turn One Photo Into a Moving Video With AI 🎬",
+  "description": "See how AI video tools can bring your own photos to life. Simple words give the best results.",
+  "tags": [
+   "AI video",
+   "CapCut",
+   "Kling",
+   "photo to video",
+   "phone tips"
+  ]
+ },
+ "category": "aiinfo"
+}

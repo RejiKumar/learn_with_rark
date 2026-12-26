@@ -1,0 +1,65 @@
+{
+ "id": "messy-notes-to-do-list",
+ "title": "Brain Dump Sorted",
+ "label": "TURN CHAOS INTO A LIST",
+ "beats": [
+  {
+   "say": "Too many jobs swirling in your head and no idea where to start?",
+   "headline": "TOO MANY JOBS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Open an AI chatbot and type: Sort my messy notes into a short, clear to-do list.",
+   "headline": "TYPE THIS LINE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Then pour out everything on your mind, in any order, even half sentences.",
+   "headline": "EMPTY YOUR HEAD",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "It groups similar tasks and puts the urgent ones near the top.",
+   "headline": "NEATLY SORTED",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "AI can make mistakes, so look it over and move things around until it feels right.",
+   "headline": "MAKE IT YOURS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try it today when your mind feels crowded, and share this video with someone who needs it.",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "prompt": "Sort my messy notes into a short, clear to-do list.",
+ "reply": [
+  "Today: call the plumber, buy milk, reply to the school note.",
+  "This week: return library books, pick up a birthday card."
+ ],
+ "youtube": {
+  "title": "Turn Messy Thoughts Into a To-Do List 📝",
+  "description": "Dump everything on your mind into an AI chatbot and get back a clear, sorted to-do list.",
+  "tags": [
+   "to do list",
+   "ai tips",
+   "get organized",
+   "productivity"
+  ]
+ },
+ "category": "ai"
+}

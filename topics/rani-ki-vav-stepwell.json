@@ -1,0 +1,61 @@
+{
+ "id": "rani-ki-vav-stepwell",
+ "title": "Upside Down Temple",
+ "label": "A TEMPLE BUILT GOING DOWN",
+ "beats": [
+  {
+   "say": "Imagine a temple built upside down, reaching deep into the earth.",
+   "headline": "BUILT GOING DOWN",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "This is Rani ki Vav, a stepwell in Patan, Gujarat, built centuries ago by a queen.",
+   "headline": "THE QUEEN'S STEPWELL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Stepwells let people walk down to water in dry seasons, and the air grows cooler below.",
+   "headline": "WATER AND SHADE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Its walls hold many finely carved stone figures, arranged on level after level.",
+   "headline": "LEVELS OF CARVING",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Later, river floods filled it with silt, and it stayed buried until archaeologists carefully dug it out.",
+   "headline": "LOST AND FOUND",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Today it is a World Heritage Site. Share this with someone who would love to visit.",
+   "headline": "SHARE THE JOURNEY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Rani ki Vav: India's Upside Down Temple Stepwell 🏛️",
+  "description": "Little-known facts about Rani ki Vav, a carved stepwell in Gujarat that was buried by river silt for centuries.",
+  "tags": [
+   "Rani ki Vav",
+   "stepwell",
+   "Gujarat heritage",
+   "Indian architecture",
+   "World Heritage"
+  ]
+ },
+ "category": "heritage"
+}

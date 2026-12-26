@@ -1,0 +1,245 @@
+{
+ "id": "job-that-asks-you-to-pay",
+ "title": "Pay To Work",
+ "label": "THE JOB THAT WANTS YOUR MONEY",
+ "cast": [
+  {
+   "name": "Sam",
+   "kind": "man"
+  },
+  {
+   "name": "Nora",
+   "kind": "woman"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Sam gets a message: a great job, working from home, starting tomorrow!",
+   "headline": "DREAM JOB?",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "JOB!"
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "There is just one thing. He must pay fifty dollars first for training.",
+   "headline": "PAY FIRST",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "PAY $50"
+      },
+      {
+       "t": "money",
+       "x": -0.5,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Sam picks up his money. Then his sister Nora sees the message and frowns.",
+   "headline": "WAIT",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "money",
+       "x": -0.3,
+       "text": ""
+      },
+      {
+       "t": "phone",
+       "x": 0.6,
+       "text": "PAY"
+      }
+     ],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "She says, a real job pays you. It never asks you to pay to start.",
+   "headline": "JOBS PAY YOU",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "board",
+       "x": 0.0,
+       "text": "Real job|You get paid|Not yo"
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Sam deletes the message, keeps his money, and later finds a real job at the shop down the street.",
+   "headline": "MONEY SAFE",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "DELETED"
+      },
+      {
+       "t": "money",
+       "x": -0.5,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    },
+    {
+     "set": "shop",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "sign",
+       "x": 0.6,
+       "text": "NOW HIRING"
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "If a job asks you to pay first, walk away. Share this to warn a friend.",
+   "headline": "WALK AWAY",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "walk"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "cross",
+       "x": 0.7,
+       "text": ""
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Job That Wanted His Money 💼",
+  "description": "Sam is offered a dream job, but first he must pay. His sister shares one simple rule that saves him.",
+  "tags": [
+   "job scam",
+   "scam awareness",
+   "money tips",
+   "cartoon story"
+  ]
+ },
+ "category": "story"
+}

@@ -1,0 +1,61 @@
+{
+ "id": "ask-ai-with-your-camera",
+ "title": "Camera Questions",
+ "label": "YOUR CAMERA CAN ANSWER QUESTIONS",
+ "beats": [
+  {
+   "say": "Did you know your phone's AI can look at things and explain them?",
+   "headline": "AI THAT SEES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Open an assistant like Gemini, ChatGPT or Claude, and tap the camera or photo button.",
+   "headline": "TAP THE CAMERA",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Point at a plant, a foreign sign, or a confusing label, then ask.",
+   "headline": "POINT AND ASK",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Be specific. Say what you want, like 'translate this' or 'what kind of plant is this?'",
+   "headline": "BE SPECIFIC",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "AI can make mistakes, so double check anything important, and never photograph passwords or bank cards.",
+   "headline": "CHECK IT TWICE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Today, try it on one thing at home. Apps change, so check your app, and share this video.",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Point Your Phone Camera and Ask AI Anything 📷",
+  "description": "Learn how to use an AI assistant's camera to understand plants, signs and labels. A simple trick anyone can try today.",
+  "tags": [
+   "AI assistant",
+   "phone tips",
+   "Gemini",
+   "ChatGPT",
+   "camera AI"
+  ]
+ },
+ "category": "aiinfo"
+}

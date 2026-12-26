@@ -1,0 +1,61 @@
+{
+ "id": "sainte-chapelle-glass-walls",
+ "title": "Walls Of Glass",
+ "label": "A CHURCH MADE OF LIGHT",
+ "beats": [
+  {
+   "say": "What if a church's walls were made almost entirely of glass?",
+   "headline": "WALLS OF GLASS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Sainte-Chapelle in Paris was built centuries ago for a French king, inside his royal palace.",
+   "headline": "A ROYAL CHAPEL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Builders used slim stone pillars and hidden iron supports, leaving huge spaces for stained glass.",
+   "headline": "CLEVER SUPPORTS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The windows tell many Bible stories in colored scenes, which visitors read from bottom to top.",
+   "headline": "STORIES IN GLASS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "A lower chapel served palace workers, while the bright upper chapel was for the royal family.",
+   "headline": "TWO CHAPELS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Share this with someone who would love to stand inside a room of light.",
+   "headline": "SHARE THE LIGHT",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Sainte-Chapelle: The Paris Church of Glass ✨",
+  "description": "Little-known facts about how Sainte-Chapelle in Paris was built with walls of stained glass.",
+  "tags": [
+   "Sainte-Chapelle",
+   "Paris",
+   "stained glass",
+   "Gothic architecture",
+   "heritage"
+  ]
+ },
+ "category": "heritage"
+}

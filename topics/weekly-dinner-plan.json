@@ -1,0 +1,65 @@
+{
+ "id": "weekly-dinner-plan",
+ "title": "Weekly Dinner Plan",
+ "label": "NEVER ASK WHAT'S FOR DINNER",
+ "beats": [
+  {
+   "say": "Every evening the same question: what's for dinner? Let's fix that.",
+   "headline": "WHAT'S FOR DINNER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Open an AI chatbot and type: Plan simple dinners for this week using foods I like.",
+   "headline": "TYPE THIS LINE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Then list a few foods your family enjoys and anything someone won't eat.",
+   "headline": "LIST YOUR FAVORITES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "It gives you a dinner for each day, plus a shopping list to match.",
+   "headline": "PLAN PLUS LIST",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "AI can make mistakes, so check the list against your cupboard and adjust to taste.",
+   "headline": "CHECK YOUR CUPBOARD",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try it today before your next shopping trip, and share this video with a busy friend.",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "prompt": "Plan simple dinners for this week using foods I like.",
+ "reply": [
+  "Monday: pasta with tomato and spinach. Tuesday: chicken wraps with salad.",
+  "Shopping list: pasta, tomatoes, spinach, wraps, chicken, lettuce."
+ ],
+ "youtube": {
+  "title": "Plan a Week of Dinners With AI 🍝",
+  "description": "Stop wondering what to cook. Ask an AI chatbot for a simple weekly dinner plan and shopping list.",
+  "tags": [
+   "meal planning",
+   "ai tips",
+   "dinner ideas",
+   "shopping list"
+  ]
+ },
+ "category": "ai"
+}

@@ -1,0 +1,61 @@
+{
+ "id": "chat-across-languages",
+ "title": "Talk Across Languages",
+ "label": "SPEAK ANY LANGUAGE WITH AI",
+ "beats": [
+  {
+   "say": "How can your phone help you chat with someone in another language?",
+   "headline": "TALK ACROSS LANGUAGES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Open a translation app, like Google Translate, or ask an assistant like ChatGPT or Gemini.",
+   "headline": "OPEN A TRANSLATOR",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Choose conversation mode, pick both languages, then take turns speaking into the phone.",
+   "headline": "CONVERSATION MODE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Speak slowly in short, simple sentences. Avoid slang, so the AI understands you better.",
+   "headline": "KEEP IT SIMPLE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "AI can make mistakes, so smile, check with gestures, and use a real interpreter for serious matters.",
+   "headline": "DOUBLE CHECK",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Today, try a friendly greeting in a new language. Apps change, so check your app, and share this video.",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Chat in Any Language Using AI on Your Phone 🌍",
+  "description": "Learn how conversation mode in translation apps helps you talk with people who speak another language. Keep sentences short and simple for the best results.",
+  "tags": [
+   "AI translation",
+   "Google Translate",
+   "travel tips",
+   "phone tips",
+   "ChatGPT"
+  ]
+ },
+ "category": "aiinfo"
+}

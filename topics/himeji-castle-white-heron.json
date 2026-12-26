@@ -1,0 +1,61 @@
+{
+ "id": "himeji-castle-white-heron",
+ "title": "White Heron Castle",
+ "label": "WHY A CASTLE IS A HERON",
+ "beats": [
+  {
+   "say": "Why do people call this Japanese castle a white heron?",
+   "headline": "THE WHITE HERON",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Himeji Castle has bright white plaster walls that look like a bird spreading its wings.",
+   "headline": "WINGS OF PLASTER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "That plaster also helped protect the wooden buildings from fire.",
+   "headline": "FIRE PROTECTION",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Its paths twist and turn like a maze, built to slow down anyone approaching the main tower.",
+   "headline": "A WINDING MAZE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Centuries later, it still stands with much of its original wooden structure, and craftspeople carefully restore it.",
+   "headline": "CARED FOR TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "It is a World Heritage Site. Share this with someone who dreams of visiting Japan.",
+   "headline": "SHARE WITH A TRAVELER",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Himeji Castle: Japan's White Heron Castle 🏯",
+  "description": "Little-known facts about Himeji Castle, its white plaster walls and its winding, maze-like paths.",
+  "tags": [
+   "Himeji Castle",
+   "Japan",
+   "castle history",
+   "Japanese architecture",
+   "World Heritage"
+  ]
+ },
+ "category": "heritage"
+}

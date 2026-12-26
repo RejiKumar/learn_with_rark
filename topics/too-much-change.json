@@ -1,0 +1,267 @@
+{
+ "id": "too-much-change",
+ "title": "Extra Change",
+ "label": "FIVE COINS TOO MANY",
+ "cast": [
+  {
+   "name": "Ava",
+   "kind": "girl"
+  },
+  {
+   "name": "Omar",
+   "kind": "elder"
+  },
+  {
+   "name": "Rosa",
+   "kind": "woman"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Ava buys bread, and the shopkeeper gives her too much change.",
+   "headline": "TOO MUCH",
+   "scene": [
+    {
+     "set": "shop",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "bag",
+       "x": -0.6,
+       "text": ""
+      },
+      {
+       "t": "money",
+       "x": 0.2,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Outside, she counts it. Five coins too many! She could buy sweets.",
+   "headline": "FIVE EXTRA",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "money",
+       "x": 0.4,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "But she thinks of old Omar, counting his money tonight and finding it short.",
+   "headline": "HE LOSES",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "question"
+    },
+    {
+     "set": "shop",
+     "time": "night",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "sad",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "money",
+       "x": 0.4,
+       "text": ""
+      },
+      {
+       "t": "moon",
+       "x": -0.7,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "So Ava walks back into the shop and holds out the coins. You gave me too much.",
+   "headline": "GIVE IT BACK",
+   "scene": [
+    {
+     "set": "shop",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "walk"
+      },
+      {
+       "who": 1,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "money",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Omar smiles wide. Next week, he saves her the warmest loaf, and her mom is so proud.",
+   "headline": "TRUST",
+   "scene": [
+    {
+     "set": "shop",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "bag",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    },
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 2,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "laugh",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Honesty, even in small things, builds trust that lasts. Share this with someone you love.",
+   "headline": "BE HONEST",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 2,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.7,
+       "text": ""
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "She Got Too Much Change 🪙",
+  "description": "Ava gets five extra coins at the shop and must decide what to do. A small choice that builds big trust.",
+  "tags": [
+   "honesty",
+   "kids values",
+   "life lessons",
+   "cartoon story"
+  ]
+ },
+ "category": "story"
+}

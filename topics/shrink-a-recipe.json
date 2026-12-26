@@ -1,0 +1,65 @@
+{
+ "id": "shrink-a-recipe",
+ "title": "Shrink A Recipe",
+ "label": "RECIPE TOO BIG? FIX IT",
+ "beats": [
+  {
+   "say": "Found a great recipe, but it feeds far too many people?",
+   "headline": "RECIPE TOO BIG",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Open an AI chatbot, paste the ingredients, and type: Cut this recipe in half and list the new amounts.",
+   "headline": "TYPE THIS LINE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "It rewrites every ingredient with smaller amounts, so you don't have to do kitchen math.",
+   "headline": "NO KITCHEN MATH",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "You can also ask it to double a recipe for a party.",
+   "headline": "OR MAKE IT BIGGER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "AI can make mistakes with numbers, so check each amount before you start cooking.",
+   "headline": "CHECK EACH AMOUNT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try it today with your favorite recipe, and share this video with a home cook.",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "prompt": "Cut this recipe in half and list the new amounts.",
+ "reply": [
+  "Flour: half a cup instead of a full cup.",
+  "Sugar: a quarter cup instead of half a cup."
+ ],
+ "youtube": {
+  "title": "Make Any Recipe Smaller With AI 🥄",
+  "description": "Paste a recipe into an AI chatbot and get new ingredient amounts for a smaller meal, then check them.",
+  "tags": [
+   "cooking tips",
+   "ai tips",
+   "recipe help",
+   "home cooking"
+  ]
+ },
+ "category": "ai"
+}

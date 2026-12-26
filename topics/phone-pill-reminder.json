@@ -1,0 +1,265 @@
+{
+ "id": "phone-pill-reminder",
+ "title": "Pill Time Reminder",
+ "label": "DID GRANNY TAKE IT?",
+ "cast": [
+  {
+   "name": "Lily",
+   "kind": "granny"
+  },
+  {
+   "name": "Ben",
+   "kind": "boy"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Granny Lily cannot remember if she took her morning pill today.",
+   "headline": "DID I?",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "cup",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Some days she forgets it. Some days she nearly takes two. She feels worried.",
+   "headline": "FORGOT AGAIN",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "sad",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "calendar",
+       "x": -0.6,
+       "text": "MON"
+      }
+     ],
+     "badge": "cross"
+    },
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "clock",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Her grandson Ben picks up her phone and sets a daily alarm called pill time.",
+   "headline": "DAILY ALARM",
+   "scene": [
+    {
+     "set": "home",
+     "time": "noon",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.0,
+       "text": "PILL TIME"
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "He shows her a trick, too. When she takes it, she taps done on the list.",
+   "headline": "TAP DONE",
+   "scene": [
+    {
+     "set": "home",
+     "time": "noon",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.0,
+       "text": "DONE"
+      },
+      {
+       "t": "tick",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Now, every morning at eight, the phone rings softly, and Granny never has to guess again.",
+   "headline": "NO GUESSING",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "8:00"
+      },
+      {
+       "t": "sun",
+       "x": -0.7,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "laugh",
+       "pose": "walk"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Let your phone remember daily tasks with a repeating reminder. Share this with your family.",
+   "headline": "SET A REMINDER",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.0,
+       "text": "DAILY"
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Granny Never Forgets Her Pill Now 📱",
+  "description": "Granny Lily keeps forgetting her morning pill until Ben sets one simple phone reminder.",
+  "tags": [
+   "phone tips",
+   "reminders",
+   "grandparents",
+   "tech habits",
+   "cartoon story"
+  ]
+ },
+ "category": "story"
+}

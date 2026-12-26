@@ -1,0 +1,65 @@
+{
+ "id": "bedtime-story-maker",
+ "title": "Bedtime Story Maker",
+ "label": "A NEW BEDTIME STORY TONIGHT",
+ "beats": [
+  {
+   "say": "Your child wants a new bedtime story and you're out of ideas?",
+   "headline": "OUT OF STORIES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Open an AI chatbot and type: Write a short, gentle bedtime story about a brave teddy bear.",
+   "headline": "TYPE THIS LINE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Swap in your child's favorite toy, animal, or color to make it theirs.",
+   "headline": "MAKE IT PERSONAL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Skip real names and addresses; a pretend name works just as well.",
+   "headline": "USE PRETEND NAMES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "AI can make mistakes, so read it first to be sure it feels right for your child.",
+   "headline": "READ IT FIRST",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try it today at bedtime, and share this video with another parent.",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "prompt": "Write a short, gentle bedtime story about a brave teddy bear.",
+ "reply": [
+  "Once upon a time, a little teddy bear named Button heard a soft sound in the garden.",
+  "He tiptoed outside and found a lost firefly, and together they lit the way home."
+ ],
+ "youtube": {
+  "title": "Make Up Bedtime Stories With AI 🧸",
+  "description": "Ask an AI chatbot for a gentle bedtime story starring your child's favorite toy, and read it first.",
+  "tags": [
+   "bedtime stories",
+   "parenting tips",
+   "ai tips",
+   "kids stories"
+  ]
+ },
+ "category": "ai"
+}

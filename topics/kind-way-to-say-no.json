@@ -1,0 +1,65 @@
+{
+ "id": "kind-way-to-say-no",
+ "title": "Kindly Say No",
+ "label": "SAY NO WITHOUT FEELING BAD",
+ "beats": [
+  {
+   "say": "Need to say no to a favor but hate sounding unkind?",
+   "headline": "SAYING NO IS HARD",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Open an AI chatbot and type: Help me say no to this request kindly but clearly.",
+   "headline": "TYPE THIS LINE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Then describe the request in a sentence, without names or private details.",
+   "headline": "KEEP IT GENERAL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "You get a warm reply that thanks them, says no, and keeps the friendship.",
+   "headline": "WARM BUT CLEAR",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "AI can make mistakes, so read it aloud and change words until it sounds like you.",
+   "headline": "MAKE IT SOUND LIKE YOU",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try it today on that message you have been dreading, and share this video.",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "prompt": "Help me say no to this request kindly but clearly.",
+ "reply": [
+  "Thank you so much for thinking of me, it really means a lot.",
+  "I can't take this on right now, but I hope it goes wonderfully."
+ ],
+ "youtube": {
+  "title": "How to Say No Kindly With AI 🙂",
+  "description": "Use one simple line in an AI chatbot to turn down a request politely and keep the friendship.",
+  "tags": [
+   "say no politely",
+   "ai tips",
+   "kind messages",
+   "everyday ai"
+  ]
+ },
+ "category": "ai"
+}

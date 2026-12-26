@@ -1,0 +1,65 @@
+{
+ "id": "polite-complaint-writer",
+ "title": "Polite Complaint Letter",
+ "label": "COMPLAIN WITHOUT SOUNDING RUDE",
+ "beats": [
+  {
+   "say": "Angry about bad service but worried your complaint will sound rude?",
+   "headline": "COMPLAINT FEELS HARD",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Open an AI chatbot and type: Turn my notes into a calm, polite complaint asking for a fix.",
+   "headline": "TYPE THIS LINE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Then add a few plain notes about what happened, what you bought, and what you want.",
+   "headline": "ADD YOUR NOTES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "You get a clear, friendly message that explains the problem without shouting.",
+   "headline": "CALM AND CLEAR",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "AI can make mistakes, so read it, check every detail, and change anything that sounds wrong.",
+   "headline": "CHECK EVERY DETAIL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try it today, and share this video with anyone who hates complaining.",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "prompt": "Turn my notes into a calm, polite complaint asking for a fix.",
+ "reply": [
+  "Hello, I am writing about the kettle I bought recently, which has stopped working.",
+  "I would be grateful if you could help me with a repair or a replacement."
+ ],
+ "youtube": {
+  "title": "Write a Polite Complaint With AI ✉️",
+  "description": "Turn your angry notes into a calm, clear complaint with one simple line typed into an AI chatbot.",
+  "tags": [
+   "ai tips",
+   "complaint letter",
+   "polite email",
+   "everyday ai"
+  ]
+ },
+ "category": "ai"
+}

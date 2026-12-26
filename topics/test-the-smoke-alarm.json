@@ -1,0 +1,292 @@
+{
+ "id": "test-the-smoke-alarm",
+ "title": "Test The Alarm",
+ "label": "ONE BUTTON, ONCE A MONTH",
+ "cast": [
+  {
+   "name": "Maya",
+   "kind": "woman"
+  },
+  {
+   "name": "Leo",
+   "kind": "boy"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Every first day of the month, Maya presses one little button by her ceiling.",
+   "headline": "ONE BUTTON",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "calendar",
+       "x": -0.7,
+       "text": "1"
+      },
+      {
+       "t": "bell",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Her son Leo laughs. Why test the smoke alarm? It never does anything.",
+   "headline": "WHY TEST?",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "bell",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Today, Maya presses it, and nothing happens. No beep at all. The battery is dead.",
+   "headline": "NO BEEP",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "bell",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "cross"
+    },
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "So they put in a new battery together. Maya presses again. Beep! It works.",
+   "headline": "NEW BATTERY",
+   "scene": [
+    {
+     "set": "shop",
+     "time": "noon",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "walk"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "bag",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "home",
+     "time": "noon",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "bell",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "That night, Leo burns his toast. The alarm beeps loudly, and they open the windows, safe and calm.",
+   "headline": "IT WORKED",
+   "scene": [
+    {
+     "set": "home",
+     "time": "night",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "cloud",
+       "x": -0.5,
+       "text": ""
+      },
+      {
+       "t": "bell",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    },
+    {
+     "set": "home",
+     "time": "night",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "moon",
+       "x": 0.7,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Test your smoke alarm once a month, so it can warn you. Please share this with your family.",
+   "headline": "TEST MONTHLY",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "calendar",
+       "x": -0.7,
+       "text": "1"
+      },
+      {
+       "t": "tick",
+       "x": 0.7,
+       "text": ""
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Smoke Alarm That Stayed Quiet 🔔",
+  "description": "Maya tests her smoke alarm every month, and one day it does not beep. A tiny habit that keeps a family safe.",
+  "tags": [
+   "home safety",
+   "smoke alarm",
+   "family tips",
+   "cartoon story"
+  ]
+ },
+ "category": "story"
+}
