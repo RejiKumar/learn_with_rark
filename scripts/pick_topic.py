@@ -16,11 +16,17 @@ def category(topic_id):
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from seed_topics import ensure
 ensure()  # the starter safety and society topics
+from seed_stories import ensure as ensure_stories
+ensure_stories()  # a few hand-written stories
 state = os.path.join(ROOT, "state", "published.json")
 done = json.load(open(state)) if os.path.exists(state) else []
 done += [x for x in os.environ.get("RARK_SKIP", "").split(",") if x]  # e.g. the video just made for YouTube
 ids = sorted(os.path.basename(p)[:-5] for p in glob.glob(os.path.join(ROOT, "topics", "*.json")))
 todo = [i for i in ids if i not in done]
+if len(done) % 3 != 2:  # two videos in three are little stories
+    for i in todo:
+        if category(i) == "story":
+            print(os.path.join(ROOT, "topics", i + ".json")); sys.exit(0)
 for i in todo:  # AI topics are served first, then the usual rotation
     if category(i) == "ai":
         print(os.path.join(ROOT, "topics", i + ".json")); sys.exit(0)
