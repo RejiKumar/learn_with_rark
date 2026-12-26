@@ -65,9 +65,11 @@ def validate(t, existing):
     yt = t.get("youtube", {})
     if not yt.get("title") or len(yt["title"]) > 70 or not yt.get("description"): errs.append("bad youtube fields")
     if not t.get("label") or len(t["label"].split()) > 7: errs.append("bad label")
+    if t.get("category") == "story" and (len(t.get("cast") or []) < 2 or not all(b.get("scene") for b in beats)): errs.append("story needs a cast and scenes")
     return errs
 
-EVERYDAY = {"ai": "practical, useful artificial intelligence for ordinary people: one real problem solved with one short instruction typed into an AI chatbot or AI photo tool",
+EVERYDAY = {"story": "tiny cartoon stories with one clear lesson, one story for each of these four themes: (1) safety and awareness, a daily habit that protects people; (2) money and scam awareness, an everyday trap and the simple habit that avoids it; (3) life lessons and values, such as honesty, kindness, patience or keeping a promise; (4) technology and AI in daily life, where one smart habit solves a problem",
+            "ai": "practical, useful artificial intelligence for ordinary people: one real problem solved with one short instruction typed into an AI chatbot or AI photo tool",
             "food": "food and cooking: kitchen habits, storing ingredients, simple cooking ideas. No health or diet claims",
             "nature": "nature: how plants, animals, weather and the seasons work",
             "science": "everyday science: why ordinary things happen",
@@ -104,6 +106,68 @@ Never name a company or product, say "an AI chatbot" or "an AI photo tool". No n
 generally true; say that AI can make mistakes and the answer should be checked. Never tell people to share passwords, bank
 details or private photos with an AI. No medical, legal, financial or political advice. Nothing frightening. Suitable for all ages."""
 
+SETS_OK = ["street", "bus_in", "home", "office", "shop", "market", "class", "park", "road", "night"]
+PROPS_OK = ["bus", "car", "auto", "thermometer", "sun", "cloud", "rain", "moon", "calendar", "clock", "tick", "cross", "heart", "alert", "question", "zzz",
+            "bag", "cup", "board", "sign", "phone", "money", "lock", "key", "bell", "gift", "fire", "house", "bulb"]
+MOODS_OK = ["happy", "laugh", "sad", "shock", "worry", "angry", "calm", "sleep"]
+POSES_OK = ["stand", "walk", "wave", "sleep", "scared"]
+KINDS_OK = ["man", "woman", "boy", "girl", "elder", "granny"]
+
+
+def _num(v, lo, hi, default):
+    try:
+        return max(lo, min(hi, float(v)))
+    except (TypeError, ValueError):
+        return default
+
+
+def clean_story(t):
+    """Keeps only what the picture script understands, so one odd word from the model never breaks a video."""
+    cast = [m for m in (t.get("cast") or []) if isinstance(m, dict)][:4]
+    for m in cast:
+        m["name"] = str(m.get("name", ""))[:20]
+        m["kind"] = m.get("kind") if m.get("kind") in KINDS_OK else "man"
+    t["cast"] = cast
+    for b in t.get("beats", []):
+        sc = b.get("scene")
+        sc = [sc] if isinstance(sc, dict) else [x for x in (sc or []) if isinstance(x, dict)]
+        out = []
+        for s in sc[:2]:
+            o = {"set": s.get("set") if s.get("set") in SETS_OK else "street", "time": s.get("time") if s.get("time") in ("day", "noon", "evening", "night") else "day"}
+            o["chars"] = [{"who": int(_num(ch.get("who"), 0, max(0, len(cast) - 1), 0)), "mood": ch.get("mood") if ch.get("mood") in MOODS_OK else "calm",
+                           "pose": ch.get("pose") if ch.get("pose") in POSES_OK else "stand", "at": _num(ch.get("at"), -1, 1, 0)}
+                          for ch in (s.get("chars") or [])[:3] if isinstance(ch, dict)]
+            for k, ch in enumerate(o["chars"]):
+                if "at" not in (s.get("chars") or [])[k]:
+                    del ch["at"]
+            o["props"] = [{"t": p["t"], "x": _num(p.get("x"), -1, 1, 0), "text": str(p.get("text", ""))[:28]} for p in (s.get("props") or [])[:3]
+                          if isinstance(p, dict) and p.get("t") in PROPS_OK]
+            o["badge"] = s.get("badge") if s.get("badge") in ("tick", "cross", "heart", "alert", "question", "bulb") else "none"
+            out.append(o)
+        b["scene"] = out
+    return t
+
+
+STORY_SYSTEM = """You write scripts for the YouTube Shorts channel RARK: tiny cartoon stories with one clear lesson, for ordinary families, in plain simple English.
+Return ONLY a JSON array of topic objects, no prose and no code fences. Each object:
+{"id": "kebab-case-slug", "title": "2-4 word working name", "label": "on-screen hook, max 6 words, ALL CAPS",
+ "cast": [ {"name": "first name", "kind": "man|woman|boy|girl|elder|granny"} ],
+ "beats": [ {"say": "...", "headline": "1-3 words, ALL CAPS", "scene": [ {"set": "...", "time": "day|noon|evening|night", "chars": [ {"who": 0, "mood": "...", "pose": "..."} ], "props": [ {"t": "...", "x": 0, "text": "..."} ], "badge": "none"} ]} ],
+ "youtube": {"title": "under 60 characters, one emoji at the end", "description": "1-2 plain sentences", "tags": ["3 to 5 tags"]}}
+Each topic is a little story about ordinary made-up people (2 to 4 characters in "cast", "who" is the index into it): one person, one situation, one turn, one lesson.
+Rules: exactly 6 beats; the six "say" lines total 80 to 95 words; beat 1 is a hook of 14 words or fewer that puts a person in a situation; beats 2 to 4 are the
+problem and the turning point; beat 5 is how it ends; beat 6 gives the lesson in one plain sentence and asks the viewer to share the video.
+Write spoken, warm, simple sentences. Spell out numbers in words in "say" (no digits). No brand names, no real people, no statistics, nothing graphic or frightening,
+no one is badly hurt, suitable for all ages. Never blame or mock a group of people. The lesson must be good advice that is true.
+Pictures: every beat has 1 or 2 scenes shown one after the other, so the story is told with pictures too. Use only these words.
+ set: street, bus_in, home, office, shop, market, class, park, road, night
+ mood: happy, laugh, sad, shock, worry, angry, calm, sleep      pose: stand, walk, wave, sleep, scared
+ props "t": bus, car, auto, thermometer, sun, cloud, rain, moon, calendar, clock, tick, cross, heart, alert, question, zzz, bag, cup, board, sign, phone, money, lock, key, bell, gift, fire, house, bulb
+ prop "text": calendar and phone show a very short word or number; board shows up to three short lines separated by |; sign shows 2-3 words. "x" is -1 (left) to 1 (right).
+ badge: none, tick, cross, heart, alert, question, bulb (an icon popping above the characters).
+Use a prop only where it helps the story (a phone for a call, a thermometer for heat, a lock, a calendar with a number of years, money, a heart at the happy end).
+Vary the sets and show 1 to 3 characters per scene. Do not copy the plot of any existing film, book, advert or video; invent your own."""
+
 
 def stock_everyday(client, per=3, low=2):
     """Keeps at least `low` unpublished topics in every everyday category."""
@@ -113,15 +177,17 @@ def stock_everyday(client, per=3, low=2):
             for i in unpublished():
                 with open(os.path.join(ROOT, "topics", i + ".json"), encoding="utf-8") as f:
                     ready += json.load(f).get("category") == cat
-            lo, n = (8, 6) if cat == "ai" else (low, per)
+            lo, n = (8, 6) if cat == "ai" else (8, 4) if cat == "story" else (low, per)
             if ready >= lo:
                 continue
             ids, titles = load_ids()
-            msg = client.messages.create(model=MODEL, max_tokens=16000, system=AI_SYSTEM if cat == "ai" else EVERYDAY_SYSTEM, messages=[{"role": "user", "content":
+            msg = client.messages.create(model=MODEL, max_tokens=16000, system=AI_SYSTEM if cat == "ai" else STORY_SYSTEM if cat == "story" else EVERYDAY_SYSTEM, messages=[{"role": "user", "content":
                 f"Write {n} NEW topics about {brief}. Do not repeat or closely overlap these: " + "; ".join(titles) + "."}])
             text = "".join(b.text for b in msg.content if b.type == "text").strip()
             for t in json.loads(re.sub(r"^```(?:json)?|```$", "", text, flags=re.M).strip()):
                 t["category"] = cat
+                if cat == "story":
+                    t = clean_story(t)
                 for b in t.get("beats", []):
                     b["visual"] = {"type": "bulb"}
                 errs = validate(t, set(ids))
@@ -140,6 +206,8 @@ def main():
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     from seed_topics import ensure
     ensure()  # the starter safety and society topics
+    from seed_stories import ensure as ensure_stories
+    ensure_stories()  # a few hand-written stories so there is always one ready
     if os.environ.get("ANTHROPIC_API_KEY"):
         import anthropic
         stock_everyday(anthropic.Anthropic())
