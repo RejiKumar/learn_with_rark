@@ -1,0 +1,61 @@
+{
+ "id": "new-in-old-out",
+ "title": "New In Old Out",
+ "label": "KEEP CLUTTER AWAY EASILY",
+ "beats": [
+  {
+   "say": "Is your cupboard slowly filling up without you noticing?",
+   "headline": "FULL CUPBOARDS?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try a simple habit called new in, old out.",
+   "headline": "NEW IN, OLD OUT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Each time something new comes home, choose an older thing to let go.",
+   "headline": "SWAP, DON'T STACK",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "New shoes arrive? Pass on a pair you never wear. A new mug? Donate a chipped one.",
+   "headline": "EASY EXAMPLES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Your space stays calm, and you think twice before buying things you do not need.",
+   "headline": "CALMER SPACE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Today, pick one item you no longer use and give it away. Then share this with someone who loves a tidy home.",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Easy Habit That Stops Clutter 🧺",
+  "description": "A simple swap habit that keeps your home tidy. When something new comes in, let something old go.",
+  "tags": [
+   "organising",
+   "decluttering",
+   "tidy home",
+   "life skills",
+   "habits"
+  ]
+ },
+ "category": "life"
+}

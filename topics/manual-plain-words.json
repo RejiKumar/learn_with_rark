@@ -1,0 +1,65 @@
+{
+ "id": "manual-plain-words",
+ "title": "Manuals Made Simple",
+ "label": "CONFUSING INSTRUCTIONS? FIX THIS",
+ "beats": [
+  {
+   "say": "Device instructions so confusing you give up before you even start?",
+   "headline": "CONFUSING MANUAL?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Copy the confusing part of the manual into an AI chatbot.",
+   "headline": "PASTE IT IN",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Then type: explain these steps in plain words, one short step at a time.",
+   "headline": "TYPE THIS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "It turns tricky wording into simple steps, and you can ask what any word means.",
+   "headline": "PLAIN WORDS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "AI can make mistakes, so check each step against the real manual before you press anything.",
+   "headline": "CHECK THE MANUAL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try it today with that gadget in the drawer, and share this video with a friend.",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "prompt": "Explain these steps in plain words, one short step at a time.",
+ "reply": [
+  "Step one: hold the round button until the light blinks.",
+  "Step two: let go and wait for the light to stay on."
+ ],
+ "youtube": {
+  "title": "Make Any Confusing Manual Easy With AI 📖",
+  "description": "Paste confusing instructions into an AI chatbot and get plain, simple steps. Always check against the real manual.",
+  "tags": [
+   "ai tips",
+   "gadgets",
+   "instructions",
+   "tech help"
+  ]
+ },
+ "category": "ai"
+}

@@ -1,0 +1,61 @@
+{
+ "id": "golden-temple-langar",
+ "title": "Kitchen For Everyone",
+ "label": "FREE MEALS FOR EVERY VISITOR",
+ "beats": [
+  {
+   "say": "This shrine serves free meals to anyone who walks in, every single day.",
+   "headline": "FREE FOR ALL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The Golden Temple, called Harmandir Sahib, stands in Amritsar, India, surrounded by a sacred pool.",
+   "headline": "AMRITSAR, INDIA",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "It has entrances on every side, which Sikhs describe as a welcome to people of all backgrounds.",
+   "headline": "OPEN ON ALL SIDES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "In its community kitchen, called langar, visitors sit together on the floor to share simple food.",
+   "headline": "THE LANGAR",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Volunteers cook, serve and wash dishes, and everyone covers their head before entering.",
+   "headline": "VOLUNTEERS AT WORK",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Share this with someone who would love to visit or learn more.",
+   "headline": "SHARE THE WELCOME",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Shrine Kitchen That Feeds Everyone 🍲",
+  "description": "Little-known facts about the Golden Temple in Amritsar and its community kitchen, where volunteers serve free meals to all visitors.",
+  "tags": [
+   "Golden Temple",
+   "Amritsar",
+   "langar",
+   "Sikh heritage",
+   "India"
+  ]
+ },
+ "category": "heritage"
+}

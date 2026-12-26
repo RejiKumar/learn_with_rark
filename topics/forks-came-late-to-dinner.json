@@ -1,0 +1,60 @@
+{
+ "id": "forks-came-late-to-dinner",
+ "title": "Forks Came Late",
+ "label": "FORKS WERE ONCE TOO FANCY",
+ "beats": [
+  {
+   "say": "For a long time, most people ate dinner without a fork.",
+   "headline": "NO FORKS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "People used knives, spoons, and their fingers to eat their meals.",
+   "headline": "FINGERS AND SPOONS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Small forks were used in some places, but many Europeans thought they were strange.",
+   "headline": "A STRANGE TOOL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Some even laughed at people who used them, calling it far too fancy.",
+   "headline": "TOO FANCY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Slowly the idea spread, and forks became a normal part of the table.",
+   "headline": "NOW EVERYWHERE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Tonight, notice how many ways you use your fork. Try counting them, and share this video with a friend.",
+   "headline": "COUNT YOUR USES",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Forks Were Once Laughed At 🍴",
+  "description": "For a long time, people ate without forks and thought they were odd. Here is how the fork found its place at the table.",
+  "tags": [
+   "fork history",
+   "everyday inventions",
+   "history facts",
+   "table manners"
+  ]
+ },
+ "category": "history"
+}

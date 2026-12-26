@@ -1,0 +1,61 @@
+{
+ "id": "latitude-and-longitude",
+ "title": "Invisible Map Lines",
+ "label": "EARTH'S SECRET ADDRESS LINES",
+ "beats": [
+  {
+   "say": "Every place on Earth has its own invisible address made of lines.",
+   "headline": "INVISIBLE ADDRESS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Lines running across the map, east to west, are called latitude.",
+   "headline": "LATITUDE LINES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "They tell you how far north or south of the equator you are.",
+   "headline": "NORTH OR SOUTH",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Lines running from top to bottom, pole to pole, are called longitude.",
+   "headline": "LONGITUDE LINES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Where a latitude line and a longitude line cross, you find one exact spot.",
+   "headline": "ONE EXACT SPOT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Open a map or globe and trace the lines that cross near your home. Then share this with your family!",
+   "headline": "TRACE YOUR LINES",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Invisible Lines That Map Our World 🌍",
+  "description": "Latitude and longitude lines work together to give every place on Earth its own exact spot. Learn how to read them.",
+  "tags": [
+   "geography",
+   "maps",
+   "latitude",
+   "longitude",
+   "globe"
+  ]
+ },
+ "category": "geography"
+}

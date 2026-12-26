@@ -1,0 +1,60 @@
+{
+ "id": "keyboard-letters-from-typewriters",
+ "title": "Keyboard Letter Order",
+ "label": "WHY KEYBOARDS LOOK MIXED UP",
+ "beats": [
+  {
+   "say": "Your keyboard letters are in a strange order, and typewriters are why.",
+   "headline": "STRANGE ORDER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Before computers, people wrote letters and reports on machines called typewriters.",
+   "headline": "MEET THE TYPEWRITER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The inventors moved the keys around many times to help the machine work smoothly.",
+   "headline": "KEYS MOVED AROUND",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The layout they settled on spread, and typists everywhere learned it by heart.",
+   "headline": "LEARNED BY HEART",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "When computers arrived, makers kept the same order so people would not have to relearn.",
+   "headline": "KEPT THE SAME",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Look at the top row of letters on your keyboard. Try spotting a word, and share this video with a friend.",
+   "headline": "FIND A WORD",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why Keyboard Letters Are in That Order ⌨️",
+  "description": "The letter order on your keyboard comes from old typewriters. Here is why we still use it today.",
+  "tags": [
+   "keyboard history",
+   "typewriter",
+   "everyday inventions",
+   "history facts"
+  ]
+ },
+ "category": "history"
+}

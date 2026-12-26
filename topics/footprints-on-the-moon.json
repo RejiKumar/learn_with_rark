@@ -1,0 +1,60 @@
+{
+ "id": "footprints-on-the-moon",
+ "title": "Moon Footprints Last",
+ "label": "MOON FOOTPRINTS STILL THERE?",
+ "beats": [
+  {
+   "say": "Footprints left on the Moon long ago are probably still there today.",
+   "headline": "STILL THERE TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "That is because the Moon has almost no air, so there is no wind.",
+   "headline": "NO WIND",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "There is no rain either, and no flowing water to wash things away.",
+   "headline": "NO RAIN EITHER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The Moon's ground is covered in fine, powdery dust that holds a clear shape, a bit like damp sand.",
+   "headline": "POWDERY MOON DUST",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Over a very long time, tiny space rocks slowly stir the dust, but the prints wear away gently.",
+   "headline": "FADING VERY SLOWLY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Tonight, look at the Moon and imagine those footprints. Then share this with someone who loves space.",
+   "headline": "LOOK UP TONIGHT",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why Footprints Stay on the Moon 👣",
+  "description": "The Moon has no wind or rain to wash footprints away. Here is why they can last for a very long time.",
+  "tags": [
+   "moon",
+   "space facts",
+   "astronomy",
+   "science for kids"
+  ]
+ },
+ "category": "space"
+}

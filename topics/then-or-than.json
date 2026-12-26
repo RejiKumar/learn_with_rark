@@ -1,0 +1,61 @@
+{
+ "id": "then-or-than",
+ "title": "Then Or Than",
+ "label": "THEN OR THAN? KNOW THE DIFFERENCE",
+ "beats": [
+  {
+   "say": "Then and than look almost the same, but they do different jobs.",
+   "headline": "TWO DIFFERENT JOBS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Than is for comparing things, like a cup of tea is hotter than juice.",
+   "headline": "THAN COMPARES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Then is about time, telling us what happens next or when something happened.",
+   "headline": "THEN IS TIME",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "For example: first we eat dinner, and then we go for a walk together.",
+   "headline": "WHAT COMES NEXT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Remember, than and compare both have an A. Then and when both have an E.",
+   "headline": "A AND E TRICK",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Write one sentence using both words today, and share this video with someone learning English.",
+   "headline": "TRY BOTH WORDS",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Then or Than? A Simple Memory Trick 🧠",
+  "description": "Then is about time and than is for comparing. Here is an easy way to remember which is which.",
+  "tags": [
+   "english grammar",
+   "then or than",
+   "common mistakes",
+   "learn english",
+   "writing tips"
+  ]
+ },
+ "category": "language"
+}

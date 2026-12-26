@@ -1,0 +1,61 @@
+{
+ "id": "breakfast-breaks-the-fast",
+ "title": "Breakfast Breaks Fast",
+ "label": "THE SECRET INSIDE BREAKFAST",
+ "beats": [
+  {
+   "say": "Breakfast is hiding a little secret right inside its name.",
+   "headline": "A HIDDEN SECRET",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Look closely and you will see two words: break and fast.",
+   "headline": "TWO WORDS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Here, fast does not mean quick. It means a time without eating.",
+   "headline": "FAST MEANS NO FOOD",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "While you sleep at night, you go many hours with no food at all, and that is a fast.",
+   "headline": "SLEEPING IS FASTING",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "So your first meal of the morning breaks that long fast. That is breakfast!",
+   "headline": "BREAK THE FAST",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try spotting another hidden word inside an everyday word today, and share this with someone who loves breakfast.",
+   "headline": "FIND HIDDEN WORDS",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Hidden Meaning Inside Breakfast 🍳",
+  "description": "Breakfast is made of two words, break and fast. Here is what they really mean.",
+  "tags": [
+   "word origins",
+   "english words",
+   "breakfast",
+   "etymology",
+   "learn english"
+  ]
+ },
+ "category": "language"
+}

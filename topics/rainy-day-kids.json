@@ -1,0 +1,65 @@
+{
+ "id": "rainy-day-kids",
+ "title": "Rainy Day Ideas",
+ "label": "BORED KIDS? TRY THIS",
+ "beats": [
+  {
+   "say": "Rainy day, bored kids, and no idea how to keep them busy?",
+   "headline": "BORED KIDS?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Open an AI chatbot and type: give me fun indoor activities for young kids using things at home.",
+   "headline": "TYPE THIS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "You get games, crafts and simple challenges that need no shopping at all.",
+   "headline": "NO SHOPPING",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Add the ages and how much space you have for ideas that fit better.",
+   "headline": "ADD DETAILS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "AI can make mistakes, so check every idea is safe and keep an eye on little ones.",
+   "headline": "SAFETY FIRST",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try it today, rain or shine, and share this video with a busy parent.",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "prompt": "Give me fun indoor activities for young kids using things at home.",
+ "reply": [
+  "Build a blanket fort and read stories inside it.",
+  "Make a sock puppet show with old socks and buttons."
+ ],
+ "youtube": {
+  "title": "Rainy Day Activities for Kids With AI 🌧️",
+  "description": "Ask an AI chatbot for indoor activities using things you already have. Always check ideas are safe for your kids.",
+  "tags": [
+   "ai tips",
+   "parenting",
+   "kids activities",
+   "rainy day"
+  ]
+ },
+ "category": "ai"
+}

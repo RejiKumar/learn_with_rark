@@ -1,0 +1,61 @@
+{
+ "id": "save-pasta-water",
+ "title": "Save Pasta Water",
+ "label": "DON'T POUR THIS AWAY",
+ "beats": [
+  {
+   "say": "Before you drain your pasta, save a little of that cloudy water.",
+   "headline": "WAIT, SAVE IT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "As pasta cooks, it releases starch into the water, which makes it cloudy.",
+   "headline": "STARCHY WATER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "That starchy water helps sauce cling to the pasta instead of sliding off.",
+   "headline": "SAUCE CLINGS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Carefully scoop out a mugful before draining, then stir small splashes into your sauce and pasta together.",
+   "headline": "SPLASH AND STIR",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Keep stirring until everything looks glossy and smooth. Add more only if it looks dry.",
+   "headline": "GLOSSY AND SMOOTH",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Next pasta night, save a mug of water and see the difference. Share this with your pasta-loving friends.",
+   "headline": "TRY IT TONIGHT",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why You Should Save Your Pasta Water 🍝",
+  "description": "Starchy pasta water helps sauce cling to every bite. Save a mugful before you drain.",
+  "tags": [
+   "pasta tips",
+   "cooking tips",
+   "easy dinner",
+   "home cooking",
+   "kitchen hacks"
+  ]
+ },
+ "category": "food"
+}

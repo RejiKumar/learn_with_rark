@@ -1,0 +1,61 @@
+{
+ "id": "rain-shadow-mountains",
+ "title": "Mountain Rain Shadow",
+ "label": "ONE SIDE WET, ONE SIDE DRY",
+ "beats": [
+  {
+   "say": "Why is one side of a mountain green and the other dry?",
+   "headline": "GREEN OR DRY?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Wet air from the sea blows toward the mountain and is pushed upward.",
+   "headline": "AIR GOES UP",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "As the air rises, it cools, and its water turns into clouds and rain.",
+   "headline": "CLOUDS AND RAIN",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "So the side facing the wind gets most of the rain and grows lush.",
+   "headline": "THE WET SIDE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "By the time the air crosses over, it is dry, leaving a rain shadow behind.",
+   "headline": "THE RAIN SHADOW",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Look at a map of mountains and guess which side is drier. Share this video with someone who loves maps!",
+   "headline": "GUESS THE DRY SIDE",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why One Side of a Mountain Stays Dry ⛰️",
+  "description": "Mountains squeeze rain out of moving air, leaving one side wet and the other dry. This is called a rain shadow.",
+  "tags": [
+   "geography",
+   "mountains",
+   "climate",
+   "rain shadow",
+   "weather"
+  ]
+ },
+ "category": "geography"
+}

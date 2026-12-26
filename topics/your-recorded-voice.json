@@ -1,0 +1,61 @@
+{
+ "id": "your-recorded-voice",
+ "title": "Your Recorded Voice",
+ "label": "IS THAT REALLY MY VOICE?",
+ "beats": [
+  {
+   "say": "Ever hear your voice on a recording and think, that is not me?",
+   "headline": "THAT'S NOT ME",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "When you speak, you hear yourself in two ways at once.",
+   "headline": "TWO WAYS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Sound travels through the air into your ears, just like everyone else hears it.",
+   "headline": "THROUGH THE AIR",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "But sound also travels through the bones of your head, which makes it seem deeper and fuller.",
+   "headline": "THROUGH YOUR HEAD",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "A recording only catches the air part. That is the voice everyone else knows.",
+   "headline": "THE REAL YOU",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Record a short hello and listen back with a smile. Then share this with a friend.",
+   "headline": "SAY HELLO",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why Your Voice Sounds Weird on Recordings 🎙️",
+  "description": "Your voice sounds different on a recording because you normally hear yourself in two ways. Here is the simple science behind it.",
+  "tags": [
+   "everyday science",
+   "sound",
+   "your voice",
+   "science explained",
+   "family learning"
+  ]
+ },
+ "category": "science"
+}

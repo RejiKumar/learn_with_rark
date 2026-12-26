@@ -1,0 +1,60 @@
+{
+ "id": "yes-or-no-guessing-game",
+ "title": "Yes Or No Game",
+ "label": "THE NO-SCREEN THINKING GAME",
+ "beats": [
+  {
+   "say": "Need a game with no cards, no screen, and no mess?",
+   "headline": "ZERO SETUP GAME",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Think of an object. Your child can only ask yes or no questions.",
+   "headline": "YES OR NO ONLY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Is it alive? Is it bigger than a chair? Can you eat it?",
+   "headline": "ASK AND NARROW",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Each answer cuts the choices down, so they learn to plan smarter questions, not wild guesses.",
+   "headline": "SMART QUESTIONS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Then swap roles, and you'll hear how they sort the world into groups.",
+   "headline": "SWAP ROLES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Play it once today, in the car or at dinner. Then share this with a family who'd enjoy it.",
+   "headline": "PLAY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "A Guessing Game That Builds Thinking Skills 🧠",
+  "description": "A simple yes or no guessing game helps children plan smart questions. You can play it anywhere, with nothing but your voices.",
+  "tags": [
+   "learning games",
+   "family games",
+   "kids activities",
+   "parenting"
+  ]
+ },
+ "category": "kids"
+}

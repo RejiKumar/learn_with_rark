@@ -1,0 +1,60 @@
+{
+ "id": "steady-cutting-board",
+ "title": "Steady Cutting Board",
+ "label": "STOP YOUR BOARD SLIDING",
+ "beats": [
+  {
+   "say": "Does your cutting board slide around while you chop? Here's an easy fix.",
+   "headline": "SLIPPY BOARD?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Wet a clean kitchen towel and wring it out well.",
+   "headline": "DAMP TOWEL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Lay it flat on the counter, then set your board on top.",
+   "headline": "BOARD ON TOP",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The damp cloth grips both surfaces, so the board stays put.",
+   "headline": "IT GRIPS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "A steady board means calmer chopping and neater slices, and your hands can focus on the food.",
+   "headline": "CALMER CHOPPING",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Next time you cook, try the towel trick. If it helps, share this video with someone who loves to cook.",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Towel Trick for a Steady Cutting Board 🔪",
+  "description": "A damp towel under your cutting board keeps it from sliding. Try this simple kitchen habit next time you chop.",
+  "tags": [
+   "kitchen tips",
+   "cutting board",
+   "cooking hacks",
+   "home cooking"
+  ]
+ },
+ "category": "food"
+}

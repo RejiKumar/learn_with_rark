@@ -1,0 +1,60 @@
+{
+ "id": "old-photo-new-story",
+ "title": "Old Photo New Story",
+ "label": "REAL PHOTO, WRONG STORY",
+ "beats": [
+  {
+   "say": "That shocking photo might be real, but from a different time.",
+   "headline": "REAL BUT OLD",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Fake news often reuses old pictures and gives them a brand new story.",
+   "headline": "NEW STORY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "A flood from years ago can be shared as if it happened today.",
+   "headline": "YEARS AGO",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Your phone or browser can search with a picture to find where it appeared before.",
+   "headline": "SEARCH THE PICTURE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "If it shows up in older stories, the new caption is probably wrong.",
+   "headline": "CHECK THE DATE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try a picture search on the next surprising photo you see, and share this video with your family.",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Real Photo, Wrong Story 📸",
+  "description": "Fake news often reuses old photos with new captions. A quick picture search can show where an image really came from.",
+  "tags": [
+   "fake news",
+   "media literacy",
+   "image search",
+   "online safety"
+  ]
+ },
+ "category": "safety"
+}

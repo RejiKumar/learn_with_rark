@@ -1,0 +1,65 @@
+{
+ "id": "interview-practice",
+ "title": "Practice Interview Questions",
+ "label": "PRACTICE YOUR JOB INTERVIEW",
+ "beats": [
+  {
+   "say": "Nervous about a job interview and not sure what they will ask?",
+   "headline": "INTERVIEW NERVES?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Open an AI chatbot and type: act as an interviewer for this job, and ask me one question at a time.",
+   "headline": "TYPE THIS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Answer each question as if you were in the room, out loud or typed.",
+   "headline": "ANSWER IT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Then ask it for kind, honest tips to make your answers clearer and stronger.",
+   "headline": "GET TIPS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "AI can make mistakes, so check its tips and keep your answers true to you.",
+   "headline": "STAY YOURSELF",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try it today before your next interview, and share this video with someone job hunting.",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "prompt": "Act as an interviewer for this job, and ask me one question at a time.",
+ "reply": [
+  "First question: tell me a little about yourself.",
+  "Take your time, then I will share a friendly tip."
+ ],
+ "youtube": {
+  "title": "Practice Your Job Interview With AI 💼",
+  "description": "Ask an AI chatbot to play interviewer so you can practise answers. Check its tips and keep your answers honest.",
+  "tags": [
+   "ai tips",
+   "job interview",
+   "interview practice",
+   "careers"
+  ]
+ },
+ "category": "ai"
+}

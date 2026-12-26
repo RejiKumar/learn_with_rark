@@ -1,0 +1,75 @@
+{
+ "id": "0-news-20261226-singapore-health-breach-ai",
+ "title": "Health Breach AI",
+ "label": "AI HELPED HACK HEALTH DATA?",
+ "item": 35,
+ "beats": [
+  {
+   "say": "A health data breach may involve hackers using AI tools.",
+   "headline": "AI IN A BREACH",
+   "footage": "hands typing laptop",
+   "visual": {
+    "type": "phone",
+    "title": "AI IN A BREACH"
+   }
+  },
+  {
+   "say": "Singapore's NHG Health says about 1.1 million people were affected by a data breach.",
+   "headline": "1.1 MILLION AFFECTED",
+   "footage": "hospital corridor",
+   "visual": {
+    "type": "phone",
+    "title": "1.1 MILLION AFFECTED"
+   }
+  },
+  {
+   "say": "The country's health minister indicated attackers may have used AI tools in the attack.",
+   "headline": "AI TOOLS MAY BE USED",
+   "footage": "server room",
+   "visual": {
+    "type": "phone",
+    "title": "AI TOOLS MAY BE USED"
+   }
+  },
+  {
+   "say": "Whenever personal data leaks, scam messages often follow, and they can look very convincing.",
+   "headline": "WATCH FOR SCAMS",
+   "footage": "hands holding phone",
+   "visual": {
+    "type": "phone",
+    "title": "WATCH FOR SCAMS"
+   }
+  },
+  {
+   "say": "If a message mentions your health or money, don't tap its link. Call the company using a number you already trust.",
+   "headline": "DON'T TAP THE LINK",
+   "footage": "person making phone call",
+   "visual": {
+    "type": "phone",
+    "title": "DON'T TAP THE LINK"
+   }
+  },
+  {
+   "say": "Today, check that your important accounts use strong, different passwords, then send this video to someone you care about.",
+   "headline": "CHECK PASSWORDS TODAY",
+   "footage": "padlock on door",
+   "visual": {
+    "type": "phone",
+    "title": "CHECK PASSWORDS TODAY"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "AI may be used in a health data breach 🔒",
+  "description": "NHG Health in Singapore reports a breach affecting about 1.1 million people, and the health minister indicated attackers may have used AI tools. Here is one simple way to stay safe from the scam messages that can follow.\n\nSource: BleepingComputer - https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/\nMade with AI tools. Illustrated by RARK.\n#Shorts #TechNews #RARK",
+  "tags": [
+   "AI",
+   "data breach",
+   "scam safety",
+   "cybersecurity",
+   "tech news"
+  ]
+ },
+ "category": "ai",
+ "source": "BleepingComputer"
+}

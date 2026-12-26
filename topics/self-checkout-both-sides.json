@@ -1,0 +1,61 @@
+{
+ "id": "self-checkout-both-sides",
+ "title": "Self-Checkout Or Cashier",
+ "label": "SELF-CHECKOUT OR CASHIER?",
+ "beats": [
+  {
+   "say": "Self-checkout or a friendly cashier? Shoppers are split on this one.",
+   "headline": "WHICH LANE?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Fans like self-checkout because it can be quick for a few items and feels private.",
+   "headline": "QUICK AND PRIVATE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Others prefer cashiers for a kind word, help with tricky items, and real human contact.",
+   "headline": "A HUMAN TOUCH",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Both sides want shopping that is easy, fair, and calm for everyone.",
+   "headline": "EASY FOR ALL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Many stores offer both, so people can pick whatever suits them that day.",
+   "headline": "OFFER BOTH",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Next time you shop, try the option you usually skip. Then share this video with a friend.",
+   "headline": "TRY AND SHARE",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Self-Checkout or Cashier? Both Sides 🛒",
+  "description": "A friendly, fair look at why some shoppers love self-checkout and others prefer a cashier. No winner, just good reasons on both sides.",
+  "tags": [
+   "self checkout",
+   "shopping",
+   "everyday life",
+   "both sides",
+   "grocery store"
+  ]
+ },
+ "category": "society"
+}

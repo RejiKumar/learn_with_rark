@@ -1,0 +1,61 @@
+{
+ "id": "ai-clean-up-phone-photos",
+ "title": "Tidy Up Photos",
+ "label": "CLEAN UP PHOTOS WITH AI",
+ "beats": [
+  {
+   "say": "How can AI clean up your phone photos in just a few taps?",
+   "headline": "AI PHOTO CLEANUP",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Open your gallery app, or tools like Google Photos, CapCut or Canva, and look for edit.",
+   "headline": "OPEN THE EDITOR",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Use the eraser tool: circle a messy bin or wire, and AI fills the space.",
+   "headline": "ERASE THE CLUTTER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try auto enhance to fix dark or dull light, then lower the strength so it looks natural.",
+   "headline": "FIX THE LIGHT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "AI can make mistakes, like odd edges or extra fingers, so zoom in and check.",
+   "headline": "ZOOM AND CHECK",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Fix one old photo today. Apps change, so check your app. Share this with someone who loves photos!",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Clean Up Your Phone Photos With AI 📸",
+  "description": "Learn simple AI editing steps to remove clutter and fix lighting in your photos. Always zoom in and check the result.",
+  "tags": [
+   "AI photo editing",
+   "phone photography",
+   "Google Photos",
+   "Canva",
+   "CapCut"
+  ]
+ },
+ "category": "aiinfo"
+}

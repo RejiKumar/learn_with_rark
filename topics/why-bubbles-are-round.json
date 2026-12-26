@@ -1,0 +1,61 @@
+{
+ "id": "why-bubbles-are-round",
+ "title": "Round Soap Bubbles",
+ "label": "WHY BUBBLES ARE ROUND",
+ "beats": [
+  {
+   "say": "Blow a bubble through any shaped wand. Why does it come out round?",
+   "headline": "ALWAYS ROUND?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "A bubble is a thin skin of soapy water wrapped around air.",
+   "headline": "A SOAPY SKIN",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "That skin is always pulling inward, trying to shrink to the smallest surface it can.",
+   "headline": "PULLING INWARD",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "For the air trapped inside, the shape with the least surface is a sphere.",
+   "headline": "SPHERE WINS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "So even a square wand makes a round bubble once it floats free.",
+   "headline": "SQUARE TO ROUND",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Bend a pipe cleaner into a square and blow a bubble. Share this with a friend!",
+   "headline": "BLOW ONE NOW",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why Are Soap Bubbles Always Round? 🫧",
+  "description": "Even a square wand makes a round bubble. Here is the simple science of how a bubble's soapy skin pulls itself into a sphere.",
+  "tags": [
+   "everyday science",
+   "bubbles",
+   "science for kids",
+   "family activities",
+   "surface tension"
+  ]
+ },
+ "category": "science"
+}

@@ -1,0 +1,239 @@
+{
+ "id": "see-it-before-you-pay",
+ "title": "See It First",
+ "label": "WOULD YOU PAY FIRST?",
+ "cast": [
+  {
+   "name": "Sam",
+   "kind": "man"
+  },
+  {
+   "name": "Rita",
+   "kind": "woman"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Sam found a bike online for half the usual price.",
+   "headline": "CHEAP BIKE",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "HALF PRICE"
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The seller wrote, lots of people want it, send money now to hold it.",
+   "headline": "PAY NOW",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "PAY NOW"
+      },
+      {
+       "t": "clock",
+       "x": -0.6,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Sam's thumb was ready to pay. Then his sister Rita said, ask to see it first.",
+   "headline": "WAIT!",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "money",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "wave"
+      }
+     ],
+     "props": [],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Sam asked to meet at the market. The seller stopped replying at once.",
+   "headline": "NO REPLY",
+   "scene": [
+    {
+     "set": "home",
+     "time": "night",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "..."
+      },
+      {
+       "t": "cross",
+       "x": -0.5,
+       "text": ""
+      }
+     ],
+     "badge": "cross"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "A week later, Sam bought a real bike from a kind neighbour, checked it, then paid.",
+   "headline": "REAL DEAL",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "money",
+       "x": 0.5,
+       "text": ""
+      },
+      {
+       "t": "tick",
+       "x": -0.5,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Never pay before you see the thing with your own eyes, and share this to protect a friend.",
+   "headline": "SEE IT FIRST",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "laugh",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Never Pay Before You See It 🚲",
+  "description": "Sam almost sends money for a too-cheap bike, until his sister gives him one simple rule.",
+  "tags": [
+   "online scams",
+   "buying online",
+   "money tips",
+   "scam awareness"
+  ]
+ },
+ "category": "story"
+}

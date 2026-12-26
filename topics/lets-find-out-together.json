@@ -1,0 +1,60 @@
+{
+ "id": "lets-find-out-together",
+ "title": "Let's Find Out",
+ "label": "WHEN YOU DON'T KNOW THE ANSWER",
+ "beats": [
+  {
+   "say": "When your child asks something you can't answer, that's a gift.",
+   "headline": "A HIDDEN GIFT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Instead of guessing, try saying: I don't know, let's find out together.",
+   "headline": "LET'S FIND OUT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Then look it up side by side, in a book, a library, or online.",
+   "headline": "SEARCH TOGETHER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Your child sees that adults are still learning, and that not knowing is normal.",
+   "headline": "LEARNING NEVER STOPS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "They also learn how to search, check sources, and think carefully about what they find.",
+   "headline": "REAL SEARCH SKILLS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Next time a tricky question comes, say let's find out. And share this with another parent.",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Best Answer When Your Child Stumps You 🔍",
+  "description": "Saying 'let's find out together' turns tricky questions into shared learning. It also shows children how to search and think carefully.",
+  "tags": [
+   "parenting tips",
+   "curiosity",
+   "learning together",
+   "family"
+  ]
+ },
+ "category": "kids"
+}

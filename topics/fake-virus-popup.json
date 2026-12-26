@@ -1,0 +1,60 @@
+{
+ "id": "fake-virus-popup",
+ "title": "Fake Virus Warning",
+ "label": "THAT VIRUS ALARM IS FAKE",
+ "beats": [
+  {
+   "say": "A loud warning says your computer has a virus. Stay calm.",
+   "headline": "STAY CALM",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Some websites show scary pop-ups with alarms, flashing colors, and a phone number to call.",
+   "headline": "SCARY POP-UPS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The goal is to rush you into calling, paying, or letting a stranger control your computer.",
+   "headline": "THEY WANT YOU RUSHED",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Real security warnings do not ask you to phone someone or pay right away.",
+   "headline": "REAL ONES DON'T",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "So do not call. Close the browser tab or window, and restart if it will not close.",
+   "headline": "CLOSE IT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Tell a family member about this trick today, and share this video with someone who uses a computer.",
+   "headline": "PASS IT ON",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "That Virus Warning Is Probably Fake 🚨",
+  "description": "Some websites show scary pop-ups to rush you into calling or paying. Here is the calm, simple way to handle them.",
+  "tags": [
+   "online safety",
+   "scam awareness",
+   "pop-up scam",
+   "computer tips"
+  ]
+ },
+ "category": "safety"
+}

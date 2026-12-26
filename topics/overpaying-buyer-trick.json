@@ -1,0 +1,60 @@
+{
+ "id": "overpaying-buyer-trick",
+ "title": "Buyer Pays Too Much",
+ "label": "WHEN A BUYER OVERPAYS",
+ "beats": [
+  {
+   "say": "Selling something online? Watch out for the buyer who pays too much.",
+   "headline": "SELLING ONLINE?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Here is the trick. A buyer sends more money than your asking price.",
+   "headline": "TOO MUCH MONEY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Then they say sorry and ask you to send the extra back quickly.",
+   "headline": "SEND IT BACK?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Later, their payment is canceled, and the money you sent back is gone.",
+   "headline": "MONEY GONE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "So if anyone overpays, do not send anything back. Contact the selling site for help.",
+   "headline": "DON'T SEND BACK",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Next time you sell, use the site's own payment system, and share this video with a friend who sells.",
+   "headline": "SELL SAFELY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Buyer Who Pays Too Much 💸",
+  "description": "A common trick when selling online is a buyer who overpays and asks for the extra back. Learn how to spot it and stay safe.",
+  "tags": [
+   "scam awareness",
+   "selling online",
+   "overpayment scam",
+   "online safety"
+  ]
+ },
+ "category": "safety"
+}

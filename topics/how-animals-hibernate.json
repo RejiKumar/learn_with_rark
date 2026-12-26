@@ -1,0 +1,61 @@
+{
+ "id": "how-animals-hibernate",
+ "title": "Winter's Deep Sleep",
+ "label": "SLEEPING THROUGH WINTER",
+ "beats": [
+  {
+   "say": "Some animals sleep through the whole winter. Here is how they do it.",
+   "headline": "WINTER SLEEP",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "In autumn, animals like hedgehogs eat lots of extra food and build up fat.",
+   "headline": "FILLING UP",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "They tuck into a safe, sheltered nest of leaves when the cold arrives.",
+   "headline": "A COSY NEST",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Their breathing and heartbeat slow right down, and their bodies cool to save energy.",
+   "headline": "SLOWING DOWN",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Stored fat keeps them going until spring brings warmth and food again.",
+   "headline": "WAITING FOR SPRING",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Leave a quiet, leafy corner in your garden for wildlife this autumn, and share this with a friend!",
+   "headline": "LEAVE A CORNER",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "How Do Animals Sleep All Winter? 🦔",
+  "description": "Hibernating animals store fat, find a cosy nest, and slow their bodies down to save energy until spring.",
+  "tags": [
+   "nature",
+   "hibernation",
+   "hedgehogs",
+   "animal facts",
+   "seasons"
+  ]
+ },
+ "category": "nature"
+}

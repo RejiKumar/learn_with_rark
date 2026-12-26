@@ -1,0 +1,61 @@
+{
+ "id": "why-geese-fly-in-a-v",
+ "title": "Geese Fly In V",
+ "label": "WHY GEESE FLY IN A V",
+ "beats": [
+  {
+   "say": "Ever wondered why geese fly in that neat V shape across the sky?",
+   "headline": "THE V SHAPE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Each flapping wing stirs the air, leaving a small upward swirl behind it.",
+   "headline": "WINGS STIR AIR",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "A bird flying just behind and to the side rides that rising air.",
+   "headline": "RIDING THE LIFT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "That lift makes flying easier, so the whole flock saves energy on long journeys.",
+   "headline": "SAVING ENERGY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The tiring front spot gets shared, with birds taking turns to lead.",
+   "headline": "TAKING TURNS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Next time you hear honking overhead, look up and spot the V. Share this with a bird lover!",
+   "headline": "LOOK UP",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why Do Geese Fly in a V Shape? 🪿",
+  "description": "Geese fly in a V to ride the rising air from the bird ahead. It saves energy, and they take turns leading.",
+  "tags": [
+   "nature",
+   "birds",
+   "geese",
+   "animal facts",
+   "science for kids"
+  ]
+ },
+ "category": "nature"
+}

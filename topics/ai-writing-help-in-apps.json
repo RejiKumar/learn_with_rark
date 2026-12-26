@@ -1,0 +1,60 @@
+{
+ "id": "ai-writing-help-in-apps",
+ "title": "Smarter Message Writing",
+ "label": "LET AI POLISH YOUR MESSAGES",
+ "beats": [
+  {
+   "say": "Can AI help you write messages and emails inside apps you already use?",
+   "headline": "AI WRITING HELP",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Yes. Many phone keyboards, email apps and notes apps now have a small AI writing button.",
+   "headline": "FIND THE BUTTON",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Write your message first, then tap it and ask to make it shorter, kinder or clearer.",
+   "headline": "REWRITE YOUR TEXT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "In long emails, look for a summary option to see the main points quickly.",
+   "headline": "SUMMARIZE EMAILS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "AI can make mistakes, so read every word before you press send.",
+   "headline": "CHECK BEFORE SENDING",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try it on one message today. Apps change, so check your app. Share this video with a friend!",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Let AI Help You Write Better Messages ✍️",
+  "description": "Many everyday phone apps can now help you rewrite and summarize messages. Here is how to use them and check the results.",
+  "tags": [
+   "AI writing",
+   "phone tips",
+   "email help",
+   "AI tools"
+  ]
+ },
+ "category": "aiinfo"
+}

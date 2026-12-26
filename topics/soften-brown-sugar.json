@@ -1,0 +1,60 @@
+{
+ "id": "soften-brown-sugar",
+ "title": "Soften Brown Sugar",
+ "label": "RESCUE HARD BROWN SUGAR",
+ "beats": [
+  {
+   "say": "Brown sugar turned rock hard? Don't throw it out.",
+   "headline": "ROCK HARD?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Brown sugar stays soft because of its moisture, and it hardens when that moisture dries out.",
+   "headline": "MOISTURE MATTERS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "To bring it back, put the sugar in a container with a slice of bread.",
+   "headline": "ADD BREAD",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Close the lid and leave it overnight. The sugar slowly soaks up moisture from the bread.",
+   "headline": "WAIT OVERNIGHT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "By morning, it should be soft and easy to scoop. Keeping the container sealed helps it stay that way.",
+   "headline": "SOFT AGAIN",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Check your cupboard today and rescue a hard bag. Share this with a friend who bakes.",
+   "headline": "RESCUE IT",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Soften Hard Brown Sugar With Bread 🍞",
+  "description": "Hard brown sugar can be softened overnight with a slice of bread. Keep it sealed to stay soft.",
+  "tags": [
+   "baking tips",
+   "brown sugar",
+   "kitchen hacks",
+   "pantry storage"
+  ]
+ },
+ "category": "food"
+}

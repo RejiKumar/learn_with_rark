@@ -1,0 +1,298 @@
+{
+ "id": "photo-your-parking",
+ "title": "Photo Your Parking",
+ "label": "WHERE DID WE PARK?",
+ "cast": [
+  {
+   "name": "Tom",
+   "kind": "man"
+  },
+  {
+   "name": "Lily",
+   "kind": "girl"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Tom came out of the busy market and could not find his car.",
+   "headline": "LOST CAR",
+   "scene": [
+    {
+     "set": "market",
+     "time": "noon",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "walk"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "bag",
+       "x": -0.6,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "street",
+     "time": "noon",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "car",
+       "x": 0.5,
+       "text": ""
+      },
+      {
+       "t": "car",
+       "x": 0.9,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Every row looked the same. Little Lily was tired, and the sun was hot.",
+   "headline": "ALL THE SAME",
+   "scene": [
+    {
+     "set": "street",
+     "time": "noon",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "sad",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "sun",
+       "x": 0.7,
+       "text": ""
+      },
+      {
+       "t": "car",
+       "x": -0.6,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "They walked up and down for half an hour, feeling hot and cross.",
+   "headline": "SO LONG",
+   "scene": [
+    {
+     "set": "road",
+     "time": "noon",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "angry",
+       "pose": "walk"
+      },
+      {
+       "who": 1,
+       "mood": "sad",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "clock",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "At last they found it. Then Lily said, Dad, next time take a photo of where we park.",
+   "headline": "LILY'S IDEA",
+   "scene": [
+    {
+     "set": "street",
+     "time": "noon",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "car",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    },
+    {
+     "set": "street",
+     "time": "noon",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.6,
+       "text": "PHOTO"
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Now Tom snaps the sign by his car every time. Finding it takes one minute.",
+   "headline": "ONE SNAP",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "sign",
+       "x": 0.6,
+       "text": "ROW B"
+      },
+      {
+       "t": "phone",
+       "x": -0.5,
+       "text": "ROW B"
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "laugh",
+       "pose": "walk"
+      },
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "car",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Take a quick photo of where you park, and share this with someone who always forgets.",
+   "headline": "SNAP IT",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Never Lose Your Parked Car Again 🚗",
+  "description": "Tom spends half an hour hunting for his car, until his daughter shares a simple phone habit.",
+  "tags": [
+   "phone tips",
+   "parking tips",
+   "smart habits",
+   "daily life hacks"
+  ]
+ },
+ "category": "story"
+}

@@ -1,0 +1,61 @@
+{
+ "id": "school-uniforms-both-sides",
+ "title": "School Uniforms",
+ "label": "UNIFORMS: HELPFUL OR TOO STRICT?",
+ "beats": [
+  {
+   "say": "School uniforms: helpful or too strict? Here are both sides, fairly.",
+   "headline": "UNIFORMS DEBATE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Supporters say uniforms make mornings easier and help kids feel equal, whatever clothes they have at home.",
+   "headline": "EASY AND EQUAL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Critics say clothes let kids show who they are, and uniforms can feel uncomfortable or limiting.",
+   "headline": "SHOW WHO YOU ARE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Both sides want kids to feel comfortable, confident, and ready to learn.",
+   "headline": "READY TO LEARN",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Some schools choose a simple dress code with a few colors and lots of personal choice.",
+   "headline": "SIMPLE DRESS CODE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Ask someone what they wore to school and how it felt. Share this with a friend.",
+   "headline": "ASK AND SHARE",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "School Uniforms: Both Sides Explained 👕",
+  "description": "A calm, balanced look at why some people like school uniforms and others do not. Plus a middle path some schools use.",
+  "tags": [
+   "school uniforms",
+   "school",
+   "parenting",
+   "both sides",
+   "family talk"
+  ]
+ },
+ "category": "society"
+}

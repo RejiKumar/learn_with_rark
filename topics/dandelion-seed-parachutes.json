@@ -1,0 +1,61 @@
+{
+ "id": "dandelion-seed-parachutes",
+ "title": "Dandelion Parachutes",
+ "label": "TINY PARACHUTES IN YOUR GARDEN",
+ "beats": [
+  {
+   "say": "A dandelion clock is really a crowd of tiny parachutes.",
+   "headline": "TINY PARACHUTES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "When the yellow flower fades, it turns into a fluffy white ball of seeds.",
+   "headline": "FLOWER TO FLUFF",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Each seed hangs below a soft tuft of fine, feathery hairs.",
+   "headline": "FEATHERY HAIRS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Those hairs catch the breeze and slow the fall, so seeds can drift a long way from home.",
+   "headline": "DRIFTING FAR",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Landing somewhere new gives each little plant space and light to grow.",
+   "headline": "ROOM TO GROW",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Find a dandelion clock, blow gently, and watch the parachutes sail. Then share this with someone curious!",
+   "headline": "BLOW AND WATCH",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Dandelion Seeds Are Tiny Parachutes 🌬️",
+  "description": "Each dandelion seed has a feathery tuft that catches the wind. This helps new plants spread far and find room to grow.",
+  "tags": [
+   "nature",
+   "plants",
+   "dandelion",
+   "seeds",
+   "science for kids"
+  ]
+ },
+ "category": "nature"
+}

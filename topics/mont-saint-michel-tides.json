@@ -1,0 +1,61 @@
+{
+ "id": "mont-saint-michel-tides",
+ "title": "Island Of Tides",
+ "label": "WHEN THE SEA MAKES AN ISLAND",
+ "beats": [
+  {
+   "say": "When the tide rises, this hilltop abbey becomes an island.",
+   "headline": "AN ISLAND ABBEY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Mont-Saint-Michel sits on a rocky island off the coast of Normandy, France.",
+   "headline": "NORMANDY, FRANCE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Monks began building the abbey centuries ago, stacking halls up the steep rock.",
+   "headline": "BUILT ON ROCK",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The tides here are among the strongest in Europe, racing across the sandy bay.",
+   "headline": "POWERFUL TIDES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "A raised road once blocked the sea, so it was replaced with a bridge that lets water flow.",
+   "headline": "A NEW BRIDGE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Visitors now walk or ride a shuttle across. Share this with someone who would love to visit.",
+   "headline": "SHARE THE JOURNEY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Abbey That Becomes an Island 🌊",
+  "description": "Little-known facts about Mont-Saint-Michel in France, its strong tides and the bridge that lets the sea flow freely again.",
+  "tags": [
+   "Mont-Saint-Michel",
+   "France",
+   "heritage",
+   "tides",
+   "architecture"
+  ]
+ },
+ "category": "heritage"
+}

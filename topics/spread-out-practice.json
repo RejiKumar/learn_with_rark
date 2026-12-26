@@ -1,0 +1,61 @@
+{
+ "id": "spread-out-practice",
+ "title": "Spread Out Practice",
+ "label": "STOP CRAMMING, TRY THIS",
+ "beats": [
+  {
+   "say": "Studying for hours in one go? There is a smarter way.",
+   "headline": "A SMARTER WAY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Our brains remember better when practice is spread out over several days.",
+   "headline": "SPREAD IT OUT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Short sessions with breaks in between beat one long cram the night before.",
+   "headline": "SHORT BEATS LONG",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Each time you come back, you have to work a little to recall it, and that effort helps it stick.",
+   "headline": "EFFORT HELPS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "This works for spelling, a new language, music, or any skill you want to keep.",
+   "headline": "WORKS FOR ANYTHING",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try a short review of something you learned yesterday. Then share this with a friend who is studying.",
+   "headline": "REVIEW TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Remember More By Studying Less At Once 📚",
+  "description": "Spreading practice over several days helps you remember more. Short, regular reviews beat last-minute cramming.",
+  "tags": [
+   "study tips",
+   "learning",
+   "memory",
+   "life skills",
+   "students"
+  ]
+ },
+ "category": "life"
+}

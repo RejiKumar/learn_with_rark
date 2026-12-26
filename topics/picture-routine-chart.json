@@ -1,0 +1,60 @@
+{
+ "id": "picture-routine-chart",
+ "title": "Picture Routine Chart",
+ "label": "STOP REPEATING MORNING REMINDERS",
+ "beats": [
+  {
+   "say": "Tired of repeating the same morning reminders every single day?",
+   "headline": "SAME REMINDERS?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Make a simple picture chart of your child's routine.",
+   "headline": "PICTURE CHART",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Draw or print small pictures: get dressed, eat breakfast, brush teeth, pack bag.",
+   "headline": "SMALL CLEAR STEPS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Put it at their eye level, near where the routine happens.",
+   "headline": "AT EYE LEVEL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Now, instead of nagging, you can ask: what does your chart say comes next? They check, and they feel in charge.",
+   "headline": "LET THEM LEAD",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Make a chart for one routine this week. And share this with a parent who needs calmer mornings.",
+   "headline": "TRY IT THIS WEEK",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Calmer Mornings With a Picture Chart 🌅",
+  "description": "A simple picture chart helps children follow their routine on their own. It means less nagging and more confidence for them.",
+  "tags": [
+   "good habits",
+   "parenting tips",
+   "morning routine",
+   "kids"
+  ]
+ },
+ "category": "kids"
+}

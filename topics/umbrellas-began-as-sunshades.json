@@ -1,0 +1,60 @@
+{
+ "id": "umbrellas-began-as-sunshades",
+ "title": "Umbrellas Began Sunny",
+ "label": "UMBRELLAS WERE FOR SUNSHINE",
+ "beats": [
+  {
+   "say": "Umbrellas were first made to block the sun, not the rain.",
+   "headline": "SUN NOT RAIN",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "In many ancient places, people carried shades to stay cool on hot days.",
+   "headline": "ANCIENT SUNSHADES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The name umbrella comes from an old word that means little shade.",
+   "headline": "LITTLE SHADE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Later, people learned to coat the cloth with wax or oil so water would roll off.",
+   "headline": "MADE WATERPROOF",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "At first, some people thought carrying one in the rain looked silly, but soon everyone wanted one.",
+   "headline": "FROM SILLY TO SMART",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Its first job was shade. Try using yours on a sunny day, and share this video with a friend.",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Umbrellas Were First Made for the Sun ☀️",
+  "description": "Umbrellas started as sunshades long before they kept us dry. Here is the simple story of how they changed.",
+  "tags": [
+   "umbrella history",
+   "everyday inventions",
+   "history facts",
+   "fun facts"
+  ]
+ },
+ "category": "history"
+}

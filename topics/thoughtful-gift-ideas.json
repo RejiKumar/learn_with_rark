@@ -1,0 +1,65 @@
+{
+ "id": "thoughtful-gift-ideas",
+ "title": "Gift Idea Helper",
+ "label": "GIFTS FOR HARD-TO-BUY PEOPLE",
+ "beats": [
+  {
+   "say": "Stuck finding a gift for someone who seems to have everything?",
+   "headline": "GIFT STUCK?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Open an AI chatbot and describe the person: their hobbies, what they enjoy, your budget.",
+   "headline": "DESCRIBE THEM",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Then type: suggest thoughtful gift ideas for this person, from simple to special.",
+   "headline": "TYPE THIS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "You get a mix of ideas, including experiences and handmade gifts, not just things to buy.",
+   "headline": "FRESH IDEAS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "AI can make mistakes, so check each idea and pick what fits the person you know best.",
+   "headline": "YOU KNOW BEST",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try it today for the next birthday coming up, and share this video with a friend.",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "prompt": "Suggest thoughtful gift ideas for this person, from simple to special.",
+ "reply": [
+  "Simple: a handwritten recipe book of family favourites.",
+  "Special: a day out doing their favourite hobby together."
+ ],
+ "youtube": {
+  "title": "Find the Perfect Gift With One AI Prompt 🎁",
+  "description": "Describe someone to an AI chatbot and get thoughtful gift ideas. You still know them best, so choose wisely.",
+  "tags": [
+   "ai tips",
+   "gift ideas",
+   "birthday",
+   "presents"
+  ]
+ },
+ "category": "ai"
+}

@@ -1,0 +1,60 @@
+{
+ "id": "finding-the-north-star",
+ "title": "Finding The North Star",
+ "label": "THE STAR THAT POINTS NORTH",
+ "beats": [
+  {
+   "say": "There is a star that barely moves all night long.",
+   "headline": "IT BARELY MOVES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "It is called the North Star, and people in the northern half of the world can see it.",
+   "headline": "THE NORTH STAR",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "As the Earth spins, other stars seem to circle slowly around it.",
+   "headline": "STARS CIRCLE IT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "To find it, look for the Big Dipper, a group of stars shaped like a ladle.",
+   "headline": "FIND THE BIG DIPPER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Follow the pair of stars at the end of its bowl, and they point toward the North Star.",
+   "headline": "FOLLOW THE POINTERS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "On a clear night, try finding it with someone you love. Then share this video.",
+   "headline": "TRY IT TONIGHT",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "How to Find the North Star ⭐",
+  "description": "The North Star stays almost still while other stars seem to circle it. Here is an easy way to find it using the Big Dipper.",
+  "tags": [
+   "north star",
+   "stargazing",
+   "astronomy",
+   "night sky"
+  ]
+ },
+ "category": "space"
+}

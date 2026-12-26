@@ -1,0 +1,60 @@
+{
+ "id": "make-a-birthday-song-with-ai",
+ "title": "AI Birthday Song",
+ "label": "MAKE A SONG WITH AI",
+ "beats": [
+  {
+   "say": "How do you make a fun birthday song with AI on your phone?",
+   "headline": "AI SONG MAKING",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Open a music tool like Suno, which turns your words and ideas into songs.",
+   "headline": "PICK A MUSIC TOOL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Write your own simple lyrics about the person, like their name and funny habits.",
+   "headline": "WRITE YOUR LYRICS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Describe the style you want, such as cheerful, acoustic or upbeat pop.",
+   "headline": "CHOOSE THE STYLE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Never ask it to copy a real singer's voice. AI can make mistakes, so listen first.",
+   "headline": "KEEP IT ORIGINAL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Make one short song today. Apps change, so check your app. Share this video with friends!",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Make a Fun Birthday Song With AI 🎵",
+  "description": "Use an AI music tool and your own lyrics to create a cheerful birthday song. Keep it original and listen before you share.",
+  "tags": [
+   "AI music",
+   "Suno",
+   "birthday song",
+   "AI tools"
+  ]
+ },
+ "category": "aiinfo"
+}

@@ -1,0 +1,61 @@
+{
+ "id": "konark-stone-chariot",
+ "title": "Konark Stone Chariot",
+ "label": "A TEMPLE SHAPED LIKE A CHARIOT",
+ "beats": [
+  {
+   "say": "This whole temple was built to look like a giant stone chariot.",
+   "headline": "A STONE CHARIOT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The Konark Sun Temple stands near the sea in Odisha, India.",
+   "headline": "KONARK, ODISHA",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Builders carved huge stone wheels along its base, and stone horses seem to pull it forward.",
+   "headline": "WHEELS AND HORSES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Guides show visitors how shadows falling on the wheel spokes can be read like a sundial.",
+   "headline": "READING THE SHADOWS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Every surface is covered with fine carvings of dancers, musicians, animals and daily life.",
+   "headline": "CARVED IN DETAIL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Today it is a World Heritage Site. Share this with someone who would love to visit.",
+   "headline": "SHARE THE WONDER",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Temple Built Like a Stone Chariot 🛕",
+  "description": "Little-known facts about the Konark Sun Temple in Odisha, India, and the carved stone wheels that give it its famous shape.",
+  "tags": [
+   "Konark Sun Temple",
+   "Odisha",
+   "Indian heritage",
+   "architecture",
+   "World Heritage"
+  ]
+ },
+ "category": "heritage"
+}

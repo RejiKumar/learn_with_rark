@@ -1,0 +1,60 @@
+{
+ "id": "saturns-icy-rings",
+ "title": "Saturn's Icy Rings",
+ "label": "SATURN'S RINGS AREN'T SOLID",
+ "beats": [
+  {
+   "say": "Saturn's beautiful rings are not solid. They are made of countless pieces.",
+   "headline": "NOT SOLID",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Most of the pieces are ice, with some rock and dust mixed in.",
+   "headline": "MOSTLY ICE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Some are as small as grains of sand, and some are as big as houses.",
+   "headline": "SAND TO HOUSES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "They all circle Saturn together, like a huge crowd of tiny moons.",
+   "headline": "CROWD OF MOONLETS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Sunlight bounces off the shiny ice, which is why the rings look so bright.",
+   "headline": "SHINY ICE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Next time you see a picture of Saturn, explain the rings to someone. And share this video!",
+   "headline": "TELL SOMEONE",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "What Saturn's Rings Are Made Of 🪐",
+  "description": "Saturn's rings are not solid at all. They are made of countless icy pieces circling the planet.",
+  "tags": [
+   "saturn",
+   "planets",
+   "space facts",
+   "astronomy"
+  ]
+ },
+ "category": "space"
+}

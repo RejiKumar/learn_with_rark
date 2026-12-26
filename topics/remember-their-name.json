@@ -1,0 +1,61 @@
+{
+ "id": "remember-their-name",
+ "title": "Remember Their Name",
+ "label": "NEVER FORGET A NAME AGAIN",
+ "beats": [
+  {
+   "say": "Forget names the moment you hear them? You are not alone.",
+   "headline": "FORGOT THEIR NAME?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "When you meet someone, use their name as you greet them.",
+   "headline": "USE IT RIGHT AWAY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Nice to meet you, Maya. Saying it out loud helps it stay in your mind.",
+   "headline": "SAY IT OUT LOUD",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Use it once more during the chat, and again when you say goodbye.",
+   "headline": "USE IT AGAIN",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "People feel noticed and valued when you remember their name. It is a small kindness.",
+   "headline": "A SMALL KINDNESS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Next time you meet someone, try using their name. Then share this with someone who meets lots of new people.",
+   "headline": "TRY IT NEXT TIME",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "A Simple Trick To Remember Names 👋",
+  "description": "Using someone's name when you meet them helps you remember it. It also makes people feel noticed and valued.",
+  "tags": [
+   "good manners",
+   "communication",
+   "remembering names",
+   "life skills",
+   "social skills"
+  ]
+ },
+ "category": "life"
+}

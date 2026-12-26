@@ -1,0 +1,65 @@
+{
+ "id": "trip-packing-list",
+ "title": "Never Forget Packing",
+ "label": "STOP FORGETTING THINGS",
+ "beats": [
+  {
+   "say": "Always forget something important when you pack for a trip?",
+   "headline": "FORGOT SOMETHING?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Before you pack, tell an AI chatbot where you are going and for how long.",
+   "headline": "DESCRIBE YOUR TRIP",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Then type: make me a simple packing list for this trip, grouped by type.",
+   "headline": "TYPE THIS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "You get clothes, toiletries, chargers and documents in neat little groups you can tick off.",
+   "headline": "TICK IT OFF",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "AI can make mistakes and does not know your needs, so check it and add your own items.",
+   "headline": "CHECK IT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try it today for your next trip, and share this video with someone who always overpacks.",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "prompt": "Make me a simple packing list for this trip, grouped by type.",
+ "reply": [
+  "Clothes: comfy shoes, a warm layer, a rain jacket.",
+  "Essentials: phone charger, toothbrush, travel documents."
+ ],
+ "youtube": {
+  "title": "Let AI Make Your Packing List ✈️",
+  "description": "Describe your trip to an AI chatbot and get a tidy packing list. Check it and add anything personal.",
+  "tags": [
+   "ai tips",
+   "travel",
+   "packing",
+   "travel hacks"
+  ]
+ },
+ "category": "ai"
+}

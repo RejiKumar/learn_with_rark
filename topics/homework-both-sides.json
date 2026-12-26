@@ -1,0 +1,61 @@
+{
+ "id": "homework-both-sides",
+ "title": "Homework Debate",
+ "label": "SHOULD KIDS GET HOMEWORK?",
+ "beats": [
+  {
+   "say": "Should kids get homework after a long school day? People really disagree.",
+   "headline": "HOMEWORK OR NOT?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Some say homework helps kids practice, build good habits, and show families what they are learning.",
+   "headline": "PRACTICE AND HABITS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Others say kids need free time to play, rest, read for fun, and be with family.",
+   "headline": "TIME TO REST",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Both sides want children who learn well and grow up happy and curious.",
+   "headline": "SHARED GOAL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "A middle path is short, useful tasks that kids can finish without stress or tears.",
+   "headline": "SHORT AND USEFUL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Tonight, ask a child what homework feels like for them. Share this with a parent friend.",
+   "headline": "ASK AND SHARE",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Should Kids Get Homework? Both Sides 📚",
+  "description": "A fair, simple look at why people support homework and why others question it. No sides taken, just ideas to talk about.",
+  "tags": [
+   "homework",
+   "parenting",
+   "school",
+   "family talk",
+   "both sides"
+  ]
+ },
+ "category": "society"
+}

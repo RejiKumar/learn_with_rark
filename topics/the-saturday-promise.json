@@ -1,0 +1,257 @@
+{
+ "id": "the-saturday-promise",
+ "title": "The Saturday Promise",
+ "label": "PARK OR PROMISE?",
+ "cast": [
+  {
+   "name": "Omar",
+   "kind": "boy"
+  },
+  {
+   "name": "Rose",
+   "kind": "granny"
+  },
+  {
+   "name": "Ben",
+   "kind": "boy"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Omar promised Granny he would help plant her garden on Saturday.",
+   "headline": "A PROMISE",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "calendar",
+       "x": 0.6,
+       "text": "SAT"
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "On Saturday morning, his friend Ben called. Come to the park, everyone is playing!",
+   "headline": "BEN CALLS",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "BEN"
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 2,
+       "mood": "laugh",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "sun",
+       "x": 0.7,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Omar really wanted to go. But he looked at the calendar and remembered his promise.",
+   "headline": "HE REMEMBERS",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "calendar",
+       "x": 0.6,
+       "text": "SAT"
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "He told Ben, I gave my word. Maybe this afternoon.",
+   "headline": "MY WORD",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "LATER"
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "They planted flowers all morning and laughed a lot. Then Granny walked him to the park.",
+   "headline": "BOTH WIN",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "laugh",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "sun",
+       "x": 0.7,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "park",
+     "time": "noon",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "walk"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "walk"
+      },
+      {
+       "who": 2,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "A kept promise shows people they can trust you, so share this with someone who keeps theirs.",
+   "headline": "KEEP YOUR WORD",
+   "scene": [
+    {
+     "set": "park",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "He Chose His Promise Over Play 🌻",
+  "description": "Omar is invited to the park on the day he promised to help his granny. What he does next is worth sharing.",
+  "tags": [
+   "keeping promises",
+   "kids values",
+   "family story",
+   "kindness"
+  ]
+ },
+ "category": "story"
+}

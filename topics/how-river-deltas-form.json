@@ -1,0 +1,61 @@
+{
+ "id": "how-river-deltas-form",
+ "title": "Rivers Build Land",
+ "label": "THIS RIVER MAKES NEW LAND",
+ "beats": [
+  {
+   "say": "Some rivers build brand new land, right where they meet the sea.",
+   "headline": "RIVERS BUILD LAND",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "As a river flows, it carries tiny bits of sand, mud and soil.",
+   "headline": "CARRYING TINY BITS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "When it reaches the calm sea, the water slows down and drops them.",
+   "headline": "SLOW WATER DROPS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Over a very long time, those bits pile up into flat, fan-shaped land called a delta.",
+   "headline": "MEET THE DELTA",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The river splits into many small channels, and the rich soil is great for farming.",
+   "headline": "RICH FARMING SOIL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Find a river mouth on a map and look for its fan shape. Share this with a curious friend!",
+   "headline": "FIND A FAN",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "How Rivers Build Brand New Land 🌊",
+  "description": "Rivers carry mud and sand to the sea and slowly build new land called a delta. Here is how it happens.",
+  "tags": [
+   "geography",
+   "rivers",
+   "delta",
+   "earth science",
+   "learning"
+  ]
+ },
+ "category": "geography"
+}

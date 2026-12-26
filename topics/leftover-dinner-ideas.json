@@ -1,0 +1,65 @@
+{
+ "id": "leftover-dinner-ideas",
+ "title": "Fridge Leftover Dinner",
+ "label": "DINNER FROM WHAT YOU HAVE",
+ "beats": [
+  {
+   "say": "Staring at a half-empty fridge with no idea what to cook tonight?",
+   "headline": "NOTHING TO COOK?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Open an AI chatbot and type: suggest a simple dinner using only these foods, then list what you have.",
+   "headline": "TYPE THIS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "It will suggest easy dishes and the steps, using what is already in your kitchen.",
+   "headline": "EASY RECIPES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Ask for something quicker, milder, or kid friendly if the first idea does not fit.",
+   "headline": "ADJUST IT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "AI can make mistakes, so check cooking times and use your own common sense.",
+   "headline": "CHECK IT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try it today before your next shop, and share this video with a friend who hates wasting food.",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "prompt": "Suggest a simple dinner using only these foods: eggs, rice, spinach.",
+ "reply": [
+  "Try spinach fried rice with scrambled egg.",
+  "Cook the rice, stir in the spinach, then add the egg."
+ ],
+ "youtube": {
+  "title": "Turn Your Leftovers Into Dinner With AI 🍳",
+  "description": "Tell an AI chatbot what is in your fridge and get a simple dinner idea. Always check cooking times yourself.",
+  "tags": [
+   "ai tips",
+   "cooking",
+   "leftovers",
+   "food waste"
+  ]
+ },
+ "category": "ai"
+}

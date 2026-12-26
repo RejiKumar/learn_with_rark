@@ -1,0 +1,61 @@
+{
+ "id": "why-metal-feels-colder",
+ "title": "Metal Feels Colder",
+ "label": "SAME ROOM, DIFFERENT FEEL",
+ "beats": [
+  {
+   "say": "Touch a metal spoon and a wooden spoon. Why does metal feel colder?",
+   "headline": "COLD METAL?",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Here is the surprise. If they sit in the same room, they are the same temperature.",
+   "headline": "SAME TEMPERATURE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Your skin does not sense temperature directly. It senses how fast heat leaves your hand.",
+   "headline": "SKIN SENSES FLOW",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Metal is a good conductor. It pulls warmth away from your skin very quickly.",
+   "headline": "METAL PULLS HEAT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Wood is a poor conductor. It holds heat near your hand, so it feels warmer.",
+   "headline": "WOOD HOLDS HEAT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try it with a spoon and a wooden board at home. Then share this with someone curious.",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why Does Metal Feel Colder Than Wood? 🥄",
+  "description": "Metal and wood in the same room are the same temperature, so why does metal feel colder? It is all about how fast heat leaves your hand.",
+  "tags": [
+   "everyday science",
+   "heat",
+   "science for kids",
+   "family learning",
+   "why things happen"
+  ]
+ },
+ "category": "science"
+}
