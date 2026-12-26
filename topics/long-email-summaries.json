@@ -1,0 +1,60 @@
+{
+ "id": "long-email-summaries",
+ "title": "Long Email Summaries",
+ "label": "LET AI SHORTEN LONG EMAILS",
+ "beats": [
+  {
+   "say": "Too many long emails? Here's how AI can sum them up on your phone.",
+   "headline": "TOO MANY EMAILS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Many email and message apps now have a small AI button, often a sparkle icon.",
+   "headline": "FIND THE SPARKLE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Open a long email or busy group chat, then tap it and choose summarize.",
+   "headline": "TAP SUMMARIZE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "You get the main points in a few short lines, so you can reply faster.",
+   "headline": "MAIN POINTS FAST",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "AI can make mistakes, so read the original before acting on dates or plans.",
+   "headline": "CHECK THE ORIGINAL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try it today on a long email. Apps change, so check yours. Please share this video!",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Let AI Sum Up Your Long Emails 📧",
+  "description": "Many email and chat apps can now sum up long messages for you. Here's how to find the button and use it wisely.",
+  "tags": [
+   "AI tips",
+   "email summary",
+   "phone tips",
+   "AI in apps"
+  ]
+ },
+ "category": "aiinfo"
+}

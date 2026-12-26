@@ -1,0 +1,60 @@
+{
+ "id": "describe-your-video",
+ "title": "Describe Your Video",
+ "label": "TURN WORDS INTO A VIDEO",
+ "beats": [
+  {
+   "say": "Want AI to make a short video clip? Here's how to describe it.",
+   "headline": "WORDS TO VIDEO",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Open a video maker app like Kling, which turns your written words into moving scenes.",
+   "headline": "OPEN KLING",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Say who or what is in it, where it happens, and what moves.",
+   "headline": "WHO, WHERE, WHAT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Add the look you want, like a slow camera, bright cartoon, or calm evening light.",
+   "headline": "ADD THE LOOK",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "AI can make mistakes, like odd hands, so watch it and tweak your words, then try again.",
+   "headline": "TWEAK AND RETRY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try a cute pet scene today. Apps change, so check the app. And share this video!",
+   "headline": "MAKE ONE TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "How to Describe a Video for AI to Make 🎬",
+  "description": "AI video apps turn your words into short clips. Learn what to write so your video comes out the way you pictured it.",
+  "tags": [
+   "AI video",
+   "Kling",
+   "text to video",
+   "phone tips"
+  ]
+ },
+ "category": "aiinfo"
+}

@@ -1,0 +1,61 @@
+{
+ "id": "event-poster-maker",
+ "title": "Event Poster Maker",
+ "label": "MAKE A POSTER WITH AI",
+ "beats": [
+  {
+   "say": "Need a poster for a bake sale? AI can help you design it.",
+   "headline": "POSTER IN MINUTES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Open a design app like Canva and look for its AI design or magic tools.",
+   "headline": "OPEN CANVA",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Type what the event is, the date, the place, and the mood you want.",
+   "headline": "DESCRIBE THE EVENT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Pick a design you like, then tap any words or pictures to change them.",
+   "headline": "PICK AND EDIT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "AI can make mistakes, so read every word and check the spelling before printing.",
+   "headline": "CHECK EVERY WORD",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try making a poster today. Apps change, so check your app. Then share this video with friends!",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Make an Event Poster with AI on Your Phone 🎨",
+  "description": "Design apps with AI can turn a few details into a ready poster. Here's how to make one and check it before you print.",
+  "tags": [
+   "Canva",
+   "AI design",
+   "poster maker",
+   "phone tips",
+   "AI tips"
+  ]
+ },
+ "category": "aiinfo"
+}
