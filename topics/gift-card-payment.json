@@ -1,0 +1,245 @@
+{
+ "id": "gift-card-payment",
+ "title": "Gift Card Payment",
+ "label": "PAY YOUR BILL WITH GIFT CARDS?",
+ "cast": [
+  {
+   "name": "Maya",
+   "kind": "woman"
+  },
+  {
+   "name": "Tom",
+   "kind": "man"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Maya got a call saying her power would be cut in one hour.",
+   "headline": "URGENT CALL",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "1 HOUR"
+      },
+      {
+       "t": "bulb",
+       "x": -0.6,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The caller said, pay now with gift cards, and read me the codes.",
+   "headline": "GIFT CARDS?",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "PAY"
+      },
+      {
+       "t": "gift",
+       "x": -0.5,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Worried, Maya rushed to the shop to buy the cards.",
+   "headline": "RUSHING",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "money",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "shop",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "gift",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The shopkeeper, Tom, said gently, real companies never ask for gift cards. Call the number on your bill.",
+   "headline": "IT'S A TRICK",
+   "scene": [
+    {
+     "set": "shop",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "sign",
+       "x": 0.7,
+       "text": "NO GIFT CARDS"
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Maya called the real number. Her bill was paid, and the lights stayed on.",
+   "headline": "ALL FINE",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "PAID"
+      },
+      {
+       "t": "bulb",
+       "x": -0.6,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "If someone asks you to pay with gift cards, it is a trick, so hang up. Share this to protect a friend.",
+   "headline": "HANG UP",
+   "scene": [
+    {
+     "set": "shop",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Pay Your Bill With Gift Cards? Never! 🎁",
+  "description": "A scary call tells Maya to pay her bill with gift cards. A kind shopkeeper shows her the simple way to check.",
+  "tags": [
+   "scam awareness",
+   "gift card scam",
+   "phone scam",
+   "money tips"
+  ]
+ },
+ "category": "story"
+}

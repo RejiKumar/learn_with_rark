@@ -1,0 +1,239 @@
+{
+ "id": "lock-screen-note",
+ "title": "Lock Screen Note",
+ "label": "HER LOST PHONE CAME BACK",
+ "cast": [
+  {
+   "name": "Rosa",
+   "kind": "granny"
+  },
+  {
+   "name": "Ben",
+   "kind": "man"
+  },
+  {
+   "name": "Kim",
+   "kind": "woman"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Granny Rosa left her phone on the bus seat and did not notice.",
+   "headline": "LEFT BEHIND",
+   "scene": [
+    {
+     "set": "bus_in",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": -0.5,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "A kind woman named Kim found it, but the screen was locked.",
+   "headline": "LOCKED",
+   "scene": [
+    {
+     "set": "bus_in",
+     "time": "day",
+     "chars": [
+      {
+       "who": 2,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.4,
+       "text": ""
+      },
+      {
+       "t": "lock",
+       "x": -0.5,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Then she saw a short note on the lock screen: if found, call Ben.",
+   "headline": "A NOTE",
+   "scene": [
+    {
+     "set": "bus_in",
+     "time": "day",
+     "chars": [
+      {
+       "who": 2,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.4,
+       "text": "Call Ben"
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Last month, Rosa's son Ben had set that picture, with his number on it.",
+   "headline": "SMART SON",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.0,
+       "text": "Call Ben"
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Kim called him, and by evening, the phone was back in Rosa's hand.",
+   "headline": "BACK HOME",
+   "scene": [
+    {
+     "set": "street",
+     "time": "noon",
+     "chars": [
+      {
+       "who": 2,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "Ben"
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "laugh",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Put a contact number on your lock screen so honest people can return your phone. Share this with your family.",
+   "headline": "ADD A NOTE",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "One Note Brought Granny's Phone Back 📱",
+  "description": "Granny Rosa loses her phone on the bus. A simple note on her lock screen helps a kind stranger return it.",
+  "tags": [
+   "phone tips",
+   "lock screen",
+   "lost phone",
+   "tech habits"
+  ]
+ },
+ "category": "story"
+}

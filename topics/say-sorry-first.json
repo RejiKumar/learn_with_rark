@@ -1,0 +1,236 @@
+{
+ "id": "say-sorry-first",
+ "title": "Say Sorry First",
+ "label": "WHO WILL SAY SORRY FIRST?",
+ "cast": [
+  {
+   "name": "Leo",
+   "kind": "boy"
+  },
+  {
+   "name": "Sam",
+   "kind": "boy"
+  },
+  {
+   "name": "Nana",
+   "kind": "granny"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Leo and Sam argued over a football game and stopped talking.",
+   "headline": "BIG ARGUMENT",
+   "scene": [
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "angry",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "angry",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "cross"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Every day at school, each boy waited for the other to say sorry.",
+   "headline": "WAITING",
+   "scene": [
+    {
+     "set": "class",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "sad",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "sad",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "calendar",
+       "x": 0.7,
+       "text": "DAY 5"
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Leo felt lonely. At home, Nana asked him what was wrong.",
+   "headline": "FEELING LONELY",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "sad",
+       "pose": "stand"
+      },
+      {
+       "who": 2,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "cup",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Nana smiled and said, the brave friend is the one who says sorry first.",
+   "headline": "BE BRAVE",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 2,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Next morning, Leo said sorry. Sam laughed, said sorry too, and they played together again.",
+   "headline": "FRIENDS AGAIN",
+   "scene": [
+    {
+     "set": "class",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "tick"
+    },
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "laugh",
+       "pose": "walk"
+      },
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "sun",
+       "x": 0.7,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Saying sorry first is not losing, it is how friendships get fixed. Share this with a friend you miss.",
+   "headline": "SORRY FIRST",
+   "scene": [
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Brave Friend Says Sorry First 🤝",
+  "description": "Two friends stop talking after a silly argument. A wise granny shows that saying sorry first is the brave choice.",
+  "tags": [
+   "kindness",
+   "friendship",
+   "kids story",
+   "life lessons"
+  ]
+ },
+ "category": "story"
+}

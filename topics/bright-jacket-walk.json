@@ -1,0 +1,234 @@
+{
+ "id": "bright-jacket-walk",
+ "title": "Bright Jacket Walk",
+ "label": "DRIVERS COULD NOT SEE HIM",
+ "cast": [
+  {
+   "name": "Arun",
+   "kind": "elder"
+  },
+  {
+   "name": "Priya",
+   "kind": "girl"
+  },
+  {
+   "name": "Dev",
+   "kind": "man"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Grandpa Arun loved his evening walks, always in his dark brown coat.",
+   "headline": "EVENING WALK",
+   "scene": [
+    {
+     "set": "street",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "moon",
+       "x": 0.7,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "One evening, a driver stopped later than he should at the crossing.",
+   "headline": "TOO CLOSE",
+   "scene": [
+    {
+     "set": "road",
+     "time": "night",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "car",
+       "x": -0.6,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The driver smiled kindly and said, sir, in that coat, I barely saw you.",
+   "headline": "HARD TO SEE",
+   "scene": [
+    {
+     "set": "road",
+     "time": "night",
+     "chars": [
+      {
+       "who": 2,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "car",
+       "x": -0.8,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "At home, his granddaughter Priya gave him a bright yellow jacket and a little light.",
+   "headline": "BRIGHT GIFT",
+   "scene": [
+    {
+     "set": "home",
+     "time": "night",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "gift",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Now cars slow down for him from far away, and Priya waves him off happily.",
+   "headline": "SEEN EARLY",
+   "scene": [
+    {
+     "set": "road",
+     "time": "night",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "car",
+       "x": -0.7,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    },
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "When you walk in the dark, wear something bright so drivers can see you. Share this with someone who walks at night.",
+   "headline": "WEAR BRIGHT",
+   "scene": [
+    {
+     "set": "street",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Grandpa's Night Walks Got Safer 🌙",
+  "description": "A grandpa learns that dark clothes are hard to see at night. One bright jacket helps drivers spot him early.",
+  "tags": [
+   "road safety",
+   "night walking",
+   "family story",
+   "safety tips"
+  ]
+ },
+ "category": "story"
+}
