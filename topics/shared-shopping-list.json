@@ -1,0 +1,221 @@
+{
+ "id": "shared-shopping-list",
+ "title": "Shared Shopping List",
+ "label": "FOUR MILKS, ZERO BREAD",
+ "cast": [
+  {
+   "name": "Raj",
+   "kind": "man"
+  },
+  {
+   "name": "Priya",
+   "kind": "woman"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Raj came home with milk, and so did his wife Priya. Again.",
+   "headline": "MILK AGAIN",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "bag",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Now they had four bottles of milk, but nobody had bought any bread.",
+   "headline": "NO BREAD",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "cross",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "cross"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "This kept happening every week. Money was wasted, and the fridge was always full of the wrong things.",
+   "headline": "WASTED MONEY",
+   "scene": [
+    {
+     "set": "shop",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "money",
+       "x": 0.5,
+       "text": ""
+      },
+      {
+       "t": "calendar",
+       "x": -0.5,
+       "text": "WEEKLY"
+      }
+     ],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "So Priya made one shared shopping list on both their phones. Anyone could add or tick things off.",
+   "headline": "ONE LIST",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "LIST"
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Next time, Raj saw milk already ticked, so he bought bread instead.",
+   "headline": "BREAD BOUGHT",
+   "scene": [
+    {
+     "set": "market",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "MILK ✓"
+      },
+      {
+       "t": "tick",
+       "x": -0.5,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "A shared list on your phone saves money and stops double buying. Share this with your family.",
+   "headline": "SHARE THE LIST",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "laugh",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Four Milks and No Bread? Try This 🛒",
+  "description": "Raj and Priya keep buying the same things twice. A shared list on their phones fixes it.",
+  "tags": [
+   "shopping list",
+   "phone tips",
+   "save money",
+   "family"
+  ]
+ },
+ "category": "story"
+}

@@ -1,0 +1,217 @@
+{
+ "id": "an-empty-seat",
+ "title": "An Empty Seat",
+ "label": "SHE SAT ALONE AT LUNCH",
+ "cast": [
+  {
+   "name": "Lily",
+   "kind": "girl"
+  },
+  {
+   "name": "Ava",
+   "kind": "girl"
+  }
+ ],
+ "beats": [
+  {
+   "say": "On her first day, Lily sat alone at lunch with nobody to talk to.",
+   "headline": "ALL ALONE",
+   "scene": [
+    {
+     "set": "class",
+     "time": "noon",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "sad",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "cup",
+       "x": 0.4,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Ava saw her from across the room. Her friends were laughing, but Lily looked down.",
+   "headline": "AVA NOTICES",
+   "scene": [
+    {
+     "set": "class",
+     "time": "noon",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "question"
+    },
+    {
+     "set": "class",
+     "time": "noon",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "sad",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Ava felt shy too, but she walked over and said, 'Want to sit with us?'",
+   "headline": "BE BRAVE",
+   "scene": [
+    {
+     "set": "class",
+     "time": "noon",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "walk"
+      },
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Lily's face lit up. She smiled and carried her lunch to Ava's table.",
+   "headline": "BIG SMILE",
+   "scene": [
+    {
+     "set": "class",
+     "time": "noon",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "walk"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "cup",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Soon the two girls walked home together every day, best friends.",
+   "headline": "BEST FRIENDS",
+   "scene": [
+    {
+     "set": "street",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "laugh",
+       "pose": "walk"
+      },
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "bag",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "One small invitation can change someone's whole day. Share this to spread a little kindness.",
+   "headline": "INVITE SOMEONE",
+   "scene": [
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "She Sat Alone Until One Girl Said This 💛",
+  "description": "A shy girl invites a new classmate to lunch. One small act of kindness starts a friendship.",
+  "tags": [
+   "kindness",
+   "friendship",
+   "school",
+   "kids values"
+  ]
+ },
+ "category": "story"
+}

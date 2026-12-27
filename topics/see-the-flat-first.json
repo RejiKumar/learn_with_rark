@@ -1,0 +1,226 @@
+{
+ "id": "see-the-flat-first",
+ "title": "See It Before Paying",
+ "label": "THIS CHEAP FLAT WAS FAKE",
+ "cast": [
+  {
+   "name": "Sam",
+   "kind": "man"
+  },
+  {
+   "name": "Nora",
+   "kind": "woman"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Sam found a lovely flat online, and the rent was very cheap.",
+   "headline": "TOO CHEAP?",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "FLAT"
+      },
+      {
+       "t": "house",
+       "x": -0.5,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The owner said, 'Many people want it. Send the deposit today and I will post the keys.'",
+   "headline": "PAY TODAY",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "PAY NOW"
+      },
+      {
+       "t": "key",
+       "x": -0.5,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Sam had his phone ready to pay. Then his friend Nora said, 'Wait. Have you seen it?'",
+   "headline": "WAIT!",
+   "scene": [
+    {
+     "set": "shop",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "money",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Sam asked to visit first. The owner stopped replying, and the photos were from another flat.",
+   "headline": "FAKE FLAT",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "NO REPLY"
+      }
+     ],
+     "badge": "cross"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Sam kept his money and found a real home a few weeks later.",
+   "headline": "MONEY SAFE",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "house",
+       "x": 0.6,
+       "text": ""
+      },
+      {
+       "t": "key",
+       "x": -0.5,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Never pay for a home you have not seen in person. Share this to protect a friend.",
+   "headline": "SEE IT FIRST",
+   "scene": [
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "laugh",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "sign",
+       "x": 0.6,
+       "text": "VISIT FIRST"
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "He Almost Paid for a Flat That Didn't Exist 🏠",
+  "description": "Sam nearly sends a deposit for a cheap flat online. One simple habit saves his money.",
+  "tags": [
+   "rental scam",
+   "money tips",
+   "scam awareness",
+   "renting"
+  ]
+ },
+ "category": "story"
+}

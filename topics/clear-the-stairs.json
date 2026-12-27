@@ -1,0 +1,226 @@
+{
+ "id": "clear-the-stairs",
+ "title": "Clear The Stairs",
+ "label": "ONE SHOE ON THE STAIRS",
+ "cast": [
+  {
+   "name": "Mia",
+   "kind": "girl"
+  },
+  {
+   "name": "Rose",
+   "kind": "granny"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Mia always dropped her shoes right on the stairs after school.",
+   "headline": "SHOES DROPPED",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "bag",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "walk"
+      }
+     ],
+     "props": [],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "That evening, Granny Rose came down carrying a basket of warm laundry.",
+   "headline": "ARMS FULL",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "bag",
+       "x": 0.3,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "She could not see her feet, and she wobbled on a shoe. She grabbed the rail just in time.",
+   "headline": "WOBBLE!",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "shock",
+       "pose": "scared"
+      }
+     ],
+     "props": [
+      {
+       "t": "alert",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Mia ran over, shaking. Granny was fine, but Mia felt awful.",
+   "headline": "SO SORRY",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "none"
+    },
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "sad",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "From that day, Mia put her shoes on the rack by the door, every single time.",
+   "headline": "NEW HABIT",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "tick",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Keep stairs and walkways clear, because tiny things cause big trips. Share this with someone you love.",
+   "headline": "KEEP IT CLEAR",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "laugh",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "One Shoe Almost Caused a Fall 👟",
+  "description": "Mia learns why clear stairs keep the whole family safe. A tiny habit that prevents big trips.",
+  "tags": [
+   "home safety",
+   "family",
+   "kids lesson",
+   "good habits"
+  ]
+ },
+ "category": "story"
+}
