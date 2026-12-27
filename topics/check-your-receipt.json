@@ -1,0 +1,239 @@
+{
+ "id": "check-your-receipt",
+ "title": "Check The Receipt",
+ "label": "HE PAID FOR MILK TWICE",
+ "cast": [
+  {
+   "name": "Leo",
+   "kind": "man"
+  },
+  {
+   "name": "Nina",
+   "kind": "woman"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Leo was in a hurry at the shop and almost skipped his receipt.",
+   "headline": "IN A HURRY",
+   "scene": [
+    {
+     "set": "shop",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "walk"
+      },
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "bag",
+       "x": -0.5,
+       "text": ""
+      },
+      {
+       "t": "clock",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "At home, he glanced at it and frowned. The milk was on there twice.",
+   "headline": "TWICE?",
+   "scene": [
+    {
+     "set": "home",
+     "time": "night",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "board",
+       "x": 0.5,
+       "text": "MILK|MILK|BREAD"
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "He had paid for two bottles but only carried one home.",
+   "headline": "ONLY ONE",
+   "scene": [
+    {
+     "set": "home",
+     "time": "night",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "sad",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "bag",
+       "x": -0.5,
+       "text": ""
+      },
+      {
+       "t": "money",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "cross"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The next morning, he took the receipt back and showed Nina at the counter.",
+   "headline": "GO BACK",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "sun",
+       "x": 0.7,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "shop",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Nina smiled, said sorry for the mix up, and gave his money back.",
+   "headline": "MONEY BACK",
+   "scene": [
+    {
+     "set": "shop",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "money",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Always check your receipt before you leave the shop, because small mistakes add up. Share this with a friend!",
+   "headline": "CHECK IT",
+   "scene": [
+    {
+     "set": "market",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "laugh",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "sign",
+       "x": 0.6,
+       "text": "CHECK YOUR RECEIPT"
+      },
+      {
+       "t": "heart",
+       "x": -0.6,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Always Check Your Receipt Before Leaving 🧾",
+  "description": "Leo almost lost money to a simple shop mistake. One quick look at the receipt saved it.",
+  "tags": [
+   "money tips",
+   "shopping",
+   "save money",
+   "receipt"
+  ]
+ },
+ "category": "story"
+}

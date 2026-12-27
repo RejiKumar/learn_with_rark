@@ -1,0 +1,278 @@
+{
+ "id": "shared-family-calendar",
+ "title": "Shared Family Calendar",
+ "label": "TWO PLANS, ONE SATURDAY",
+ "cast": [
+  {
+   "name": "Raj",
+   "kind": "man"
+  },
+  {
+   "name": "Lila",
+   "kind": "woman"
+  },
+  {
+   "name": "Tia",
+   "kind": "girl"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Raj and Lila both planned something big for the same Saturday.",
+   "headline": "SAME DAY",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "calendar",
+       "x": 0.0,
+       "text": "SAT"
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Raj promised a picnic in the park. Lila booked a visit to Grandma.",
+   "headline": "TWO PLANS",
+   "scene": [
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "sun",
+       "x": 0.7,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "office",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "BOOKED"
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "When Saturday came, everyone was ready to go two different ways, and Tia looked confused.",
+   "headline": "WHICH WAY?",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      },
+      {
+       "who": 2,
+       "mood": "worry",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "car",
+       "x": 0.8,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "So Lila made a shared calendar on their phones, where every plan appears for the whole family.",
+   "headline": "SHARE IT",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.0,
+       "text": "FAMILY"
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Now they add plans the moment they make them, and next Saturday was a picnic, then Grandma.",
+   "headline": "BOTH PLANS",
+   "scene": [
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 2,
+       "mood": "laugh",
+       "pose": "wave"
+      },
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "sun",
+       "x": 0.7,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "road",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 2,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "car",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "A shared family calendar stops plans from clashing. Share this with your busy family!",
+   "headline": "NO CLASH",
+   "scene": [
+    {
+     "set": "home",
+     "time": "night",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 2,
+       "mood": "laugh",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Stop Family Plan Clashes With One Calendar 📅",
+  "description": "Raj and Lila planned two things for the same day. A shared phone calendar fixed it for good.",
+  "tags": [
+   "family tips",
+   "phone tips",
+   "shared calendar",
+   "technology"
+  ]
+ },
+ "category": "story"
+}

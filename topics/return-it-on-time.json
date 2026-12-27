@@ -1,0 +1,235 @@
+{
+ "id": "return-it-on-time",
+ "title": "Return It On Time",
+ "label": "HE FORGOT HIS FRIEND'S BOOK",
+ "cast": [
+  {
+   "name": "Sam",
+   "kind": "boy"
+  },
+  {
+   "name": "Ali",
+   "kind": "boy"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Sam borrowed his friend Ali's favourite storybook and promised to return it Friday.",
+   "headline": "A PROMISE",
+   "scene": [
+    {
+     "set": "class",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "calendar",
+       "x": 0.6,
+       "text": "FRI"
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Friday came, but Sam was busy playing, and the book stayed under his bed.",
+   "headline": "FORGOTTEN",
+   "scene": [
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "laugh",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "calendar",
+       "x": 0.6,
+       "text": "FRI"
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "home",
+     "time": "night",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "sleep",
+       "pose": "sleep"
+      }
+     ],
+     "props": [
+      {
+       "t": "zzz",
+       "x": 0.4,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "On Monday, Ali looked sad. He wanted to read it to his little sister.",
+   "headline": "ALI IS SAD",
+   "scene": [
+    {
+     "set": "class",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "sad",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "calendar",
+       "x": 0.6,
+       "text": "MON"
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Sam felt bad. That evening, he found the book and wiped off the dust.",
+   "headline": "MAKE IT RIGHT",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "sad",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "bulb",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "He gave it back with a note saying sorry, and Ali smiled and hugged him.",
+   "headline": "FRIENDS AGAIN",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "gift",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "When you borrow something, return it on time, and people will trust you. Share this story!",
+   "headline": "RETURN IT",
+   "scene": [
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Borrow It, Then Return It On Time 📚",
+  "description": "Sam forgot to give back his friend's favourite book. A small story about keeping your word.",
+  "tags": [
+   "kindness",
+   "kids values",
+   "friendship",
+   "keep promises"
+  ]
+ },
+ "category": "story"
+}

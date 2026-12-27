@@ -1,0 +1,247 @@
+{
+ "id": "wipe-spills-right-away",
+ "title": "Wipe Spills Now",
+ "label": "SHE LEFT THE SPILL THERE",
+ "cast": [
+  {
+   "name": "Mia",
+   "kind": "girl"
+  },
+  {
+   "name": "Rose",
+   "kind": "granny"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Mia spilled her juice on the kitchen floor and just walked away.",
+   "headline": "SPILLED JUICE",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "cup",
+       "x": 0.4,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "walk"
+      }
+     ],
+     "props": [],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "She thought, I will clean it later, after my cartoon is finished.",
+   "headline": "LATER?",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "clock",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Just then, Granny Rose came in slowly, carrying a tray of cups, not looking down.",
+   "headline": "GRANNY COMING",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "cup",
+       "x": -0.4,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "walk"
+      }
+     ],
+     "props": [],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Mia jumped up and shouted, stop, Granny, the floor is wet and slippery!",
+   "headline": "STOP!",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "alert",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Granny stepped around it safely, and together they wiped the floor until it was dry.",
+   "headline": "ALL DRY",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "tick",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Wipe up spills right away, so nobody slips and falls. Please share this with your family!",
+   "headline": "WIPE IT NOW",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "laugh",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "board",
+       "x": 0.6,
+       "text": "SPILL?|WIPE IT|RIGHT AWAY"
+      },
+      {
+       "t": "heart",
+       "x": -0.6,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why You Should Wipe Spills Right Away 💧",
+  "description": "Mia leaves a juice spill on the floor until Granny walks in. A small habit that keeps the whole family safe.",
+  "tags": [
+   "home safety",
+   "family",
+   "kids lessons",
+   "cartoon story"
+  ]
+ },
+ "category": "story"
+}
