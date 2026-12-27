@@ -1,0 +1,74 @@
+{
+ "id": "0-news-20261227-phone-updates-more-often",
+ "title": "Update More Often",
+ "label": "YOUR PHONE WANTS UPDATES",
+ "item": 28,
+ "beats": [
+  {
+   "say": "Your phone is about to ask for updates more often. Here's why.",
+   "headline": "MORE UPDATES",
+   "footage": "hands holding smartphone",
+   "visual": {
+    "type": "phone",
+    "title": "MORE UPDATES"
+   }
+  },
+  {
+   "say": "AI tools are now helping find software flaws much faster than before.",
+   "headline": "AI FINDS FLAWS",
+   "footage": "laptop code desk",
+   "visual": {
+    "type": "phone",
+    "title": "AI FINDS FLAWS"
+   }
+  },
+  {
+   "say": "So Apple, Google and other phone makers are changing how their updates work.",
+   "headline": "UPDATES CHANGING",
+   "footage": "phones on table",
+   "visual": {
+    "type": "phone",
+    "title": "UPDATES CHANGING"
+   }
+  },
+  {
+   "say": "Fair warning: it may get a little more annoying.",
+   "headline": "MAY GET ANNOYING",
+   "footage": "person sighing phone",
+   "visual": {
+    "type": "phone",
+    "title": "MAY GET ANNOYING"
+   }
+  },
+  {
+   "say": "Those updates exist to close security weak spots, so when your phone offers one, don't keep tapping later. Install it.",
+   "headline": "INSTALL IT",
+   "footage": "padlock close up",
+   "visual": {
+    "type": "phone",
+    "title": "INSTALL IT"
+   }
+  },
+  {
+   "say": "Check for updates on your phone today, then send this video to someone who always waits.",
+   "headline": "UPDATE TODAY",
+   "footage": "thumb tapping phone screen",
+   "visual": {
+    "type": "phone",
+    "title": "UPDATE TODAY"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Your Phone Will Want More Updates 📱",
+  "description": "AI is helping find software flaws faster, so phone makers are changing how updates work. Install updates when your phone offers them.\n\nSource: Wired - https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/\nMade with AI tools. Illustrated by RARK.\n#Shorts #TechNews #RARK",
+  "tags": [
+   "phone updates",
+   "AI",
+   "smartphone security",
+   "tech news"
+  ]
+ },
+ "category": "ai",
+ "source": "Wired"
+}
