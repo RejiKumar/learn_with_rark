@@ -1,0 +1,75 @@
+{
+ "id": "0-news-20261228-claude-app-data-scanner-removed",
+ "title": "Claude Privacy Switch-Off",
+ "label": "YOUR AI APP IS WATCHING?",
+ "item": 16,
+ "beats": [
+  {
+   "say": "Your AI app on your computer may collect more than you expect.",
+   "headline": "AI APP PRIVACY",
+   "footage": "laptop on desk",
+   "visual": {
+    "type": "phone",
+    "title": "AI APP PRIVACY"
+   }
+  },
+  {
+   "say": "Anthropic has switched off a feature in its Claude desktop app for Windows and Mac.",
+   "headline": "CLAUDE DESKTOP",
+   "footage": "hands typing laptop",
+   "visual": {
+    "type": "phone",
+    "title": "CLAUDE DESKTOP"
+   }
+  },
+  {
+   "say": "A researcher found an extensive data-collection module called Umber Finch, which worked like a device fingerprint.",
+   "headline": "UMBER FINCH FOUND",
+   "footage": "person using computer night",
+   "visual": {
+    "type": "phone",
+    "title": "UMBER FINCH FOUND"
+   }
+  },
+  {
+   "say": "After the privacy backlash, Anthropic turned it off. It is a good reminder to check what apps collect.",
+   "headline": "TURNED OFF",
+   "footage": "padlock close up",
+   "visual": {
+    "type": "phone",
+    "title": "TURNED OFF"
+   }
+  },
+  {
+   "say": "So open the privacy settings in any AI app you use and read them.",
+   "headline": "CHECK SETTINGS",
+   "footage": "hands using phone",
+   "visual": {
+    "type": "phone",
+    "title": "CHECK SETTINGS"
+   }
+  },
+  {
+   "say": "Do that today, and send this video to someone who uses AI apps.",
+   "headline": "DO IT TODAY",
+   "footage": "city street night",
+   "visual": {
+    "type": "phone",
+    "title": "DO IT TODAY"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Does your AI app collect too much data? 🔒",
+  "description": "Anthropic turned off a data-collection feature in its Claude desktop app after a privacy backlash. Here is the simple thing to do today.\n\nSource: BleepingComputer - https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/\nMade with AI tools. Illustrated by RARK.\n#Shorts #TechNews #RARK",
+  "tags": [
+   "AI privacy",
+   "Claude",
+   "tech news",
+   "online safety",
+   "privacy settings"
+  ]
+ },
+ "category": "ai",
+ "source": "BleepingComputer"
+}
