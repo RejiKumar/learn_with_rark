@@ -598,6 +598,36 @@ def plan(topic, tb, D):
     return subs
 
 
+HABIT = {"text": "", "t0": 1e9}  # the one habit of the story, shown as a card in the last seconds
+
+
+def draw_habit(c, text, age):
+    """A card with the habit in a few big words, so it lands even for someone who only sees the end."""
+    k = ease(age / .35)
+    size = 116
+    lines = wrap(text, size, 860)
+    while (len(lines) > 2 or max(text_w(x, size, True) for x in lines) > 860) and size > 56:
+        size -= 6
+        lines = wrap(text, size, 860)
+    lines = lines[:2]
+    w = min(980, max(text_w(x, size, True) for x in lines) + 120)
+    h = len(lines) * size * 1.22 + 70
+    cy = 410
+    c.save()
+    c.translate(W / 2, cy)
+    c.scale(.85 + .15 * k, .85 + .15 * k)
+    c.translate(-W / 2, -cy)
+    x, y = W / 2 - w / 2, cy - h / 2
+    box(c, x + 6, y + 12, w, h, 44, "000000", .22 * k)
+    box(c, x - 8, y - 8, w + 16, h + 16, 52, "f08a2c", k)
+    box(c, x, y, w, h, 44, "fffaf0", k)
+    ty = y + 35
+    for ln in lines:
+        draw_line(c, ln, W / 2, ty, size, "2a2a38", True, alpha=k, center=True)
+        ty += size * 1.22
+    c.restore()
+
+
 def default_x(n):
     return {1: [0], 2: [-.5, .5], 3: [-.78, 0, .78]}.get(n, [-.9, -.45, 0, .45, .9][:n])
 
@@ -630,6 +660,9 @@ def render_sub(c, sub, cast, now, words, buf_bg, tod_default):
     for pr in (spec.get("props") or []):
         if isinstance(pr, dict) and str(pr.get("t")) in FRONT:
             draw_prop(c, pr, now, sub["s"])
+    if sub.get("last") and HABIT["text"] and now >= HABIT["t0"]:
+        draw_habit(c, HABIT["text"], now - HABIT["t0"])
+        return
     b = str(spec.get("badge") or "none")
     if b in BADGES:
         draw_prop(c, {"t": b, "x": 0.0, "y": 300, "s": 1.1, "at": .15}, now, sub["s"])
@@ -643,6 +676,10 @@ def main(topic_path, project):
     cast = make_cast(topic, rnd)
     cap = rnd.randrange(len(TALE_CAPS))
     subs = plan(topic, tb, D)
+    hb = str((topic["beats"][-1].get("headline") or "")).strip()
+    if hb and len(hb) <= 40:
+        HABIT["text"] = hb.upper()
+        HABIT["t0"] = max(D - 2.6, tb[-1]["start"] + .5)
     allwords = [w for b in tb for w in b.get("words", [])]
     open(os.path.join(project, "sub.ass"), "w", encoding="utf-8").write(build_ass(topic, timing, TALE_CAPS[cap]))
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
