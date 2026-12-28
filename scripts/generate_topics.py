@@ -159,6 +159,7 @@ Return ONLY a JSON array of topic objects, no prose and no code fences. Each obj
 Each topic is a little story about ordinary made-up people (2 to 4 characters in "cast", "who" is the index into it): one person, one situation, one turn, one lesson.
 Rules: exactly 6 beats; the six "say" lines total 80 to 95 words; beat 1 is a hook of 14 words or fewer that puts a person in a situation; beats 2 to 4 are the
 problem and the turning point; beat 5 is how it ends; beat 6 gives the lesson in one plain sentence and asks the viewer to share the video.
+The "headline" of beat 6 is the habit itself, shown big on screen at the end: a short command of 2 to 5 words that makes sense on its own, in ALL CAPS (for example TURN POT HANDLES IN, NEVER SHARE YOUR BANK CODE). Other beats keep 1 to 3 words.
 Write spoken, warm, simple sentences. Spell out numbers in words in "say" (no digits). No brand names, no real people, no statistics, nothing graphic or frightening,
 no one is badly hurt, suitable for all ages. Never blame or mock a group of people. The lesson must be good advice that is true.
 Pictures: every beat has 1 or 2 scenes shown one after the other, so the story is told with pictures too. Use only these words.
