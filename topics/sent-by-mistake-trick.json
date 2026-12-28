@@ -1,0 +1,249 @@
+{
+ "id": "sent-by-mistake-trick",
+ "title": "Sent By Mistake",
+ "label": "THEY SENT MONEY BY MISTAKE?",
+ "cast": [
+  {
+   "name": "Maya",
+   "kind": "woman"
+  },
+  {
+   "name": "Ben",
+   "kind": "man"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Maya got a message saying a stranger sent her money by mistake.",
+   "headline": "ODD MESSAGE",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "OOPS!"
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The message said, please send the money back to me today, I really need it.",
+   "headline": "SEND IT BACK",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "PLEASE"
+      },
+      {
+       "t": "money",
+       "x": -0.5,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Maya felt sorry and almost tapped send. Then she called her brother Ben.",
+   "headline": "ALMOST",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "sad",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "SEND?"
+      }
+     ],
+     "badge": "alert"
+    },
+    {
+     "set": "office",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": -0.5,
+       "text": "MAYA"
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Ben said, do not trust the message. Open your own bank app and check.",
+   "headline": "CHECK FIRST",
+   "scene": [
+    {
+     "set": "office",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "BANK"
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Maya checked. No money had arrived at all. It was a trick, so she deleted it.",
+   "headline": "A TRICK",
+   "scene": [
+    {
+     "set": "home",
+     "time": "night",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "0"
+      },
+      {
+       "t": "cross",
+       "x": -0.5,
+       "text": ""
+      }
+     ],
+     "badge": "cross"
+    },
+    {
+     "set": "home",
+     "time": "night",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "lock",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Always check your real bank balance yourself before sending money back, and share this video to warn a friend.",
+   "headline": "CHECK YOURSELF",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "board",
+       "x": 0.0,
+       "text": "DON'T TRUST|CHECK YOUR BANK|"
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "\"I Sent You Money By Mistake\" Trick 💸",
+  "description": "A stranger says they paid Maya by mistake and wants it back. One quick check shows the truth.",
+  "tags": [
+   "scam awareness",
+   "money tips",
+   "online safety",
+   "family"
+  ]
+ },
+ "category": "story"
+}

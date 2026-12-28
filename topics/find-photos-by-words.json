@@ -1,0 +1,60 @@
+{
+ "id": "find-photos-by-words",
+ "title": "Find Photos By Words",
+ "label": "FIND ANY PHOTO FAST",
+ "beats": [
+  {
+   "say": "Can AI find that one photo in your gallery? Let's see how.",
+   "headline": "FIND THAT PHOTO",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Open your photo app, like Google Photos or your phone's Photos app, and tap search.",
+   "headline": "TAP SEARCH",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Type simple words for what is in the picture, like dog, beach, or cake.",
+   "headline": "TYPE WHAT YOU SEE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Add more clues, like a place or a color, to narrow the results.",
+   "headline": "ADD MORE CLUES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "AI can make mistakes, so scroll a little and check each match yourself.",
+   "headline": "CHECK THE MATCHES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try one search today. Apps change, so check your app. Share this video with a friend.",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Find Any Photo by Typing What's In It 🔍",
+  "description": "Your photo app can use AI to find pictures when you type simple words. Here is how to search your gallery in seconds.",
+  "tags": [
+   "AI photo search",
+   "Google Photos",
+   "phone tips",
+   "find photos"
+  ]
+ },
+ "category": "aiinfo"
+}

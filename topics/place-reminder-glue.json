@@ -1,0 +1,257 @@
+{
+ "id": "place-reminder-glue",
+ "title": "Reminder By Place",
+ "label": "DAD KEPT FORGETTING THE GLUE",
+ "cast": [
+  {
+   "name": "Raj",
+   "kind": "man"
+  },
+  {
+   "name": "Lily",
+   "kind": "girl"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Raj promised his daughter Lily he would buy glue for her school project.",
+   "headline": "A PROMISE",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "But every evening he walked past the shop and forgot again and again.",
+   "headline": "FORGOT AGAIN",
+   "scene": [
+    {
+     "set": "street",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "sign",
+       "x": 0.6,
+       "text": "CORNER SHOP"
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "home",
+     "time": "night",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "sad",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "cross"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Lily had an idea. Dad, ask your phone to remind you at the shop.",
+   "headline": "LILY'S IDEA",
+   "scene": [
+    {
+     "set": "home",
+     "time": "night",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Raj said, remind me to buy glue when I arrive at the shop.",
+   "headline": "SET IT",
+   "scene": [
+    {
+     "set": "home",
+     "time": "night",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "GLUE"
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Next evening his phone buzzed right at the door. He came home with glue!",
+   "headline": "IT WORKED",
+   "scene": [
+    {
+     "set": "shop",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "GLUE"
+      },
+      {
+       "t": "bell",
+       "x": -0.5,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    },
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "bag",
+       "x": 0.0,
+       "text": ""
+      },
+      {
+       "t": "heart",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Use a place reminder for small jobs you keep forgetting, and share this with a busy friend.",
+   "headline": "PLACE REMINDER",
+   "scene": [
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "board",
+       "x": 0.0,
+       "text": "SAY THE JOB|SAY THE PLACE|PH"
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Phone Trick For Things You Always Forget 📱",
+  "description": "Raj keeps forgetting the glue until Lily shows him a reminder that pops up at the shop door.",
+  "tags": [
+   "phone tips",
+   "reminders",
+   "tech tips",
+   "family"
+  ]
+ },
+ "category": "story"
+}

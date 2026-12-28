@@ -1,0 +1,60 @@
+{
+ "id": "music-for-your-video",
+ "title": "Music For Videos",
+ "label": "MAKE YOUR OWN MUSIC",
+ "beats": [
+  {
+   "say": "Need background music for your video? AI can help you make it.",
+   "headline": "MUSIC FOR VIDEOS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Open a music tool like Suno and choose to make an instrumental track.",
+   "headline": "CHOOSE INSTRUMENTAL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Describe the mood in plain words, like calm, happy piano for a family video.",
+   "headline": "DESCRIBE THE MOOD",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Do not ask it to copy a real singer or a famous song.",
+   "headline": "KEEP IT ORIGINAL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "AI can make mistakes, so listen fully and make a new try if needed.",
+   "headline": "LISTEN AND RETRY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Make one short tune today. Apps change, so check your app. Share this video with a friend.",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Make Background Music for Your Video 🎵",
+  "description": "AI music tools can make simple background music from a few words about the mood. Here is how to get a good result.",
+  "tags": [
+   "AI music",
+   "Suno",
+   "background music",
+   "video tips"
+  ]
+ },
+ "category": "aiinfo"
+}

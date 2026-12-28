@@ -1,0 +1,244 @@
+{
+ "id": "share-the-credit",
+ "title": "Share The Credit",
+ "label": "WHOSE IDEA WAS IT?",
+ "cast": [
+  {
+   "name": "Nina",
+   "kind": "woman"
+  },
+  {
+   "name": "Sam",
+   "kind": "man"
+  },
+  {
+   "name": "Grace",
+   "kind": "elder"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Nina's boss loved the new plan and thought Nina made it alone.",
+   "headline": "BIG PRAISE",
+   "scene": [
+    {
+     "set": "office",
+     "time": "day",
+     "chars": [
+      {
+       "who": 2,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "board",
+       "x": 0.6,
+       "text": "NEW PLAN"
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "But the best part was her quiet friend Sam's idea, not hers.",
+   "headline": "SAM'S IDEA",
+   "scene": [
+    {
+     "set": "office",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "bulb",
+       "x": 0.4,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "office",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Everyone clapped for Nina. Sam just looked down at his desk and said nothing.",
+   "headline": "LEFT OUT",
+   "scene": [
+    {
+     "set": "office",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "sad",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Nina took a breath and said, thank you, but that idea came from Sam.",
+   "headline": "THE TRUTH",
+   "scene": [
+    {
+     "set": "office",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "wave"
+      },
+      {
+       "who": 2,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Her boss thanked Sam warmly, and from then on the whole team trusted Nina more.",
+   "headline": "TRUST WON",
+   "scene": [
+    {
+     "set": "office",
+     "time": "day",
+     "chars": [
+      {
+       "who": 2,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "heart"
+    },
+    {
+     "set": "street",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "laugh",
+       "pose": "walk"
+      },
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Always give credit to the person who earned it, and share this with your team.",
+   "headline": "GIVE CREDIT",
+   "scene": [
+    {
+     "set": "park",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "sign",
+       "x": 0.6,
+       "text": "GIVE CREDIT"
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "She Got Praised For Someone Else's Idea 💡",
+  "description": "Nina gets credit for her friend's idea and has to choose what to say. Honesty builds trust.",
+  "tags": [
+   "honesty",
+   "life lessons",
+   "teamwork",
+   "values"
+  ]
+ },
+ "category": "story"
+}

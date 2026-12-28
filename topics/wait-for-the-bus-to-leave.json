@@ -1,0 +1,248 @@
+{
+ "id": "wait-for-the-bus-to-leave",
+ "title": "Wait For Bus",
+ "label": "DON'T RUN IN FRONT!",
+ "cast": [
+  {
+   "name": "Leo",
+   "kind": "boy"
+  },
+  {
+   "name": "Rose",
+   "kind": "granny"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Leo hopped off the school bus and saw his granny across the road.",
+   "headline": "BUS STOP",
+   "scene": [
+    {
+     "set": "bus_in",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "bag",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "bus",
+       "x": -0.4,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "He wanted to run straight out in front of the bus to reach her.",
+   "headline": "RUSHING",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "bus",
+       "x": -0.5,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "But Granny raised her hand and called, wait until the bus drives away.",
+   "headline": "WAIT!",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "worry",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "bus",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Leo stopped on the path. A car rolled past the bus. The driver could not have seen him.",
+   "headline": "HIDDEN",
+   "scene": [
+    {
+     "set": "road",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "bus",
+       "x": -0.5,
+       "text": ""
+      },
+      {
+       "t": "car",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "When the bus left, Leo looked both ways, crossed, and gave Granny a big hug.",
+   "headline": "SAFE HUG",
+   "scene": [
+    {
+     "set": "road",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "walk"
+      }
+     ],
+     "props": [],
+     "badge": "tick"
+    },
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Always wait for the bus to leave before you cross, and share this with someone you love.",
+   "headline": "WAIT FIRST",
+   "scene": [
+    {
+     "set": "park",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "sign",
+       "x": 0.6,
+       "text": "WAIT THEN CROSS"
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why You Should Wait For The Bus To Leave 🚌",
+  "description": "Leo learns why we wait for the bus to drive away before crossing. A small habit that keeps kids safe.",
+  "tags": [
+   "road safety",
+   "kids safety",
+   "school bus",
+   "family"
+  ]
+ },
+ "category": "story"
+}

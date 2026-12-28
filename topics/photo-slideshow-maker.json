@@ -1,0 +1,60 @@
+{
+ "id": "photo-slideshow-maker",
+ "title": "Photo Slideshow Maker",
+ "label": "PHOTOS INTO A VIDEO",
+ "beats": [
+  {
+   "say": "How can AI turn your favorite photos into a short video?",
+   "headline": "PHOTOS TO VIDEO",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Open a video app like CapCut and look for templates or auto edit.",
+   "headline": "OPEN CAPCUT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Pick your own photos, ones you are happy for others to see.",
+   "headline": "PICK YOUR PHOTOS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Let the AI arrange them with smooth moves and music, then watch the whole preview.",
+   "headline": "WATCH THE PREVIEW",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "AI can make mistakes, so swap any photo that looks odd and fix the order.",
+   "headline": "FIX THE ORDER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Make one small slideshow today. Apps change, so check your app. Please share this video with someone.",
+   "headline": "MAKE ONE TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Turn Your Photos Into a Video With AI 🎬",
+  "description": "Video apps like CapCut can use AI to turn your photos into a short slideshow. Here are the simple steps.",
+  "tags": [
+   "AI slideshow",
+   "CapCut",
+   "photo video",
+   "phone tips"
+  ]
+ },
+ "category": "aiinfo"
+}
