@@ -1,0 +1,221 @@
+{
+ "id": "phone-camera-magnifier",
+ "title": "Phone Magnifier",
+ "label": "GRANNY COULDN'T READ IT",
+ "cast": [
+  {
+   "name": "Lila",
+   "kind": "granny"
+  },
+  {
+   "name": "Arun",
+   "kind": "boy"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Granny Lila squinted at her new medicine box, but the words were tiny.",
+   "headline": "TOO SMALL",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "question",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "She had left her glasses at her sister's house, and she felt stuck.",
+   "headline": "NO GLASSES",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "sad",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "house",
+       "x": 0.7,
+       "text": ""
+      }
+     ],
+     "badge": "cross"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Her grandson Arun said, Granny, your phone can be a magnifying glass.",
+   "headline": "AN IDEA",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.0,
+       "text": "ZOOM"
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "He opened the camera, pointed it at the box, and spread two fingers to zoom in.",
+   "headline": "ZOOM IN",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.0,
+       "text": "ZOOM"
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The words grew big and clear, and Granny read every line with a smile.",
+   "headline": "CLEAR!",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "laugh",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.0,
+       "text": "BIG"
+      },
+      {
+       "t": "heart",
+       "x": 0.7,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "When small print is hard to read, zoom in with your phone camera, and share this with someone who needs it.",
+   "headline": "ZOOM IN WITH YOUR CAMERA",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "board",
+       "x": 0.6,
+       "text": "OPEN CAMERA|ZOOM IN|READ"
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Granny's Phone Became A Magnifying Glass 🔍",
+  "description": "Granny Lila cannot read tiny print until her grandson shows her a simple phone camera trick.",
+  "tags": [
+   "phone tips",
+   "tech for seniors",
+   "camera zoom",
+   "grandparents"
+  ]
+ },
+ "category": "story"
+}

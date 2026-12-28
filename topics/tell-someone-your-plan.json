@@ -1,0 +1,258 @@
+{
+ "id": "tell-someone-your-plan",
+ "title": "Say Where You Go",
+ "label": "HE RODE OFF ALONE",
+ "cast": [
+  {
+   "name": "Leo",
+   "kind": "boy"
+  },
+  {
+   "name": "Anna",
+   "kind": "woman"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Leo grabbed his bike to ride to the lake all by himself.",
+   "headline": "LAKE RIDE",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "bag",
+       "x": 0.6,
+       "text": ""
+      },
+      {
+       "t": "sun",
+       "x": -0.7,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Before he left, Mum said, tell me where you are going and when you will be back.",
+   "headline": "WAIT, LEO",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Leo said, the big lake path, home by five. Then off he went.",
+   "headline": "HOME BY FIVE",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "clock",
+       "x": 0.7,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    },
+    {
+     "set": "road",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "sign",
+       "x": 0.6,
+       "text": "LAKE PATH"
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "At the lake, his chain snapped, and his phone was out of battery.",
+   "headline": "STUCK",
+   "scene": [
+    {
+     "set": "park",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.6,
+       "text": "0%"
+      }
+     ],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "At five, Mum knew just where to look, and found him waiting on a bench, safe and smiling.",
+   "headline": "FOUND HIM",
+   "scene": [
+    {
+     "set": "road",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "sign",
+       "x": 0.6,
+       "text": "LAKE PATH"
+      },
+      {
+       "t": "clock",
+       "x": -0.6,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "park",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Always tell someone where you go and when you will be back, and share this with your family.",
+   "headline": "SAY WHERE YOU GO",
+   "scene": [
+    {
+     "set": "home",
+     "time": "night",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "board",
+       "x": 0.6,
+       "text": "WHERE?|WHEN BACK?"
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why Leo Told Mum Where He Was Going 🚲",
+  "description": "A boy rides to the lake and learns why it helps to tell someone your plan. A simple habit that keeps everyone safe.",
+  "tags": [
+   "safety tips",
+   "kids safety",
+   "family habits",
+   "cartoon story"
+  ]
+ },
+ "category": "story"
+}

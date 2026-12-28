@@ -1,0 +1,245 @@
+{
+ "id": "too-cheap-check-the-shop",
+ "title": "Too Cheap Shoes",
+ "label": "SHOES FOR ALMOST NOTHING?",
+ "cast": [
+  {
+   "name": "Maya",
+   "kind": "woman"
+  },
+  {
+   "name": "Ben",
+   "kind": "elder"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Maya found her dream shoes online for almost nothing at all.",
+   "headline": "WHAT A DEAL",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.6,
+       "text": "SALE"
+      },
+      {
+       "t": "money",
+       "x": -0.6,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The shop said, only two left, and pay by bank transfer only.",
+   "headline": "HURRY!",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.6,
+       "text": "2 LEFT"
+      },
+      {
+       "t": "clock",
+       "x": -0.6,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "She almost paid, but her dad said, wait, let us check the shop first.",
+   "headline": "WAIT",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.0,
+       "text": "PAY?"
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "They searched its name and found many people saying they paid and got nothing.",
+   "headline": "A TRAP",
+   "scene": [
+    {
+     "set": "home",
+     "time": "night",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.0,
+       "text": "FAKE"
+      }
+     ],
+     "badge": "cross"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Maya closed the page, kept her money, and bought shoes from a shop she trusted.",
+   "headline": "MONEY SAFE",
+   "scene": [
+    {
+     "set": "home",
+     "time": "night",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "lock",
+       "x": -0.6,
+       "text": ""
+      },
+      {
+       "t": "money",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    },
+    {
+     "set": "shop",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "bag",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "If a price looks too good, check the shop before you pay, and share this to warn a friend.",
+   "headline": "CHECK THE SHOP FIRST",
+   "scene": [
+    {
+     "set": "shop",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "board",
+       "x": 0.6,
+       "text": "TOO CHEAP?|CHECK FIRST"
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Shoe Deal That Was Too Good To Be True 👟",
+  "description": "Maya almost pays a fake online shop. One quick check saves her money.",
+  "tags": [
+   "scam awareness",
+   "online shopping",
+   "fake shops",
+   "money tips"
+  ]
+ },
+ "category": "story"
+}

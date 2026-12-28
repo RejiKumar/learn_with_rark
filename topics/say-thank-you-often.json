@@ -1,0 +1,229 @@
+{
+ "id": "say-thank-you-often",
+ "title": "Thank You Card",
+ "label": "NOBODY EVER THANKED HER",
+ "cast": [
+  {
+   "name": "Sam",
+   "kind": "boy"
+  },
+  {
+   "name": "Rosa",
+   "kind": "woman"
+  },
+  {
+   "name": "Mia",
+   "kind": "girl"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Sam saw Miss Rosa, the school cleaner, sweeping the hall, looking very tired.",
+   "headline": "TIRED",
+   "scene": [
+    {
+     "set": "class",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "sad",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Every day she cleaned up after everyone, but nobody ever said a word.",
+   "headline": "NO ONE NOTICED",
+   "scene": [
+    {
+     "set": "class",
+     "time": "noon",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "sad",
+       "pose": "stand"
+      },
+      {
+       "who": 2,
+       "mood": "happy",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "clock",
+       "x": 0.7,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "That night, Sam made a little card that said, thank you for our clean school.",
+   "headline": "AN IDEA",
+   "scene": [
+    {
+     "set": "home",
+     "time": "night",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "gift",
+       "x": 0.6,
+       "text": ""
+      },
+      {
+       "t": "moon",
+       "x": -0.7,
+       "text": ""
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "In the morning, he gave it to her. Her tired face lit up.",
+   "headline": "THANK YOU",
+   "scene": [
+    {
+     "set": "class",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "gift",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Soon his whole class was saying thank you, and the hall felt warmer for everyone.",
+   "headline": "IT SPREADS",
+   "scene": [
+    {
+     "set": "class",
+     "time": "day",
+     "chars": [
+      {
+       "who": 2,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "A small thank you can brighten someone's whole day, so say it often and share this video.",
+   "headline": "SAY THANK YOU OFTEN",
+   "scene": [
+    {
+     "set": "class",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "board",
+       "x": 0.6,
+       "text": "THANK YOU|MISS ROSA"
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "One Little Card Changed Her Whole Day 💛",
+  "description": "Sam notices the school cleaner and says thank you. A small kind word spreads to the whole class.",
+  "tags": [
+   "kindness",
+   "gratitude",
+   "values for kids",
+   "short story"
+  ]
+ },
+ "category": "story"
+}
