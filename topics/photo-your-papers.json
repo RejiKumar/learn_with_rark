@@ -1,0 +1,216 @@
+{
+ "id": "photo-your-papers",
+ "title": "Photo Your Papers",
+ "label": "THE PAPER WAS MISSING",
+ "cast": [
+  {
+   "name": "Omar",
+   "kind": "elder"
+  },
+  {
+   "name": "Nina",
+   "kind": "woman"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Omar needed his house paper at the office, but it was missing.",
+   "headline": "PAPER GONE",
+   "scene": [
+    {
+     "set": "office",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "sign",
+       "x": 0.6,
+       "text": "bring papers"
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "He searched every drawer for two days, feeling more worried each time.",
+   "headline": "SEARCHING",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "calendar",
+       "x": 0.6,
+       "text": "day 2"
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "At last, Nina found it inside an old book on the shelf.",
+   "headline": "FOUND IT",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "house",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Then she showed him a trick: take a clear photo and save it in a folder.",
+   "headline": "SNAP IT",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.2,
+       "text": "papers"
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Now Omar's important papers are on his phone, safe and easy to find.",
+   "headline": "EASY TO FIND",
+   "scene": [
+    {
+     "set": "office",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.3,
+       "text": "papers"
+      },
+      {
+       "t": "lock",
+       "x": -0.4,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Keep a photo copy of your important papers on your phone. Share this with someone who loses papers.",
+   "headline": "PHOTO YOUR IMPORTANT PAPERS",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Never Lose Important Papers Again 📸",
+  "description": "Omar spends two days hunting for a lost paper. His daughter shows him a simple phone habit so it never happens again.",
+  "tags": [
+   "phone tips",
+   "organizing",
+   "seniors and tech",
+   "smart habits"
+  ]
+ },
+ "category": "story"
+}

@@ -1,0 +1,253 @@
+{
+ "id": "eyes-up-crossing",
+ "title": "Eyes Up Crossing",
+ "label": "PHONE OUT AT THE CORNER?",
+ "cast": [
+  {
+   "name": "Maya",
+   "kind": "girl"
+  },
+  {
+   "name": "Sam",
+   "kind": "man"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Maya walked to school every day, eyes on her phone the whole way.",
+   "headline": "EYES DOWN",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.3,
+       "text": "chat"
+      },
+      {
+       "t": "bag",
+       "x": -0.4,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "At the big corner, she stepped off the curb, still reading a message.",
+   "headline": "NOT LOOKING",
+   "scene": [
+    {
+     "set": "road",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.2,
+       "text": "hi!"
+      }
+     ],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "A car horn beeped. Her dad, Sam, gently pulled her back to the path.",
+   "headline": "BEEP!",
+   "scene": [
+    {
+     "set": "road",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "scared"
+      }
+     ],
+     "props": [
+      {
+       "t": "car",
+       "x": 0.8,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    },
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "worry",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "sad",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "He smiled and said, at the road, the phone goes in the bag.",
+   "headline": "NEW RULE",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.0,
+       "text": ""
+      },
+      {
+       "t": "bag",
+       "x": 0.4,
+       "text": ""
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Now Maya stops, puts her phone away, looks both ways, and crosses safely.",
+   "headline": "LOOK BOTH WAYS",
+   "scene": [
+    {
+     "set": "road",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "bag",
+       "x": -0.4,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "road",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "tick",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Put your phone away and look both ways before you cross. Share this with someone who walks to school.",
+   "headline": "PHONE AWAY, LOOK BOTH WAYS",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Phone Away Before You Cross the Road 🚸",
+  "description": "Maya learns a simple road habit from her dad. Put the phone away and look both ways.",
+  "tags": [
+   "road safety",
+   "kids safety",
+   "crossing the road",
+   "family tips"
+  ]
+ },
+ "category": "story"
+}

@@ -1,0 +1,250 @@
+{
+ "id": "double-money-promise",
+ "title": "Double Money Promise",
+ "label": "SEND MONEY, GET DOUBLE?",
+ "cast": [
+  {
+   "name": "Ravi",
+   "kind": "man"
+  },
+  {
+   "name": "Lena",
+   "kind": "woman"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Ravi got a message: send money today, get double back next week!",
+   "headline": "DOUBLE MONEY?",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.3,
+       "text": "x2!"
+      },
+      {
+       "t": "money",
+       "x": -0.4,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The man online said it was safe, sure, and only for a few lucky people.",
+   "headline": "SO SURE",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.3,
+       "text": "no risk"
+      },
+      {
+       "t": "clock",
+       "x": -0.5,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Ravi had his savings ready, but his sister Lena asked one question.",
+   "headline": "WAIT",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "money",
+       "x": -0.2,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Who promises double money with no risk? Real savings grow slowly, not overnight.",
+   "headline": "TOO GOOD",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "alert",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Ravi blocked the number and kept his money safe in his own bank.",
+   "headline": "BLOCKED",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.3,
+       "text": "blocked"
+      },
+      {
+       "t": "cross",
+       "x": -0.3,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    },
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "walk"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "lock",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "If someone promises fast, sure money, it is a trap. Share this so your family stays safe.",
+   "headline": "IGNORE GET RICH FAST OFFERS",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Double Your Money in a Week? It's a Trap 💸",
+  "description": "Ravi almost sends his savings for a promise of double money. One question from his sister keeps it safe.",
+  "tags": [
+   "scam awareness",
+   "money safety",
+   "investment scam",
+   "family tips"
+  ]
+ },
+ "category": "story"
+}

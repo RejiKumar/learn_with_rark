@@ -1,0 +1,234 @@
+{
+ "id": "let-it-grow",
+ "title": "Let It Grow",
+ "label": "SHE WANTED IT BY TOMORROW",
+ "cast": [
+  {
+   "name": "Zara",
+   "kind": "girl"
+  },
+  {
+   "name": "Rose",
+   "kind": "granny"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Zara planted a bean seed and wanted a big plant by tomorrow.",
+   "headline": "ONE SEED",
+   "scene": [
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "sun",
+       "x": 0.7,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Every morning she dug it up to check. Still nothing. She felt so sad.",
+   "headline": "NOTHING YET",
+   "scene": [
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "calendar",
+       "x": 0.5,
+       "text": "day 2"
+      }
+     ],
+     "badge": "question"
+    },
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "sad",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "calendar",
+       "x": 0.5,
+       "text": "day 3"
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Granny Rose said, the seed is busy under the soil. Let it work.",
+   "headline": "LET IT WORK",
+   "scene": [
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "sad",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "So Zara watered it, covered it, and waited, day after day after day.",
+   "headline": "WAITING",
+   "scene": [
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "rain",
+       "x": 0.4,
+       "text": ""
+      },
+      {
+       "t": "clock",
+       "x": -0.5,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Two weeks later, a tiny green shoot popped up, and Zara cheered.",
+   "headline": "IT GREW!",
+   "scene": [
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "laugh",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "calendar",
+       "x": 0.6,
+       "text": "2 weeks"
+      },
+      {
+       "t": "sun",
+       "x": -0.7,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Good things take time, so be patient and keep caring. Share this with someone who is waiting for something.",
+   "headline": "BE PATIENT, KEEP CARING",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Seed That Taught Patience 🌱",
+  "description": "Zara wants her bean to grow overnight. Granny Rose shows her that good things take time.",
+  "tags": [
+   "patience",
+   "kids story",
+   "life lessons",
+   "values"
+  ]
+ },
+ "category": "story"
+}
