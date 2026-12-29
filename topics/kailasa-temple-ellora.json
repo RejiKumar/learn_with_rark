@@ -1,0 +1,60 @@
+{
+ "id": "kailasa-temple-ellora",
+ "title": "Kailasa Rock Temple",
+ "label": "CARVED FROM ONE ROCK",
+ "beats": [
+  {
+   "say": "This whole temple was carved from one rock, from the top down.",
+   "headline": "ONE ROCK TEMPLE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "At Ellora in India, workers cut down into a basalt hillside centuries ago.",
+   "headline": "CUT INTO HILLSIDE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "They removed rock around a central block, then shaped halls, pillars and towers inside it.",
+   "headline": "SHAPED FROM INSIDE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Nothing was built up or added, so every cut had to be planned with care.",
+   "headline": "EVERY CUT PLANNED",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "It is dedicated to Lord Shiva, and devotees see it as a form of his mountain home, Mount Kailash.",
+   "headline": "A MOUNTAIN HOME",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Share this with someone who would love to walk through a temple carved from a hill.",
+   "headline": "SHARE THIS WONDER",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Kailasa Temple: Carved From One Rock 🪨",
+  "description": "Little-known facts about how the Kailasa Temple at Ellora was carved from a single hillside. A respectful look at its craft and history.",
+  "tags": [
+   "Kailasa Temple",
+   "Ellora Caves",
+   "Indian heritage",
+   "rock cut architecture"
+  ]
+ },
+ "category": "heritage"
+}

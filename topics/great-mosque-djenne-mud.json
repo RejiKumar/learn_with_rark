@@ -1,0 +1,60 @@
+{
+ "id": "great-mosque-djenne-mud",
+ "title": "Djenné Mud Mosque",
+ "label": "A TOWN REPLASTERS ITS MOSQUE",
+ "beats": [
+  {
+   "say": "Every year, a whole town helps give its mosque fresh mud.",
+   "headline": "FRESH MUD YEARLY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The Great Mosque of Djenné in Mali is the largest mud brick building in the world.",
+   "headline": "BIGGEST MUD BUILDING",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Its walls are made of sun dried bricks and coated with a smooth plaster of mud.",
+   "headline": "SUN DRIED BRICKS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Rain wears the plaster away, so each year residents gather for a festival to replaster it.",
+   "headline": "A TOWN FESTIVAL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Wooden palm beams stick out from the walls, acting as ready made ladders and scaffolding.",
+   "headline": "BUILT IN LADDERS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Share this with someone who would love to see a building made from earth.",
+   "headline": "SHARE THIS STORY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Mosque a Whole Town Replasters 🧱",
+  "description": "Little-known facts about the Great Mosque of Djenné in Mali, built of mud brick. Learn how the community cares for it together.",
+  "tags": [
+   "Great Mosque of Djenne",
+   "Mali",
+   "mud architecture",
+   "world heritage"
+  ]
+ },
+ "category": "heritage"
+}

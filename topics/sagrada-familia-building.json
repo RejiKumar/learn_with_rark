@@ -1,0 +1,61 @@
+{
+ "id": "sagrada-familia-building",
+ "title": "Sagrada Família Builders",
+ "label": "STILL BEING BUILT TODAY",
+ "beats": [
+  {
+   "say": "Builders have worked on this famous church for generations, and still continue.",
+   "headline": "STILL BEING BUILT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The Sagrada Família in Barcelona was designed by the architect Antoni Gaudí.",
+   "headline": "GAUDÍ'S DESIGN",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Gaudí studied shapes from nature, so its columns branch out like trees holding up the roof.",
+   "headline": "STONE FOREST",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Stained glass casts cool blue and green light on one side, warm orange on the other.",
+   "headline": "COLOURED LIGHT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Work has always been paid for by donations and visitors' tickets, so visitors help it grow.",
+   "headline": "VISITORS HELP BUILD",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Share this with someone who would love to visit Barcelona or learn more.",
+   "headline": "SHARE WITH FRIENDS",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Church Still Being Built Today ⛪",
+  "description": "Little-known facts about the Sagrada Família in Barcelona and Gaudí's nature-inspired design. A short look at its craft and history.",
+  "tags": [
+   "Sagrada Familia",
+   "Gaudi",
+   "Barcelona",
+   "architecture",
+   "heritage"
+  ]
+ },
+ "category": "heritage"
+}
