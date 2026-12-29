@@ -1,0 +1,235 @@
+{
+ "id": "tap-the-mic-and-talk",
+ "title": "Talk Not Type",
+ "label": "TEN MINUTES FOR ONE TEXT",
+ "cast": [
+  {
+   "name": "Omar",
+   "kind": "elder"
+  },
+  {
+   "name": "Zara",
+   "kind": "girl"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Grandpa Omar wanted to text his son, but his fingers kept missing letters.",
+   "headline": "TINY KEYS",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "Hlelo"
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "One short message took him ten whole minutes. He almost gave up.",
+   "headline": "SO SLOW",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "sad",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "clock",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "cross"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "His granddaughter Zara pointed to the little microphone on the keyboard.",
+   "headline": "LOOK HERE",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.0,
+       "text": "MIC"
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Just tap it and speak, Grandpa. The phone writes your words for you.",
+   "headline": "JUST SPEAK",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "question",
+       "x": 0.3,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Omar spoke slowly, checked the words, and pressed send. It took ten seconds.",
+   "headline": "SENT!",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "Sent"
+      },
+      {
+       "t": "tick",
+       "x": -0.5,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    },
+    {
+     "set": "office",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "laugh",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "When typing is hard, tap the microphone and talk, then read it before sending. Share this with someone who types slowly.",
+   "headline": "TAP THE MIC AND TALK",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Grandpa's Ten Second Text Trick 🎤",
+  "description": "Typing was hard for Grandpa Omar until Zara showed him the microphone button. A tiny story about voice typing.",
+  "tags": [
+   "voice typing",
+   "phone tips",
+   "tech for seniors",
+   "smart habits"
+  ]
+ },
+ "category": "story"
+}

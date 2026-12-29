@@ -1,0 +1,245 @@
+{
+ "id": "charge-on-a-table",
+ "title": "Charge On Table",
+ "label": "WHY IS HER PILLOW WARM?",
+ "cast": [
+  {
+   "name": "Maya",
+   "kind": "girl"
+  },
+  {
+   "name": "Rosa",
+   "kind": "woman"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Maya always charged her phone under her pillow at night.",
+   "headline": "BEDTIME HABIT",
+   "scene": [
+    {
+     "set": "home",
+     "time": "night",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "10%"
+      },
+      {
+       "t": "moon",
+       "x": -0.7,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "It felt cosy. She could check messages without getting out of bed.",
+   "headline": "SO COSY",
+   "scene": [
+    {
+     "set": "home",
+     "time": "night",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "sleep",
+       "pose": "sleep"
+      }
+     ],
+     "props": [
+      {
+       "t": "zzz",
+       "x": 0.4,
+       "text": ""
+      },
+      {
+       "t": "moon",
+       "x": -0.7,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "One morning, Mum lifted the pillow and felt the charger. It was very warm.",
+   "headline": "TOO WARM",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "thermometer",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    },
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "worry",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.0,
+       "text": "100%"
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Mum said, a charger needs air. Under a pillow, heat has nowhere to go.",
+   "headline": "NEEDS AIR",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "bulb",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Now Maya's phone sleeps on the bedside table, and Maya sleeps better too.",
+   "headline": "SAFE SLEEP",
+   "scene": [
+    {
+     "set": "home",
+     "time": "night",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "sleep",
+       "pose": "sleep"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.6,
+       "text": "OK"
+      },
+      {
+       "t": "zzz",
+       "x": -0.3,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Charge your phone on a hard, open surface, never under a pillow. Share this with someone who charges in bed.",
+   "headline": "CHARGE ON A TABLE",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why Mum Moved Maya's Phone Charger 🔌",
+  "description": "Maya charged her phone under her pillow until Mum found it warm. A tiny story about a simple bedtime safety habit.",
+  "tags": [
+   "phone safety",
+   "charging tips",
+   "home safety",
+   "family habits"
+  ]
+ },
+ "category": "story"
+}

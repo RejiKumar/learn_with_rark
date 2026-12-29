@@ -1,0 +1,250 @@
+{
+ "id": "give-to-charities-you-know",
+ "title": "Check Before Giving",
+ "label": "HE WANTED TO HELP",
+ "cast": [
+  {
+   "name": "Daniel",
+   "kind": "man"
+  },
+  {
+   "name": "Grace",
+   "kind": "woman"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Daniel saw a sad post asking for money for flood families.",
+   "headline": "A SAD POST",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "sad",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "HELP"
+      },
+      {
+       "t": "rain",
+       "x": -0.6,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The page was new. It said, send money now to this private account.",
+   "headline": "SEND NOW",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "PAY NOW"
+      },
+      {
+       "t": "money",
+       "x": -0.5,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Daniel's sister Grace asked, who runs this page? Daniel did not know.",
+   "headline": "WHO RUNS IT?",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "question",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "So they looked up a charity they already knew, with a real website and history.",
+   "headline": "CHECK FIRST",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.0,
+       "text": "CHARITY"
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Daniel gave there instead. His money reached real families, safe and sound.",
+   "headline": "REAL HELP",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "money",
+       "x": 0.5,
+       "text": ""
+      },
+      {
+       "t": "tick",
+       "x": -0.5,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    },
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "house",
+       "x": 0.5,
+       "text": ""
+      },
+      {
+       "t": "sun",
+       "x": -0.6,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Give through charities you can check, not to strangers' private accounts. Share this so kind hearts stay safe.",
+   "headline": "GIVE TO CHARITIES YOU KNOW",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "He Almost Gave To The Wrong Page 💚",
+  "description": "Daniel wanted to help flood families, but the page was brand new. A tiny story about giving safely.",
+  "tags": [
+   "charity scam",
+   "donate safely",
+   "scam awareness",
+   "money tips"
+  ]
+ },
+ "category": "story"
+}

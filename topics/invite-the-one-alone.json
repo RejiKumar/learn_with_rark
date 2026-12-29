@@ -1,0 +1,245 @@
+{
+ "id": "invite-the-one-alone",
+ "title": "Ask Them Join",
+ "label": "SHE SAT ALL ALONE",
+ "cast": [
+  {
+   "name": "Leo",
+   "kind": "boy"
+  },
+  {
+   "name": "Amira",
+   "kind": "girl"
+  },
+  {
+   "name": "Sam",
+   "kind": "boy"
+  }
+ ],
+ "beats": [
+  {
+   "say": "On her first day, Amira sat alone at lunch.",
+   "headline": "FIRST DAY",
+   "scene": [
+    {
+     "set": "class",
+     "time": "noon",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "sad",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "bag",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Leo noticed her. His friends were busy talking about football.",
+   "headline": "LEO NOTICED",
+   "scene": [
+    {
+     "set": "class",
+     "time": "noon",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 2,
+       "mood": "laugh",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "none"
+    },
+    {
+     "set": "class",
+     "time": "noon",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "sad",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Leo felt shy. What if she said no? What if it was awkward?",
+   "headline": "FEELING SHY",
+   "scene": [
+    {
+     "set": "class",
+     "time": "noon",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "question",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Then he remembered his own first day, and how lonely it felt.",
+   "headline": "REMEMBER",
+   "scene": [
+    {
+     "set": "class",
+     "time": "noon",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "bulb",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "He walked over and said, want to sit with us? Amira smiled and came. By Friday, they were good friends.",
+   "headline": "NEW FRIEND",
+   "scene": [
+    {
+     "set": "class",
+     "time": "noon",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "walk"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "tick"
+    },
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "laugh",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "stand"
+      },
+      {
+       "who": 2,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "calendar",
+       "x": 0.8,
+       "text": "FRI"
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "If someone sits alone, invite them to join you. Share this with someone who needs a friend today.",
+   "headline": "INVITE THE ONE ALONE",
+   "scene": [
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The New Girl Ate Lunch Alone 🤝",
+  "description": "Leo was shy, but he remembered his own first day. A tiny story about inviting someone in.",
+  "tags": [
+   "kindness",
+   "friendship",
+   "new at school",
+   "values for kids"
+  ]
+ },
+ "category": "story"
+}
