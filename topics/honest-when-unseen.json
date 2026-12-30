@@ -1,0 +1,214 @@
+{
+ "id": "honest-when-unseen",
+ "title": "Tara Is Out",
+ "label": "NOBODY SAW HER GET TAGGED",
+ "cast": [
+  {
+   "name": "Tara",
+   "kind": "girl"
+  },
+  {
+   "name": "Ben",
+   "kind": "boy"
+  },
+  {
+   "name": "Ayo",
+   "kind": "girl"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Tara is playing tag in the park, and a hand touches her sleeve.",
+   "headline": "TAGGED?",
+   "scene": [
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "laugh",
+       "pose": "walk"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "sun",
+       "x": 0.8,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Nobody else saw it. Her team is winning, and she could just keep running.",
+   "headline": "NO ONE SAW",
+   "scene": [
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Tara stops. 'Ben tagged me,' she says. 'I'm out.' Her team groans.",
+   "headline": "I'M OUT",
+   "scene": [
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 2,
+       "mood": "sad",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Ben looks surprised, then smiles. 'Thanks for being fair,' he says.",
+   "headline": "FAIR PLAY",
+   "scene": [
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "none"
+    },
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Next game, when there is a question, everyone says, 'Ask Tara. She tells the truth.'",
+   "headline": "ASK TARA",
+   "scene": [
+    {
+     "set": "park",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "stand"
+      },
+      {
+       "who": 2,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Be honest even when nobody is watching, because trust is worth more than winning. Share this video with your family.",
+   "headline": "BE HONEST WHEN UNSEEN",
+   "scene": [
+    {
+     "set": "park",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Nobody Saw, But She Told The Truth 💛",
+  "description": "Tara could hide that she was tagged, but she tells the truth. Her friends trust her more because of it.",
+  "tags": [
+   "honesty",
+   "kids values",
+   "fair play",
+   "life lessons"
+  ]
+ },
+ "category": "story"
+}

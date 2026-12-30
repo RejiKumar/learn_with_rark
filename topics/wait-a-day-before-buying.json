@@ -1,0 +1,231 @@
+{
+ "id": "wait-a-day-before-buying",
+ "title": "Today Only Sofa",
+ "label": "BUY NOW, TODAY ONLY?",
+ "cast": [
+  {
+   "name": "Leo",
+   "kind": "man"
+  },
+  {
+   "name": "Ken",
+   "kind": "man"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Leo walks into a shop, and a seller says, 'Buy now, today only!'",
+   "headline": "TODAY ONLY",
+   "scene": [
+    {
+     "set": "shop",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "walk"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "sign",
+       "x": 0.7,
+       "text": "TODAY ONLY"
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The big sofa is on sale. 'Tomorrow the price goes up,' the seller warns.",
+   "headline": "HURRY UP",
+   "scene": [
+    {
+     "set": "shop",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "money",
+       "x": 0.5,
+       "text": ""
+      },
+      {
+       "t": "clock",
+       "x": -0.6,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Leo feels rushed. Then he remembers: a real good deal can wait one night.",
+   "headline": "WAIT",
+   "scene": [
+    {
+     "set": "shop",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "question"
+    },
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "walk"
+      }
+     ],
+     "props": [],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "He goes home, sleeps on it, and measures his room. The sofa is too big!",
+   "headline": "TOO BIG",
+   "scene": [
+    {
+     "set": "home",
+     "time": "night",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "sleep",
+       "pose": "sleep"
+      }
+     ],
+     "props": [
+      {
+       "t": "zzz",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "cross"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The next week, he finds a smaller sofa he loves, for less money.",
+   "headline": "BETTER DEAL",
+   "scene": [
+    {
+     "set": "market",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "money",
+       "x": 0.6,
+       "text": ""
+      },
+      {
+       "t": "heart",
+       "x": -0.6,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "When someone rushes you to pay, wait a day first. Share this with a friend who shops.",
+   "headline": "WAIT A DAY BEFORE BUYING",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "calendar",
+       "x": 0.6,
+       "text": "1 DAY"
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Today Only Trap 🛋️",
+  "description": "A seller rushes Leo to buy right now. Waiting one day saves him money.",
+  "tags": [
+   "money tips",
+   "sales pressure",
+   "smart shopping",
+   "save money"
+  ]
+ },
+ "category": "story"
+}

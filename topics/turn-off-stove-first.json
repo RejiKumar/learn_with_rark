@@ -1,0 +1,241 @@
+{
+ "id": "turn-off-stove-first",
+ "title": "Stove Off First",
+ "label": "SHE LEFT THE POT COOKING",
+ "cast": [
+  {
+   "name": "Mina",
+   "kind": "woman"
+  },
+  {
+   "name": "Joe",
+   "kind": "boy"
+  },
+  {
+   "name": "Rita",
+   "kind": "woman"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Mina is cooking rice when the doorbell rings, and she hurries away.",
+   "headline": "DOORBELL!",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "bell",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "walk"
+      }
+     ],
+     "props": [],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "She chats at the door for a long time, and forgets the pot.",
+   "headline": "FORGOTTEN",
+   "scene": [
+    {
+     "set": "street",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "laugh",
+       "pose": "stand"
+      },
+      {
+       "who": 2,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "clock",
+       "x": 0.7,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Her son Joe smells smoke. The rice is black, but nobody is hurt.",
+   "headline": "BURNT RICE",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "cloud",
+       "x": -0.5,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    },
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The next day the phone rings mid-cooking. This time, Mina turns off the stove first.",
+   "headline": "STOVE OFF",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.6,
+       "text": "RING"
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "She talks calmly, comes back, turns it on again, and dinner is perfect.",
+   "headline": "PERFECT DINNER",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "If you walk away from the stove, turn it off first. Share this with someone who cooks.",
+   "headline": "TURN OFF, THEN WALK AWAY",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "tick",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "She Walked Away From The Stove 🍳",
+  "description": "Mina learns a simple kitchen habit after a burnt pot of rice. Turn the stove off before you walk away.",
+  "tags": [
+   "kitchen safety",
+   "home safety",
+   "cooking tips",
+   "family habits"
+  ]
+ },
+ "category": "story"
+}

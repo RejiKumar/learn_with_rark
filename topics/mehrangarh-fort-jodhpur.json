@@ -1,0 +1,61 @@
+{
+ "id": "mehrangarh-fort-jodhpur",
+ "title": "Fort From Rock",
+ "label": "A FORT GROWN FROM ROCK",
+ "beats": [
+  {
+   "say": "This mighty desert fort seems to grow straight out of the rock.",
+   "headline": "GROWN FROM ROCK",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Mehrangarh Fort in Jodhpur was founded centuries ago on a high, rocky hill.",
+   "headline": "HIGH ON A HILL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Its towering walls are built from the same sandstone as the hill beneath them.",
+   "headline": "SAME STONE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Visitors climb through a series of grand gates, several added by later rulers.",
+   "headline": "GRAND GATES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Inside, palace rooms sparkle with mirror work, painted ceilings and delicate stone screens.",
+   "headline": "MIRRORS AND PAINT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "From the top, visitors see the city's famous blue houses. Share this with someone who'd love to visit.",
+   "headline": "SHARE THE VIEW",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Little-Known Facts About Mehrangarh Fort 🏯",
+  "description": "See how Jodhpur's Mehrangarh Fort rises from its rocky hill, with grand gates and mirrored palace rooms. A short heritage story for curious families.",
+  "tags": [
+   "Mehrangarh Fort",
+   "Jodhpur",
+   "Rajasthan",
+   "Indian forts",
+   "heritage"
+  ]
+ },
+ "category": "heritage"
+}

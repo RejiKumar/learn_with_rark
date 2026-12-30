@@ -1,0 +1,61 @@
+{
+ "id": "hawa-mahal-palace-of-winds",
+ "title": "Palace Of Winds",
+ "label": "A PALACE THIN AS A WALL",
+ "beats": [
+  {
+   "say": "This famous Jaipur palace front is so thin it looks like a wall.",
+   "headline": "THIN AS A WALL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Hawa Mahal, the Palace of Winds, was built centuries ago from pink and red sandstone.",
+   "headline": "PALACE OF WINDS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Its many small windows have carved stone screens, so royal women could watch street festivals unseen.",
+   "headline": "CARVED STONE SCREENS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Those screens also let cool breezes flow through, which gave the palace its name.",
+   "headline": "COOL BREEZES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Inside, there are no grand staircases. Gentle ramps lead up to the top floors.",
+   "headline": "RAMPS NOT STAIRS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "And the famous face is its back; visitors enter from the other side. Share this with someone who'd love Jaipur.",
+   "headline": "SHARE THE VIEW",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Little-Known Facts About Jaipur's Hawa Mahal 🏰",
+  "description": "Discover how the Palace of Winds in Jaipur was designed for breezes, festivals and gentle ramps. A short heritage story for curious families.",
+  "tags": [
+   "Hawa Mahal",
+   "Jaipur",
+   "Indian heritage",
+   "Rajasthan",
+   "architecture"
+  ]
+ },
+ "category": "heritage"
+}

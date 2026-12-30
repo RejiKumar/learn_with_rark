@@ -1,0 +1,224 @@
+{
+ "id": "ai-compare-then-check",
+ "title": "Two Phone Plans",
+ "label": "WHICH PLAN IS CHEAPER?",
+ "cast": [
+  {
+   "name": "Nora",
+   "kind": "woman"
+  },
+  {
+   "name": "June",
+   "kind": "granny"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Nora has two phone plans on her desk and cannot pick one.",
+   "headline": "WHICH ONE?",
+   "scene": [
+    {
+     "set": "office",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "board",
+       "x": 0.6,
+       "text": "PLAN A|PLAN B"
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Pages of tiny print. Calls, data, fees. Her head starts to spin.",
+   "headline": "TOO MUCH",
+   "scene": [
+    {
+     "set": "office",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "sad",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "question",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "So she types her real use into an AI helper and asks it to compare.",
+   "headline": "ASK AI",
+   "scene": [
+    {
+     "set": "office",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.6,
+       "text": "COMPARE"
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "It explains each plan simply. Then Nora checks the prices herself, and they match.",
+   "headline": "DOUBLE CHECK",
+   "scene": [
+    {
+     "set": "office",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "board",
+       "x": 0.6,
+       "text": "A: MORE|B: LESS"
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "office",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "tick",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "She picks the cheaper plan and shows her granny how to do it too.",
+   "headline": "MONEY SAVED",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.0,
+       "text": "SAVED"
+      },
+      {
+       "t": "heart",
+       "x": 0.7,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Let AI compare the details, but always check the key numbers yourself. Share this with someone choosing a plan.",
+   "headline": "LET AI COMPARE, THEN CHECK",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Let AI Compare Your Phone Plans 📱",
+  "description": "Nora uses an AI helper to compare two confusing phone plans, then checks the numbers herself.",
+  "tags": [
+   "AI tips",
+   "phone plans",
+   "save money",
+   "everyday tech"
+  ]
+ },
+ "category": "story"
+}

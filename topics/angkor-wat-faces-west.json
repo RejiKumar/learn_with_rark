@@ -1,0 +1,61 @@
+{
+ "id": "angkor-wat-faces-west",
+ "title": "Angkor Faces West",
+ "label": "WHY DOES IT FACE WEST?",
+ "beats": [
+  {
+   "say": "Why does this giant Cambodian temple face west, unlike most nearby temples?",
+   "headline": "FACING WEST",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Angkor Wat was first dedicated to the Hindu god Vishnu, and later became a Buddhist temple.",
+   "headline": "A LONG HISTORY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Scholars think its western direction is linked to Vishnu, though no one knows for sure.",
+   "headline": "SCHOLARS WONDER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Its huge sandstone blocks came from distant hills, likely floated along canals.",
+   "headline": "STONE BY WATER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "A wide moat surrounds it, and long walls are covered in carved stories.",
+   "headline": "CARVED STORIES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Today it even appears on Cambodia's flag. Share this with someone who'd love to visit.",
+   "headline": "SHARE THE JOURNEY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Little-Known Facts About Angkor Wat 🌅",
+  "description": "Learn why Angkor Wat faces west and how its great stones may have travelled by water. A short heritage story for curious families.",
+  "tags": [
+   "Angkor Wat",
+   "Cambodia",
+   "world heritage",
+   "temple architecture",
+   "history"
+  ]
+ },
+ "category": "heritage"
+}
