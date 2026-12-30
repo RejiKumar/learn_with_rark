@@ -1,0 +1,75 @@
+{
+ "id": "0-news-20261230-claude-hidden-module-removed",
+ "title": "Hidden AI Code",
+ "label": "AI APP HIDDEN CODE REMOVED",
+ "item": 32,
+ "beats": [
+  {
+   "say": "An AI app quietly ran hidden code on some computers.",
+   "headline": "HIDDEN CODE",
+   "footage": "laptop on desk",
+   "visual": {
+    "type": "phone",
+    "title": "HIDDEN CODE"
+   }
+  },
+  {
+   "say": "Anthropic, maker of Claude, says it removed an intrusive module from its desktop app.",
+   "headline": "MODULE REMOVED",
+   "footage": "typing on laptop keyboard",
+   "visual": {
+    "type": "phone",
+    "title": "MODULE REMOVED"
+   }
+  },
+  {
+   "say": "It calls it a fraud prevention test, run on less than ten percent of accounts.",
+   "headline": "LESS THAN 10%",
+   "footage": "person scrolling computer screen",
+   "visual": {
+    "type": "phone",
+    "title": "LESS THAN 10%"
+   }
+  },
+  {
+   "say": "It also plans to remove similar code from its Android and iPhone apps.",
+   "headline": "PHONE APPS TOO",
+   "footage": "hands using smartphone",
+   "visual": {
+    "type": "phone",
+    "title": "PHONE APPS TOO"
+   }
+  },
+  {
+   "say": "For you, it's a reminder that apps can do more than you notice, so keep them updated.",
+   "headline": "KEEP APPS UPDATED",
+   "footage": "phone app update screen",
+   "visual": {
+    "type": "phone",
+    "title": "KEEP APPS UPDATED"
+   }
+  },
+  {
+   "say": "Today, update your AI apps and delete the ones you don't use. Send this to a friend.",
+   "headline": "UPDATE TODAY",
+   "footage": "padlock on keyboard",
+   "visual": {
+    "type": "phone",
+    "title": "UPDATE TODAY"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "AI app removes hidden code from its apps 🔒",
+  "description": "Anthropic says it removed an intrusive module from Claude Desktop and plans to remove similar code from its Android and iPhone apps. Keep your apps updated and delete the ones you don't use.\n\nSource: The Hacker News - https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html\nMade with AI tools. Illustrated by RARK.\n#Shorts #TechNews #RARK",
+  "tags": [
+   "AI",
+   "privacy",
+   "Claude",
+   "app safety",
+   "tech news"
+  ]
+ },
+ "category": "ai",
+ "source": "The Hacker News"
+}
