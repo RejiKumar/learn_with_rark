@@ -1,0 +1,247 @@
+{
+ "id": "medicine-up-high",
+ "title": "Medicine Up High",
+ "label": "PILLS THAT LOOK LIKE SWEETS",
+ "cast": [
+  {
+   "name": "Rosa",
+   "kind": "woman"
+  },
+  {
+   "name": "Timo",
+   "kind": "boy"
+  },
+  {
+   "name": "Nana",
+   "kind": "granny"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Rosa's little boy Timo found a bright bottle on the low table.",
+   "headline": "BRIGHT BOTTLE",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "question",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "It was Nana's medicine. The tiny pills looked just like sweets to him.",
+   "headline": "NOT SWEETS",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "alert",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    },
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 2,
+       "mood": "calm",
+       "pose": "sleep"
+      }
+     ],
+     "props": [
+      {
+       "t": "zzz",
+       "x": 0.4,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Rosa saw it just in time and gently took the bottle away.",
+   "headline": "JUST IN TIME",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "walk"
+      },
+      {
+       "who": 1,
+       "mood": "sad",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Then she moved every medicine to a high shelf, inside a closed box.",
+   "headline": "HIGH SHELF",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "lock",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Now Timo plays freely, and Nana knows exactly where her pills are safe.",
+   "headline": "SAFE HOME",
+   "scene": [
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "sun",
+       "x": 0.7,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 2,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Keep all medicine up high and out of small hands. Share this with a family who needs it.",
+   "headline": "KEEP MEDICINE UP HIGH",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "tick",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why Medicine Belongs Up High 💊",
+  "description": "Little Timo thinks Nana's pills are sweets. One simple habit keeps every home safer."
+ },
+ "tags": [
+  "child safety",
+  "home safety",
+  "family tips",
+  "medicine"
+ ],
+ "category": "story"
+}

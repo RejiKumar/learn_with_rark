@@ -1,0 +1,253 @@
+{
+ "id": "save-maps-offline",
+ "title": "Download Maps First",
+ "label": "NO SIGNAL, NO PROBLEM",
+ "cast": [
+  {
+   "name": "Maya",
+   "kind": "woman"
+  },
+  {
+   "name": "Ben",
+   "kind": "boy"
+  },
+  {
+   "name": "Gran",
+   "kind": "granny"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Maya was driving her son Ben to Gran's farm, far from town.",
+   "headline": "LONG DRIVE",
+   "scene": [
+    {
+     "set": "road",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "car",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Halfway there, the phone signal dropped to nothing, and the map went blank.",
+   "headline": "NO SIGNAL",
+   "scene": [
+    {
+     "set": "road",
+     "time": "noon",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "NO SIGNAL"
+      }
+     ],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Ben worried, but Maya smiled. The night before, she saved the map for offline use.",
+   "headline": "SAVED MAP",
+   "scene": [
+    {
+     "set": "road",
+     "time": "noon",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "worry",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "question"
+    },
+    {
+     "set": "home",
+     "time": "night",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "SAVED"
+      },
+      {
+       "t": "moon",
+       "x": 0.8,
+       "text": ""
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The saved map still showed every road and turn, even with no signal.",
+   "headline": "STILL WORKS",
+   "scene": [
+    {
+     "set": "road",
+     "time": "noon",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.4,
+       "text": "MAP"
+      },
+      {
+       "t": "car",
+       "x": -0.5,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "They reached Gran's gate right on time, and warm hugs were waiting.",
+   "headline": "ON TIME",
+   "scene": [
+    {
+     "set": "street",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 2,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "walk"
+      },
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "house",
+       "x": 0.8,
+       "text": ""
+      },
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Save your map to your phone before a long trip. Share this with someone who travels.",
+   "headline": "SAVE MAPS BEFORE YOU GO",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 2,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "SAVED"
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Lost Signal On The Road? Do This 🗺️",
+  "description": "Maya's phone loses signal on the way to Gran's farm. A map she saved the night before gets them there."
+ },
+ "tags": [
+  "phone tips",
+  "offline maps",
+  "travel tips",
+  "technology"
+ ],
+ "category": "story"
+}

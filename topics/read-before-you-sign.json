@@ -1,0 +1,244 @@
+{
+ "id": "read-before-you-sign",
+ "title": "Read Before Signing",
+ "label": "THE TINY WORDS COST MORE",
+ "cast": [
+  {
+   "name": "Omar",
+   "kind": "man"
+  },
+  {
+   "name": "Lena",
+   "kind": "woman"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Omar was about to sign for a new phone plan in a hurry.",
+   "headline": "IN A HURRY",
+   "scene": [
+    {
+     "set": "shop",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "NEW"
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The seller smiled and said, sign here, it is only ten a month.",
+   "headline": "ONLY TEN",
+   "scene": [
+    {
+     "set": "shop",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "money",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "But Omar stopped and read every page, even the tiny words at the bottom.",
+   "headline": "STOP AND READ",
+   "scene": [
+    {
+     "set": "shop",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "question",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "There it was: after three months, the price jumped to thirty, for two whole years.",
+   "headline": "HIDDEN PRICE",
+   "scene": [
+    {
+     "set": "shop",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "board",
+       "x": 0.5,
+       "text": "10 a month|after 3 months: 3"
+      }
+     ],
+     "badge": "alert"
+    },
+    {
+     "set": "shop",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "calendar",
+       "x": 0.5,
+       "text": "2 YRS"
+      }
+     ],
+     "badge": "cross"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "He asked for a simpler plan, and paid a fair price he truly understood.",
+   "headline": "FAIR PRICE",
+   "scene": [
+    {
+     "set": "shop",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "tick",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    },
+    {
+     "set": "street",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "OK"
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Always read every page before you sign anything. Share this so others don't get caught.",
+   "headline": "READ BEFORE YOU SIGN",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "bulb",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Tiny Words That Cost More 📝",
+  "description": "Omar almost signs a phone plan in a hurry. Reading every page saves him a lot of money."
+ },
+ "tags": [
+  "money tips",
+  "read the contract",
+  "hidden fees",
+  "smart spending"
+ ],
+ "category": "story"
+}

@@ -1,0 +1,75 @@
+{
+ "id": "0-news-20261230-ui-tars-ai-agent-flaw",
+ "title": "AI Agent Flaw",
+ "label": "AI AGENT UNDER ATTACK",
+ "item": 19,
+ "beats": [
+  {
+   "say": "Hackers are attacking an AI agent that can control a computer.",
+   "headline": "AI UNDER ATTACK",
+   "footage": "hands typing laptop",
+   "visual": {
+    "type": "phone",
+    "title": "AI UNDER ATTACK"
+   }
+  },
+  {
+   "say": "It's UI-TARS, an open-source AI project from ByteDance.",
+   "headline": "UI-TARS AI AGENT",
+   "footage": "laptop on desk",
+   "visual": {
+    "type": "phone",
+    "title": "UI-TARS AI AGENT"
+   }
+  },
+  {
+   "say": "A critical flaw is being used in attacks to run commands without any login.",
+   "headline": "NO LOGIN NEEDED",
+   "footage": "padlock close up",
+   "visual": {
+    "type": "phone",
+    "title": "NO LOGIN NEEDED"
+   }
+  },
+  {
+   "say": "AI agents act on your computer, so one strangers can command is a real risk.",
+   "headline": "REAL RISK",
+   "footage": "city street night",
+   "visual": {
+    "type": "phone",
+    "title": "REAL RISK"
+   }
+  },
+  {
+   "say": "Most people don't use it. If you do, check the official project page for an update.",
+   "headline": "CHECK FOR UPDATE",
+   "footage": "hands using phone",
+   "visual": {
+    "type": "phone",
+    "title": "CHECK FOR UPDATE"
+   }
+  },
+  {
+   "say": "No update yet? Switch it off. Do it today, and send this to a friend who tries new AI tools.",
+   "headline": "SWITCH IT OFF",
+   "footage": "finger pressing power button",
+   "visual": {
+    "type": "phone",
+    "title": "SWITCH IT OFF"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Hackers Are Attacking This AI Agent 🤖",
+  "description": "A critical flaw in the open-source AI agent UI-TARS is being used in attacks. If you use it, check for an update or switch it off.\n\nSource: BleepingComputer - https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/\nMade with AI tools. Illustrated by RARK.\n#Shorts #TechNews #RARK",
+  "tags": [
+   "AI",
+   "cybersecurity",
+   "AI agent",
+   "tech news",
+   "online safety"
+  ]
+ },
+ "category": "ai",
+ "source": "BleepingComputer"
+}

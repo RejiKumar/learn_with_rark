@@ -1,0 +1,259 @@
+{
+ "id": "ask-before-you-judge",
+ "title": "Grumpy Neighbor",
+ "label": "HE NEVER WAVED BACK",
+ "cast": [
+  {
+   "name": "Leo",
+   "kind": "boy"
+  },
+  {
+   "name": "Mia",
+   "kind": "woman"
+  },
+  {
+   "name": "Sam",
+   "kind": "elder"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Leo thought old Mister Sam next door was rude. He never waved back.",
+   "headline": "RUDE?",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      },
+      {
+       "who": 2,
+       "mood": "calm",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "house",
+       "x": 0.8,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Every morning Leo waved, and every morning Sam just walked past.",
+   "headline": "NO WAVE",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 2,
+       "mood": "calm",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "sun",
+       "x": 0.7,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "sad",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "cross"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "His mom said, maybe there is a reason. Why not go and say hello?",
+   "headline": "MAYBE A REASON",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "bulb",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "So Leo walked right up close. Sam smiled big. My eyes are weak, he said, I never saw you!",
+   "headline": "WEAK EYES",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "walk"
+      },
+      {
+       "who": 2,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "none"
+    },
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 2,
+       "mood": "laugh",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Now Sam waves first, and Leo helps him carry his shopping bags.",
+   "headline": "NEW FRIENDS",
+   "scene": [
+    {
+     "set": "market",
+     "time": "day",
+     "chars": [
+      {
+       "who": 2,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "bag",
+       "x": 0.0,
+       "text": ""
+      },
+      {
+       "t": "heart",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Before you judge someone, get to know them first. Share this with someone kind.",
+   "headline": "ASK BEFORE YOU JUDGE",
+   "scene": [
+    {
+     "set": "park",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 2,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why He Never Waved Back 👋",
+  "description": "Leo thinks his old neighbor is rude. One brave hello shows him the real reason."
+ },
+ "tags": [
+  "kindness",
+  "life lessons",
+  "dont judge",
+  "stories for kids"
+ ],
+ "category": "story"
+}
