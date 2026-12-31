@@ -1,0 +1,61 @@
+{
+ "id": "ai-help-sell-old-things",
+ "title": "Sell Old Things",
+ "label": "LET AI WRITE YOUR LISTING",
+ "beats": [
+  {
+   "say": "Want to sell old things online? Let AI help write the listing.",
+   "headline": "SELL WITH AI",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Take clear photos in daylight, then open an assistant like ChatGPT, Claude or Gemini.",
+   "headline": "OPEN AN ASSISTANT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Share a photo and ask it to describe the item for a selling listing.",
+   "headline": "ASK FOR A LISTING",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Add true details yourself, like size, colour and any scratches.",
+   "headline": "ADD REAL DETAILS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "AI can make mistakes, so read every line and fix anything wrong before posting.",
+   "headline": "CHECK EVERY LINE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try one listing today. Apps change, so check your app. Share this with a friend who is clearing out!",
+   "headline": "TRY ONE TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Let AI Write Your Selling Listing 🏷️",
+  "description": "Use an AI assistant on your phone to turn a photo into a clear listing for things you want to sell. Always check the details before you post.",
+  "tags": [
+   "AI assistant",
+   "selling online",
+   "ChatGPT tips",
+   "phone tips",
+   "declutter"
+  ]
+ },
+ "category": "aiinfo"
+}

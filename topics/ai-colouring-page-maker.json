@@ -1,0 +1,61 @@
+{
+ "id": "ai-colouring-page-maker",
+ "title": "Colouring Page Maker",
+ "label": "AI COLOURING PAGES FOR KIDS",
+ "beats": [
+  {
+   "say": "Can AI make colouring pages for your kids? Yes, here is how.",
+   "headline": "COLOURING PAGES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Open an image tool, like Gemini, ChatGPT or Canva, on your phone.",
+   "headline": "OPEN AN IMAGE TOOL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Ask for a simple black and white colouring page with thick outlines.",
+   "headline": "ASK FOR OUTLINES",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Name what your child loves, like a cat in space or a dinosaur picnic.",
+   "headline": "ADD A FUN IDEA",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "AI can make mistakes, like odd shapes, so check it, then print or colour on a tablet.",
+   "headline": "CHECK THEN COLOUR",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Make one page together today. Apps change, so check your app. Share this with another parent!",
+   "headline": "MAKE ONE TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Make Colouring Pages With AI 🖍️",
+  "description": "Ask an AI image tool on your phone for simple colouring pages based on what your child loves. Check the picture, then print it or colour it on a tablet.",
+  "tags": [
+   "AI for parents",
+   "colouring pages",
+   "AI image tools",
+   "kids activities",
+   "Canva tips"
+  ]
+ },
+ "category": "aiinfo"
+}

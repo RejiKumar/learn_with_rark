@@ -1,0 +1,61 @@
+{
+ "id": "ai-day-out-planner",
+ "title": "Day Out Planner",
+ "label": "PLAN A DAY OUT WITH AI",
+ "beats": [
+  {
+   "say": "Can an AI assistant plan a fun day out near you?",
+   "headline": "PLAN A DAY OUT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Open an assistant like Claude, ChatGPT or Gemini and tell it your town.",
+   "headline": "NAME YOUR TOWN",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Say who is coming, what they enjoy, and how long you have.",
+   "headline": "SAY WHO AND WHAT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Ask for a simple plan with places, breaks and a rainy backup idea.",
+   "headline": "ASK FOR A PLAN",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "AI can make mistakes, so check opening times and details on official websites.",
+   "headline": "CHECK THE DETAILS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Plan one day out today. Apps change, so check your app. Share this with someone you love spending time with!",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Let AI Plan Your Next Day Out 🗺️",
+  "description": "Tell an AI assistant who is coming and what they enjoy, and get a simple plan for a day out. Always check opening times on official websites.",
+  "tags": [
+   "AI assistant",
+   "day out ideas",
+   "family plans",
+   "Gemini tips",
+   "phone tips"
+  ]
+ },
+ "category": "aiinfo"
+}
