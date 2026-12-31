@@ -1,0 +1,249 @@
+{
+ "id": "add-your-own-memories",
+ "title": "Add Your Own Words",
+ "label": "THE SPEECH FELT EMPTY",
+ "cast": [
+  {
+   "name": "Sam",
+   "kind": "boy"
+  },
+  {
+   "name": "Nana",
+   "kind": "granny"
+  },
+  {
+   "name": "Raj",
+   "kind": "man"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Sam had to give a short speech at Nana's seventieth birthday.",
+   "headline": "BIG SPEECH",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "calendar",
+       "x": 0.6,
+       "text": "70"
+      },
+      {
+       "t": "gift",
+       "x": -0.6,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "He asked an AI helper to write it. The speech sounded nice, but empty.",
+   "headline": "AI DRAFT",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "AI"
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "board",
+       "x": 0.5,
+       "text": "Dear Nana|You are great|Happ"
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Dad read it and said, 'It could be about anyone. Where is Nana?'",
+   "headline": "WHERE IS NANA?",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 2,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.0,
+       "text": "AI"
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "So Sam kept the AI draft, then added Nana's pancakes and her silly songs.",
+   "headline": "MAKE IT HERS",
+   "scene": [
+    {
+     "set": "home",
+     "time": "night",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "board",
+       "x": 0.5,
+       "text": "Sunday pancakes|Silly songs|"
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "At the party, Nana laughed, then cried happy tears, and hugged him tight.",
+   "headline": "HAPPY TEARS",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 2,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "gift",
+       "x": -0.7,
+       "text": ""
+      },
+      {
+       "t": "heart",
+       "x": 0.7,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Let AI start your words, then add your own memories to finish them. Share this before your next big day.",
+   "headline": "ADD YOUR OWN MEMORIES",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.6,
+       "text": "AI"
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The AI Speech That Needed One More Thing 🎂",
+  "description": "Sam used AI to start his birthday speech for Nana, then made it special with his own memories.",
+  "tags": [
+   "AI tips",
+   "birthday speech",
+   "family",
+   "writing help"
+  ]
+ },
+ "category": "story"
+}

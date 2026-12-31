@@ -1,0 +1,75 @@
+{
+ "id": "0-news-20261231-icloud-camera-ai",
+ "title": "iCloud Camera AI",
+ "label": "HOME CAMERA AI PERK",
+ "item": 14,
+ "beats": [
+  {
+   "say": "Your home camera is getting new AI features, but not for everyone.",
+   "headline": "NEW CAMERA AI",
+   "footage": "home security camera",
+   "visual": {
+    "type": "phone",
+    "title": "NEW CAMERA AI"
+   }
+  },
+  {
+   "say": "In iOS 27, Apple adds AI features for HomeKit cameras as a new iCloud+ perk.",
+   "headline": "IOS 27 PERK",
+   "footage": "hands using phone",
+   "visual": {
+    "type": "phone",
+    "title": "IOS 27 PERK"
+   }
+  },
+  {
+   "say": "The catch: it is meant for the higher storage plans, not every plan.",
+   "headline": "HIGHER PLANS ONLY",
+   "footage": "cloud storage server room",
+   "visual": {
+    "type": "phone",
+    "title": "HIGHER PLANS ONLY"
+   }
+  },
+  {
+   "say": "If you use an Apple home camera, this could be useful. If not, you can ignore it.",
+   "headline": "",
+   "footage": "smart home living room",
+   "visual": {
+    "type": "phone",
+    "title": "iCloud Camera AI"
+   }
+  },
+  {
+   "say": "Before paying for anything extra, check which iCloud plan you are on now.",
+   "headline": "CHECK YOUR PLAN",
+   "footage": "laptop on desk",
+   "visual": {
+    "type": "phone",
+    "title": "CHECK YOUR PLAN"
+   }
+  },
+  {
+   "say": "Check it today, and send this video to a friend with a smart camera.",
+   "headline": "CHECK TODAY",
+   "footage": "person texting friend",
+   "visual": {
+    "type": "phone",
+    "title": "CHECK TODAY"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Your home camera gets new AI features 🏠",
+  "description": "Apple is adding AI features for HomeKit cameras in iOS 27 as a perk for higher iCloud+ storage plans. Here is what it means and the one thing to check.\n\nSource: 9to5Mac - https://9to5mac.com/2026/12/31/icloud-has-new-perk-in-ios-27-if-you-pay-for-more-storage/\nMade with AI tools. Illustrated by RARK.\n#Shorts #TechNews #RARK",
+  "tags": [
+   "iCloud",
+   "iOS 27",
+   "HomeKit",
+   "AI",
+   "smart home"
+  ]
+ },
+ "category": "ai",
+ "source": "9to5Mac"
+}

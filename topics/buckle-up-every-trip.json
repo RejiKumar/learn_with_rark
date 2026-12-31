@@ -1,0 +1,250 @@
+{
+ "id": "buckle-up-every-trip",
+ "title": "Belt Before Engine",
+ "label": "JUST TWO STREETS AWAY?",
+ "cast": [
+  {
+   "name": "Dev",
+   "kind": "man"
+  },
+  {
+   "name": "Asha",
+   "kind": "girl"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Dev was driving his daughter Asha to the shop, just two streets away.",
+   "headline": "SHORT TRIP",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "walk"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "car",
+       "x": 0.6,
+       "text": ""
+      },
+      {
+       "t": "sun",
+       "x": -0.7,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Asha said, 'It is so close, do I really need my seat belt?'",
+   "headline": "REALLY NEED IT?",
+   "scene": [
+    {
+     "set": "road",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "car",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Dev smiled. 'Yes, every trip. We click first, then the car moves.'",
+   "headline": "CLICK FIRST",
+   "scene": [
+    {
+     "set": "road",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "car",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "On the way, a ball rolled out, and Dev stopped the car very suddenly.",
+   "headline": "SUDDEN STOP",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "car",
+       "x": 0.4,
+       "text": ""
+      },
+      {
+       "t": "alert",
+       "x": -0.5,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Their belts held them gently in their seats. Everyone was fine, even the ball.",
+   "headline": "SAFE",
+   "scene": [
+    {
+     "set": "road",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "car",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "shop",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Short trip or long trip, buckle up before the car moves. Share this with a driver you love.",
+   "headline": "BUCKLE UP EVERY TRIP",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "car",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why Dad Buckles Up Even for Short Trips 🚗",
+  "description": "A tiny story about clicking your seat belt before the car moves, every single time.",
+  "tags": [
+   "seat belt",
+   "car safety",
+   "family safety",
+   "kids safety"
+  ]
+ },
+ "category": "story"
+}

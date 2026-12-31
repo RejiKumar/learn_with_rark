@@ -1,0 +1,220 @@
+{
+ "id": "congratulate-the-winner",
+ "title": "Be A Good Loser",
+ "label": "SHE LOST BY ONE STEP",
+ "cast": [
+  {
+   "name": "Mia",
+   "kind": "girl"
+  },
+  {
+   "name": "Zara",
+   "kind": "girl"
+  },
+  {
+   "name": "Lena",
+   "kind": "woman"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Mia trained for weeks to win the school running race.",
+   "headline": "TRAINING",
+   "scene": [
+    {
+     "set": "park",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "calendar",
+       "x": 0.6,
+       "text": "RACE"
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "On race day, her friend Zara crossed the line just before her.",
+   "headline": "RACE DAY",
+   "scene": [
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "walk"
+      },
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "sign",
+       "x": 0.7,
+       "text": "FINISH LINE"
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Mia felt hot tears coming. She wanted to stomp away without a word.",
+   "headline": "SO UPSET",
+   "scene": [
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "angry",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "cloud",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "cross"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Then she remembered her mum's words: 'A good loser is still a winner.'",
+   "headline": "MUM'S WORDS",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 2,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "sad",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "bulb",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Mia walked over, hugged Zara, and said, 'Well done! Let's train together next year.'",
+   "headline": "WELL DONE",
+   "scene": [
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Losing hurts, but being kind to the winner makes you stronger. Share this with someone who plays to win.",
+   "headline": "CONGRATULATE THE WINNER",
+   "scene": [
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "sun",
+       "x": 0.7,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "She Lost the Race but Won Something Better 🏃",
+  "description": "Mia lost a race to her friend and chose kindness instead of anger.",
+  "tags": [
+   "kindness",
+   "sportsmanship",
+   "kids values",
+   "life lessons"
+  ]
+ },
+ "category": "story"
+}

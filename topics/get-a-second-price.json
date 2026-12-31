@@ -1,0 +1,249 @@
+{
+ "id": "get-a-second-price",
+ "title": "Get Another Quote",
+ "label": "PAY CASH RIGHT NOW?",
+ "cast": [
+  {
+   "name": "Rosa",
+   "kind": "granny"
+  },
+  {
+   "name": "Leo",
+   "kind": "man"
+  },
+  {
+   "name": "Tom",
+   "kind": "man"
+  }
+ ],
+ "beats": [
+  {
+   "say": "A man knocked on Rosa's door and said her roof was broken.",
+   "headline": "KNOCK KNOCK",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "house",
+       "x": 0.7,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "'I can fix it today, but you must pay me cash right now,' he said.",
+   "headline": "CASH NOW",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "money",
+       "x": 0.0,
+       "text": ""
+      },
+      {
+       "t": "clock",
+       "x": 0.7,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Rosa felt rushed. She said, 'I will get another price first,' and closed the door.",
+   "headline": "SLOW DOWN",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "lock",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Her son Tom called two builders they trusted. Both checked the roof carefully.",
+   "headline": "ASK AROUND",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 2,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": -0.5,
+       "text": "CALL"
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 2,
+       "mood": "happy",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "house",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The roof only needed one small tile. It cost very little, and Rosa paid after the job.",
+   "headline": "SMALL FIX",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 2,
+       "mood": "laugh",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "house",
+       "x": 0.6,
+       "text": ""
+      },
+      {
+       "t": "heart",
+       "x": -0.6,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "When someone rushes you to pay, slow down and get a second price. Please share this with your family.",
+   "headline": "GET A SECOND PRICE",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "sign",
+       "x": 0.5,
+       "text": "ASK TWICE"
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Roof Fix That Had to Be Paid Today 🏠",
+  "description": "Rosa was rushed to pay cash for a roof repair. Getting a second price saved her money.",
+  "tags": [
+   "scam awareness",
+   "home repair",
+   "seniors",
+   "money tips"
+  ]
+ },
+ "category": "story"
+}
