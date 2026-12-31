@@ -1,0 +1,235 @@
+{
+ "id": "ask-ai-for-the-steps",
+ "title": "Ask For Steps",
+ "label": "AI GAVE THE ANSWER",
+ "cast": [
+  {
+   "name": "Zara",
+   "kind": "girl"
+  },
+  {
+   "name": "Ben",
+   "kind": "man"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Zara was stuck on a hard maths question the night before a test.",
+   "headline": "STUCK",
+   "scene": [
+    {
+     "set": "home",
+     "time": "night",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "calendar",
+       "x": -0.6,
+       "text": "TEST"
+      },
+      {
+       "t": "question",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "She typed it into an AI helper, copied the answer, and felt done.",
+   "headline": "COPIED",
+   "scene": [
+    {
+     "set": "home",
+     "time": "night",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "ANSWER"
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "But the next question looked different, and Zara had no idea what to do.",
+   "headline": "LOST AGAIN",
+   "scene": [
+    {
+     "set": "home",
+     "time": "night",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "sad",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "board",
+       "x": 0.5,
+       "text": "Question two|???"
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Dad said, 'Ask it to explain the steps, and ask for a hint, not the answer.'",
+   "headline": "ASK FOR HINTS",
+   "scene": [
+    {
+     "set": "home",
+     "time": "night",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.0,
+       "text": "STEPS?"
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Zara tried it. She understood each step, then solved the next one by herself.",
+   "headline": "SHE GETS IT",
+   "scene": [
+    {
+     "set": "home",
+     "time": "night",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "board",
+       "x": 0.5,
+       "text": "Step one|Step two|Done!"
+      }
+     ],
+     "badge": "tick"
+    },
+    {
+     "set": "class",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "laugh",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "tick",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "When you use AI for homework, ask for the steps, not the answer. Share this with a student.",
+   "headline": "ASK AI FOR THE STEPS",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Use AI for Homework the Smart Way 🤖",
+  "description": "Zara copies an answer from an AI helper and gets stuck again. Then she asks for the steps and learns to solve it herself.",
+  "tags": [
+   "ai for students",
+   "homework help",
+   "study tips",
+   "smart habits"
+  ]
+ },
+ "category": "story"
+}

@@ -1,0 +1,223 @@
+{
+ "id": "hold-the-rail-on-the-bus",
+ "title": "Hold The Rail",
+ "label": "ONE HAND FOR SAFETY",
+ "cast": [
+  {
+   "name": "Ravi",
+   "kind": "man"
+  },
+  {
+   "name": "Rose",
+   "kind": "granny"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Ravi stood on the bus, eyes on his phone, both hands busy.",
+   "headline": "BUSY HANDS",
+   "scene": [
+    {
+     "set": "bus_in",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.4,
+       "text": "HI!"
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The bus stopped fast. Ravi wobbled and almost fell into a lady's shopping.",
+   "headline": "SUDDEN STOP",
+   "scene": [
+    {
+     "set": "bus_in",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "scared"
+      },
+      {
+       "who": 1,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "bag",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "An older lady smiled. 'Phone in one hand, rail in the other,' she said.",
+   "headline": "HOLD ON",
+   "scene": [
+    {
+     "set": "bus_in",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "wave"
+      },
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Ravi felt a bit silly, but he put one hand on the rail.",
+   "headline": "ONE HAND",
+   "scene": [
+    {
+     "set": "bus_in",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The next stop came even faster. This time Ravi stood steady, calm and safe.",
+   "headline": "STEADY",
+   "scene": [
+    {
+     "set": "bus_in",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "tick"
+    },
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "bus",
+       "x": -0.6,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "On a moving bus, always keep one hand on the rail. Share this with someone who rides the bus every day.",
+   "headline": "HOLD THE RAIL",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why You Should Always Hold the Bus Rail 🚌",
+  "description": "Ravi learns a tiny bus habit that keeps him steady when the bus stops fast. One hand on the rail keeps you safe.",
+  "tags": [
+   "bus safety",
+   "daily habits",
+   "safety tips",
+   "family cartoon"
+  ]
+ },
+ "category": "story"
+}

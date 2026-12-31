@@ -1,0 +1,240 @@
+{
+ "id": "never-pay-to-borrow",
+ "title": "Loan Fee Trap",
+ "label": "LOAN APPROVED? WAIT!",
+ "cast": [
+  {
+   "name": "Tom",
+   "kind": "man"
+  },
+  {
+   "name": "Jess",
+   "kind": "woman"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Tom needed money fast, and a message said: Loan approved! Just pay first.",
+   "headline": "LOAN APPROVED",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "LOAN OK"
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The message asked for a small fee before the loan could be sent.",
+   "headline": "PAY A FEE",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.4,
+       "text": "PAY FEE"
+      },
+      {
+       "t": "money",
+       "x": -0.5,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Tom reached for his money. His sister Jess stopped him and shook her head.",
+   "headline": "STOP",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "worry",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "money",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "'Real lenders never ask you to pay before you get the loan,' she said.",
+   "headline": "REAL LENDERS",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "sign",
+       "x": 0.6,
+       "text": "PAY FIRST? TRAP"
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Tom deleted the message. Later he asked his own bank, and kept his money safe.",
+   "headline": "MONEY SAFE",
+   "scene": [
+    {
+     "set": "home",
+     "time": "night",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.4,
+       "text": "DELETE"
+      },
+      {
+       "t": "cross",
+       "x": -0.4,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "office",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "lock",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "If a loan asks you to pay first, it is a trap. Share this to warn a friend.",
+   "headline": "NEVER PAY TO BORROW",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Loan Approved? Not If You Must Pay First 💸",
+  "description": "Tom almost pays a fee to get a loan, until his sister spots the trap. Real lenders never ask you to pay first.",
+  "tags": [
+   "loan scam",
+   "scam awareness",
+   "money tips",
+   "family cartoon"
+  ]
+ },
+ "category": "story"
+}
