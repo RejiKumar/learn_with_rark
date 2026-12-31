@@ -1,0 +1,75 @@
+{
+ "id": "0-news-20261231-ai-medical-scribes",
+ "title": "AI Doctor Notes",
+ "label": "AI MAY RECORD YOUR DOCTOR",
+ "item": 14,
+ "beats": [
+  {
+   "say": "Your next doctor's visit may have an AI listening in.",
+   "headline": "AI AT THE DOCTOR",
+   "footage": "doctor office waiting room",
+   "visual": {
+    "type": "phone",
+    "title": "AI AT THE DOCTOR"
+   }
+  },
+  {
+   "say": "AI medical scribes can record your appointment and turn the conversation into written notes.",
+   "headline": "AI MEDICAL SCRIBES",
+   "footage": "laptop typing clinic desk",
+   "visual": {
+    "type": "phone",
+    "title": "AI MEDICAL SCRIBES"
+   }
+  },
+  {
+   "say": "A nurse writing in Wired says it has benefits, but also risks worth knowing.",
+   "headline": "BENEFITS AND RISKS",
+   "footage": "hands holding phone recording",
+   "visual": {
+    "type": "phone",
+    "title": "BENEFITS AND RISKS"
+   }
+  },
+  {
+   "say": "The good news: you have rights as a patient, and you can ask questions.",
+   "headline": "YOU CAN ASK",
+   "footage": "patient talking in clinic",
+   "visual": {
+    "type": "phone",
+    "title": "YOU CAN ASK"
+   }
+  },
+  {
+   "say": "Simply ask the office: is an AI recording my visit, what happens to the recording, and who can see it?",
+   "headline": "3 SIMPLE QUESTIONS",
+   "footage": "hands writing notes notebook",
+   "visual": {
+    "type": "phone",
+    "title": "3 SIMPLE QUESTIONS"
+   }
+  },
+  {
+   "say": "Today, save these three questions in your notes app, and send this video to someone who sees a doctor often.",
+   "headline": "SAVE THESE TODAY",
+   "footage": "hands typing phone notes",
+   "visual": {
+    "type": "phone",
+    "title": "SAVE THESE TODAY"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Is AI Recording Your Doctor Visit? 🩺",
+  "description": "AI medical scribes may record and transcribe your next appointment. Here are three simple questions to ask your doctor's office.\n\nSource: Wired - https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/\nMade with AI tools. Illustrated by RARK.\n#Shorts #TechNews #RARK",
+  "tags": [
+   "AI",
+   "privacy",
+   "medical scribe",
+   "tech tips",
+   "health tech"
+  ]
+ },
+ "category": "ai",
+ "source": "Wired"
+}
