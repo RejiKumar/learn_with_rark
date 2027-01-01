@@ -1,0 +1,229 @@
+{
+ "id": "add-photo-when-asking",
+ "title": "Plant Photo Helper",
+ "label": "HER PLANT WAS TURNING YELLOW",
+ "cast": [
+  {
+   "name": "Lena",
+   "kind": "woman"
+  },
+  {
+   "name": "Max",
+   "kind": "boy"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Lena's favourite plant was turning yellow, and she did not know why.",
+   "headline": "SAD PLANT",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "sad",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "question",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "She typed 'my plant is sad' into an AI helper, but the answers were too vague.",
+   "headline": "TOO VAGUE",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "???"
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Her son Max said, 'Mum, show it a photo, and tell it how often you water.'",
+   "headline": "MAX'S IDEA",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "She snapped a clear picture. The helper said, 'Too much water. Let the soil dry.'",
+   "headline": "CLEAR ANSWER",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "PHOTO"
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.0,
+       "text": "LESS"
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "She watered less, and two weeks later, bright green leaves came back.",
+   "headline": "GREEN AGAIN",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "calendar",
+       "x": -0.6,
+       "text": "2 WKS"
+      },
+      {
+       "t": "sun",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "When you ask AI for help, show a photo and give details. Share this tip today!",
+   "headline": "ADD A PHOTO WHEN ASKING",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.6,
+       "text": "PHOTO"
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "One Photo Saved Her Yellow Plant 🌱",
+  "description": "Lena got vague answers until she showed the AI helper a photo. Clear details lead to clearer help.",
+  "tags": [
+   "ai tips",
+   "plant care",
+   "smart phone tips",
+   "everyday tech"
+  ]
+ },
+ "category": "story"
+}

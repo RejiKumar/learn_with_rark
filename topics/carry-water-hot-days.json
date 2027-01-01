@@ -1,0 +1,239 @@
+{
+ "id": "carry-water-hot-days",
+ "title": "Water On Hot Days",
+ "label": "SHE FORGOT ONE SIMPLE THING",
+ "cast": [
+  {
+   "name": "Mia",
+   "kind": "woman"
+  },
+  {
+   "name": "Dan",
+   "kind": "man"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Mia went for a long walk on the hottest day of summer.",
+   "headline": "HOT DAY",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "sun",
+       "x": 0.7,
+       "text": ""
+      },
+      {
+       "t": "thermometer",
+       "x": -0.7,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "She left her water bottle at home, because she was only going for a minute.",
+   "headline": "NO WATER",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "cup",
+       "x": -0.6,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "By noon, her head hurt and her legs felt weak and wobbly.",
+   "headline": "FEELING WEAK",
+   "scene": [
+    {
+     "set": "park",
+     "time": "noon",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "sun",
+       "x": 0.7,
+       "text": ""
+      },
+      {
+       "t": "thermometer",
+       "x": -0.7,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Her friend Dan saw her, gave her water, and helped her sit in the shade.",
+   "headline": "A FRIEND HELPS",
+   "scene": [
+    {
+     "set": "park",
+     "time": "noon",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "worry",
+       "pose": "walk"
+      }
+     ],
+     "props": [],
+     "badge": "none"
+    },
+    {
+     "set": "park",
+     "time": "noon",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "cup",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "After slow sips and a rest, Mia felt much better and walked home smiling.",
+   "headline": "MUCH BETTER",
+   "scene": [
+    {
+     "set": "street",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "walk"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "On hot days, carry water and sip it often. Share this with someone who loves the sun!",
+   "headline": "CARRY WATER ON HOT DAYS",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "cup",
+       "x": -0.6,
+       "text": ""
+      },
+      {
+       "t": "sun",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "She Forgot Water On The Hottest Day ☀️",
+  "description": "Mia goes out on a hot day without water. One simple habit keeps you feeling well in the heat.",
+  "tags": [
+   "summer safety",
+   "drink water",
+   "hot weather tips",
+   "family tips"
+  ]
+ },
+ "category": "story"
+}

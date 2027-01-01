@@ -1,0 +1,221 @@
+{
+ "id": "cover-your-pin",
+ "title": "Cover Your PIN",
+ "label": "SOMEONE WAS WATCHING HER",
+ "cast": [
+  {
+   "name": "Nia",
+   "kind": "woman"
+  },
+  {
+   "name": "Tom",
+   "kind": "man"
+  },
+  {
+   "name": "Gus",
+   "kind": "man"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Nia stopped at a cash machine on a busy street after work.",
+   "headline": "CASH MACHINE",
+   "scene": [
+    {
+     "set": "street",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "money",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "She started typing her secret number, not noticing a stranger standing very close.",
+   "headline": "TOO CLOSE",
+   "scene": [
+    {
+     "set": "street",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 2,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "lock",
+       "x": -0.7,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "He leaned in quietly, trying to see every button she pressed.",
+   "headline": "PEEKING",
+   "scene": [
+    {
+     "set": "street",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 2,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Her friend Tom saw it and said, 'Nia, cover the keys with your hand!'",
+   "headline": "COVER IT",
+   "scene": [
+    {
+     "set": "street",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "worry",
+       "pose": "wave"
+      },
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "She hid her fingers, and the stranger gave up and walked away. Her money stayed safe.",
+   "headline": "MONEY SAFE",
+   "scene": [
+    {
+     "set": "street",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 2,
+       "mood": "angry",
+       "pose": "walk"
+      }
+     ],
+     "props": [],
+     "badge": "cross"
+    },
+    {
+     "set": "street",
+     "time": "night",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "money",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Always cover your number with your hand when you pay or take cash. Share this with a friend!",
+   "headline": "ALWAYS COVER YOUR PIN",
+   "scene": [
+    {
+     "set": "shop",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "lock",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "A Stranger Watched Her At The Cash Machine 🔒",
+  "description": "Nia almost showed her secret number to a stranger. Covering the keys with your hand keeps your money safe.",
+  "tags": [
+   "scam awareness",
+   "pin safety",
+   "money tips",
+   "cash machine"
+  ]
+ },
+ "category": "story"
+}

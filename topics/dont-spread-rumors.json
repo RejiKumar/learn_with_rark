@@ -1,0 +1,202 @@
+{
+ "id": "dont-spread-rumors",
+ "title": "Stop The Rumor",
+ "label": "EVERYONE WAS WHISPERING ABOUT HIM",
+ "cast": [
+  {
+   "name": "Zoe",
+   "kind": "girl"
+  },
+  {
+   "name": "Ana",
+   "kind": "girl"
+  },
+  {
+   "name": "Kai",
+   "kind": "boy"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Zoe heard a story at school that her friend Kai stole a lunchbox.",
+   "headline": "A RUMOR",
+   "scene": [
+    {
+     "set": "class",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "bag",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Everyone was whispering it, and Zoe wanted to tell her best friend Ana too.",
+   "headline": "WHISPERS",
+   "scene": [
+    {
+     "set": "class",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "walk"
+      },
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "But she stopped and thought, 'What if it is not true? Kai would feel awful.'",
+   "headline": "STOP AND THINK",
+   "scene": [
+    {
+     "set": "class",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "So she asked Kai kindly. He laughed and said, 'It was mine! Same colour!'",
+   "headline": "ASK KINDLY",
+   "scene": [
+    {
+     "set": "park",
+     "time": "noon",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 2,
+       "mood": "laugh",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "bag",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Zoe told everyone the truth, and the whispering stopped. Kai smiled all day.",
+   "headline": "TRUTH WINS",
+   "scene": [
+    {
+     "set": "class",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 2,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Before you pass on a story, check if it is true. Please share this video!",
+   "headline": "DON'T SPREAD RUMORS",
+   "scene": [
+    {
+     "set": "park",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Lunchbox Rumor That Wasn't True 💬",
+  "description": "Zoe almost repeated a rumor about her friend. Checking first showed her the truth.",
+  "tags": [
+   "kindness",
+   "life lessons",
+   "kids values",
+   "honesty"
+  ]
+ },
+ "category": "story"
+}
