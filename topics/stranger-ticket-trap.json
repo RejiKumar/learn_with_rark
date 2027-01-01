@@ -1,0 +1,257 @@
+{
+ "id": "stranger-ticket-trap",
+ "title": "Ticket From Stranger",
+ "label": "CHEAP TICKETS? WAIT!",
+ "cast": [
+  {
+   "name": "Nina",
+   "kind": "woman"
+  },
+  {
+   "name": "Rosa",
+   "kind": "woman"
+  },
+  {
+   "name": "Tom",
+   "kind": "man"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Nina finds cheap concert tickets from a stranger online.",
+   "headline": "CHEAP TICKETS",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "SALE"
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "He sends a photo of the tickets and says, pay me now, many people want them.",
+   "headline": "PAY NOW!",
+   "scene": [
+    {
+     "set": "street",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 2,
+       "mood": "laugh",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "PAY NOW"
+      }
+     ],
+     "badge": "alert"
+    },
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "money",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Nina almost pays. Then her friend Rosa asks, why not buy from the real ticket seller?",
+   "headline": "GOOD QUESTION",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Rosa explains that one ticket photo can be sold to many people. Then the stranger stops replying.",
+   "headline": "PHOTO TRICK",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "board",
+       "x": 0.0,
+       "text": "one photo|many buyers"
+      }
+     ],
+     "badge": "bulb"
+    },
+    {
+     "set": "home",
+     "time": "night",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "BLOCKED"
+      }
+     ],
+     "badge": "cross"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Nina buys real tickets from the official seller. At the gate, they scan perfectly.",
+   "headline": "REAL TICKETS",
+   "scene": [
+    {
+     "set": "street",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "walk"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.4,
+       "text": "OK"
+      },
+      {
+       "t": "tick",
+       "x": 0.8,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Only buy tickets from the official seller, never from strangers. Share this before your next show.",
+   "headline": "BUY FROM OFFICIAL SELLERS",
+   "scene": [
+    {
+     "set": "park",
+     "time": "night",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "laugh",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "moon",
+       "x": 0.8,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Cheap Concert Ticket Trap 🎟️",
+  "description": "Nina almost pays a stranger for concert tickets. One simple habit keeps her money safe.",
+  "tags": [
+   "ticket scam",
+   "scam awareness",
+   "online safety",
+   "money tips"
+  ]
+ },
+ "category": "story"
+}

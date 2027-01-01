@@ -1,0 +1,61 @@
+{
+ "id": "lift-photo-subject-sticker",
+ "title": "Photo Into Sticker",
+ "label": "TURN YOUR PET INTO STICKERS",
+ "beats": [
+  {
+   "say": "Want to turn a photo of your pet into a fun sticker?",
+   "headline": "PHOTO TO STICKER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Many photo apps can lift out the main subject. Just press and hold on it.",
+   "headline": "PRESS AND HOLD",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The AI finds the edges and removes the background. Then tap copy, share or add sticker.",
+   "headline": "BACKGROUND GONE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Paste it into a chat, or add it to Canva or CapCut for a card.",
+   "headline": "CANVA OR CAPCUT",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "AI can make mistakes, like cutting off a tail, so zoom in and check first.",
+   "headline": "ZOOM AND CHECK",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try it today with a photo you own. Apps change, so check yours. Share this video!",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Turn Any Photo Into a Sticker With AI 🐶",
+  "description": "Your phone's photo app can lift the main subject out of a picture. Here is how to make a fun sticker in seconds.",
+  "tags": [
+   "ai photo tips",
+   "phone tricks",
+   "stickers",
+   "canva",
+   "capcut"
+  ]
+ },
+ "category": "aiinfo"
+}

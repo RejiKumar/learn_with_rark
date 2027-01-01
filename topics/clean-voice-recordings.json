@@ -1,0 +1,61 @@
+{
+ "id": "clean-voice-recordings",
+ "title": "Clean Voice Recordings",
+ "label": "FIX NOISY VOICE RECORDINGS",
+ "beats": [
+  {
+   "say": "Recorded your own voice, but the room sounds noisy or echoey?",
+   "headline": "NOISY RECORDING",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Many video apps have an AI tool to clean up sound, like noise reduction in CapCut.",
+   "headline": "NOISE REDUCTION",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "First, record close to your phone in a quiet spot. AI works best with a good start.",
+   "headline": "QUIET SPOT FIRST",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Then switch it on. It softens background hum, wind and echo.",
+   "headline": "SWITCH IT ON",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "AI can make mistakes and sound robotic, so listen back. Only use your own voice, or one you have permission for.",
+   "headline": "YOUR OWN VOICE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try it today on a short clip. Apps change, so check yours. Please share this video!",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Make Your Voice Recordings Sound Clear With AI 🎙️",
+  "description": "AI sound tools in apps like CapCut can reduce background noise and echo. Record well first, then let AI clean it up.",
+  "tags": [
+   "capcut tips",
+   "voice recording",
+   "ai audio",
+   "noise reduction",
+   "phone video"
+  ]
+ },
+ "category": "aiinfo"
+}

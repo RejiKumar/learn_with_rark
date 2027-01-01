@@ -1,0 +1,61 @@
+{
+ "id": "edit-in-small-steps",
+ "title": "Edit In Small Steps",
+ "label": "BETTER AI EDITS, STEP BY STEP",
+ "beats": [
+  {
+   "say": "How do you get better AI picture edits? Go step by step.",
+   "headline": "STEP BY STEP",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Tools like ChatGPT and Gemini can edit or create pictures from your words.",
+   "headline": "CHATGPT AND GEMINI",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Ask for one change at a time, like make the sky brighter. Then look at the result.",
+   "headline": "ONE CHANGE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "If it is close, ask for the next small change. If not, say exactly what to fix.",
+   "headline": "SAY WHAT TO FIX",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "AI can make mistakes, like odd hands or changed faces. Never upload private photos, and keep your original saved.",
+   "headline": "KEEP THE ORIGINAL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Try one small edit today. Apps change, so check yours. Share this video!",
+   "headline": "TRY IT TODAY",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Simple Trick for Better AI Photo Edits 🖼️",
+  "description": "Ask AI for one change at a time and your pictures turn out much better. Always check the result and keep your original.",
+  "tags": [
+   "ai photo editing",
+   "chatgpt tips",
+   "gemini",
+   "prompt tips",
+   "phone ai"
+  ]
+ },
+ "category": "aiinfo"
+}

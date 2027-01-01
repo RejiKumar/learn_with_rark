@@ -1,0 +1,218 @@
+{
+ "id": "name-files-with-dates",
+ "title": "Name Files Clearly",
+ "label": "WHICH FILE IS FINAL?",
+ "cast": [
+  {
+   "name": "Omar",
+   "kind": "man"
+  },
+  {
+   "name": "Lena",
+   "kind": "woman"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Omar's boss needs last month's report, and she needs it right now.",
+   "headline": "RIGHT NOW",
+   "scene": [
+    {
+     "set": "office",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "worry",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "clock",
+       "x": 0.8,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "He opens his folder. Report, new report, final, final two, final really. Which one?",
+   "headline": "WHICH ONE?",
+   "scene": [
+    {
+     "set": "office",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "board",
+       "x": 0.5,
+       "text": "final|final two|final really"
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "He opens them one by one. Ten minutes pass, and Lena is still waiting.",
+   "headline": "STILL WAITING",
+   "scene": [
+    {
+     "set": "office",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "clock",
+       "x": 0.7,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "office",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "angry",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Finally he finds it. That day, he renames every file with the topic and the date.",
+   "headline": "NEW NAMES",
+   "scene": [
+    {
+     "set": "office",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "board",
+       "x": 0.5,
+       "text": "sales report|march|two files"
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The next month, Lena asks again. Omar types one word and finds it in seconds.",
+   "headline": "FOUND FAST",
+   "scene": [
+    {
+     "set": "office",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "tick",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Give every file a clear name with the date, and save yourself time. Share this with a busy friend.",
+   "headline": "NAME FILES WITH DATES",
+   "scene": [
+    {
+     "set": "office",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "laugh",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Final, Final Two, Final Really? 📁",
+  "description": "Omar cannot find the right report when his boss needs it. One simple naming habit fixes it for good.",
+  "tags": [
+   "computer tips",
+   "file names",
+   "work habits",
+   "productivity"
+  ]
+ },
+ "category": "story"
+}

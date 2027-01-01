@@ -1,0 +1,250 @@
+{
+ "id": "meet-at-the-clock",
+ "title": "Meet At Clock",
+ "label": "LOST AT THE BUSY MARKET?",
+ "cast": [
+  {
+   "name": "Mira",
+   "kind": "woman"
+  },
+  {
+   "name": "Leo",
+   "kind": "boy"
+  },
+  {
+   "name": "Sam",
+   "kind": "man"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Mira takes little Leo to the busy Sunday market.",
+   "headline": "MARKET DAY",
+   "scene": [
+    {
+     "set": "market",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "walk"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "sun",
+       "x": 0.8,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Before they start, she points at the big clock. If we lose each other, meet right here.",
+   "headline": "THE PLAN",
+   "scene": [
+    {
+     "set": "market",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "clock",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Leo stops to watch a man juggling apples. When he turns around, his mum is gone.",
+   "headline": "WHERE'S MUM?",
+   "scene": [
+    {
+     "set": "market",
+     "time": "day",
+     "chars": [
+      {
+       "who": 2,
+       "mood": "laugh",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "none"
+    },
+    {
+     "set": "market",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "He feels worried, but he remembers. He walks straight back to the big clock and waits.",
+   "headline": "HE REMEMBERS",
+   "scene": [
+    {
+     "set": "market",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "worry",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "clock",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "bulb"
+    },
+    {
+     "set": "market",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "clock",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "A minute later, Mira comes running. She hugs him tight. You did exactly right!",
+   "headline": "TOGETHER AGAIN",
+   "scene": [
+    {
+     "set": "market",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "walk"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "clock",
+       "x": 0.6,
+       "text": ""
+      },
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "In crowded places, always pick a meeting spot first. Share this with a parent you love.",
+   "headline": "PICK A MEETING SPOT",
+   "scene": [
+    {
+     "set": "park",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "wave"
+      }
+     ],
+     "props": [],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Lost at the Market? This Plan Saved Leo 🧭",
+  "description": "A little boy gets separated from his mum at a busy market. One simple plan brings them back together.",
+  "tags": [
+   "child safety",
+   "family tips",
+   "crowd safety",
+   "parenting"
+  ]
+ },
+ "category": "story"
+}

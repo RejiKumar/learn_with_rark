@@ -1,0 +1,219 @@
+{
+ "id": "cheer-when-friends-win",
+ "title": "Clap For Friends",
+ "label": "HER FRIEND WON INSTEAD",
+ "cast": [
+  {
+   "name": "Ava",
+   "kind": "girl"
+  },
+  {
+   "name": "Zoe",
+   "kind": "girl"
+  },
+  {
+   "name": "Ruth",
+   "kind": "woman"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Ava hoped her drawing would win, but her friend Zoe won instead.",
+   "headline": "THE WINNER",
+   "scene": [
+    {
+     "set": "class",
+     "time": "day",
+     "chars": [
+      {
+       "who": 2,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "wave"
+      },
+      {
+       "who": 0,
+       "mood": "sad",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "gift",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Ava feels a hot, tight feeling inside. She turns away and does not say a word.",
+   "headline": "FEELING JEALOUS",
+   "scene": [
+    {
+     "set": "class",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "angry",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Then she sees Zoe looking at her, smiling and hoping her best friend is proud.",
+   "headline": "ZOE WAITS",
+   "scene": [
+    {
+     "set": "class",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Ava takes a deep breath, walks over, and says, your drawing is really beautiful.",
+   "headline": "KIND WORDS",
+   "scene": [
+    {
+     "set": "class",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "walk"
+      }
+     ],
+     "props": [],
+     "badge": "none"
+    },
+    {
+     "set": "class",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Zoe hugs her. Next week, Zoe helps Ava practise shading, and they draw together.",
+   "headline": "BETTER FRIENDS",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Cheering for a friend makes both of you happier. Share this with a friend you cheer for.",
+   "headline": "CHEER WHEN FRIENDS WIN",
+   "scene": [
+    {
+     "set": "park",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "laugh",
+       "pose": "wave"
+      },
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "wave"
+      }
+     ],
+     "props": [],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "When Your Best Friend Wins Instead 🏆",
+  "description": "Ava feels jealous when her friend wins the drawing prize. One kind choice makes them both happier.",
+  "tags": [
+   "kindness",
+   "friendship",
+   "life lessons",
+   "values for kids"
+  ]
+ },
+ "category": "story"
+}
