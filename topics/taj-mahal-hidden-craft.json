@@ -1,0 +1,61 @@
+{
+ "id": "taj-mahal-hidden-craft",
+ "title": "Taj Mahal Craft",
+ "label": "WHY THE TOWERS LEAN",
+ "beats": [
+  {
+   "say": "The Taj Mahal's tall towers lean slightly outward, and that was planned.",
+   "headline": "TOWERS THAT LEAN",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Builders tilted the corner minarets a little, so they would fall away from the tomb.",
+   "headline": "BUILT FOR SAFETY",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The white marble is inlaid with coloured stones, a craft called pietra dura.",
+   "headline": "STONE INLAY ART",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Lines of writing around the arches grow larger near the top, so they look even from below.",
+   "headline": "CLEVER LETTERING",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Visitors notice the marble seems to change colour, soft pink at dawn and warm gold at sunset.",
+   "headline": "CHANGING COLOURS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Share this with someone who dreams of seeing the Taj Mahal in person.",
+   "headline": "SHARE THE DREAM",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Why the Taj Mahal's Towers Lean Outward 🕌",
+  "description": "Little-known facts about the craft and design of the Taj Mahal in Agra. A short, respectful look at one of the world's most famous monuments.",
+  "tags": [
+   "Taj Mahal",
+   "Agra",
+   "Indian heritage",
+   "architecture facts",
+   "pietra dura"
+  ]
+ },
+ "category": "heritage"
+}

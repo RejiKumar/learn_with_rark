@@ -1,0 +1,74 @@
+{
+ "id": "0-news-20270102-ai-chat-titles-shared",
+ "title": "AI Chat Privacy",
+ "label": "YOUR AI CHATS AREN'T PRIVATE",
+ "item": 27,
+ "beats": [
+  {
+   "say": "An AI company just admitted sharing chat titles and locations.",
+   "headline": "AI DATA SHARED",
+   "footage": "hands typing phone",
+   "visual": {
+    "type": "phone",
+    "title": "AI DATA SHARED"
+   }
+  },
+  {
+   "say": "Anthropic, maker of Claude, says it unintentionally sent chat titles and location data to another company.",
+   "headline": "CLAUDE DATA SENT",
+   "footage": "laptop on desk",
+   "visual": {
+    "type": "phone",
+    "title": "CLAUDE DATA SENT"
+   }
+  },
+  {
+   "say": "That company is Sift, a fraud prevention platform. It went on for more than two years.",
+   "headline": "OVER TWO YEARS",
+   "footage": "city street night",
+   "visual": {
+    "type": "phone",
+    "title": "OVER TWO YEARS"
+   }
+  },
+  {
+   "say": "Anthropic wrote that Sift doesn't need all this data, and it shouldn't have sent it.",
+   "headline": "NOT NEEDED",
+   "footage": "server room cables",
+   "visual": {
+    "type": "phone",
+    "title": "NOT NEEDED"
+   }
+  },
+  {
+   "say": "For you, the lesson works for any chatbot: treat chats like postcards. Keep passwords and private details out.",
+   "headline": "KEEP IT PRIVATE",
+   "footage": "padlock close up",
+   "visual": {
+    "type": "phone",
+    "title": "KEEP IT PRIVATE"
+   }
+  },
+  {
+   "say": "Today, check the privacy settings in your AI apps, and send this video to someone who uses them.",
+   "headline": "CHECK SETTINGS TODAY",
+   "footage": "person scrolling smartphone",
+   "visual": {
+    "type": "phone",
+    "title": "CHECK SETTINGS TODAY"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "Your AI chat titles were shared 🔒",
+  "description": "Anthropic says it unintentionally sent Claude chat titles and location data to a fraud prevention company for more than two years. Here is a simple way to keep your AI chats safer.\n\nSource: The Verge - https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift\nMade with AI tools. Illustrated by RARK.\n#Shorts #TechNews #RARK",
+  "tags": [
+   "AI privacy",
+   "Claude",
+   "chatbot safety",
+   "tech news"
+  ]
+ },
+ "category": "ai",
+ "source": "The Verge"
+}

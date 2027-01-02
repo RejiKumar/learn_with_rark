@@ -1,0 +1,61 @@
+{
+ "id": "lotus-temple-delhi",
+ "title": "Delhi's Marble Flower",
+ "label": "A FLOWER MADE OF MARBLE",
+ "beats": [
+  {
+   "say": "This building in Delhi looks like a giant flower made of marble.",
+   "headline": "A STONE FLOWER",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The Lotus Temple is a Bahá'í House of Worship that opened a few decades ago.",
+   "headline": "THE LOTUS TEMPLE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Its petal shapes are covered in white marble quarried on Mount Pentelikon in Greece.",
+   "headline": "MARBLE FROM GREECE",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Pools of water surround it, looking like leaves and helping keep the inside cool.",
+   "headline": "COOLING POOLS",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "People of every faith may enter, and inside visitors sit in quiet prayer or reflection.",
+   "headline": "OPEN TO ALL",
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Share this with someone who would love a peaceful visit in Delhi.",
+   "headline": "SHARE THE CALM",
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Delhi Temple Shaped Like a Lotus Flower 🪷",
+  "description": "Little-known facts about the design and building of the Lotus Temple in Delhi. A calm, family-friendly look at a modern landmark open to all.",
+  "tags": [
+   "Lotus Temple",
+   "Delhi",
+   "Bahai House of Worship",
+   "modern architecture",
+   "India travel"
+  ]
+ },
+ "category": "heritage"
+}
