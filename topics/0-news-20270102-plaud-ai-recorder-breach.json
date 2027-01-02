@@ -1,0 +1,75 @@
+{
+ "id": "0-news-20270102-plaud-ai-recorder-breach",
+ "title": "Plaud Recorder Breach",
+ "label": "AI RECORDER DATA BREACH",
+ "item": 27,
+ "beats": [
+  {
+   "say": "Do you use an AI voice recorder? Your recordings may have been exposed.",
+   "headline": "AI RECORDER ALERT",
+   "footage": "hand holding voice recorder",
+   "visual": {
+    "type": "phone",
+    "title": "AI RECORDER ALERT"
+   }
+  },
+  {
+   "say": "Plaud, a popular AI recorder brand, says a hacker accessed some customer data in a cybersecurity incident.",
+   "headline": "PLAUD DATA BREACH",
+   "footage": "hooded hacker laptop dark",
+   "visual": {
+    "type": "phone",
+    "title": "PLAUD DATA BREACH"
+   }
+  },
+  {
+   "say": "Plaud says recordings, transcripts, and AI summaries were accessed. That could include private conversations.",
+   "headline": "PRIVATE TALKS",
+   "footage": "people talking meeting table",
+   "visual": {
+    "type": "phone",
+    "title": "PRIVATE TALKS"
+   }
+  },
+  {
+   "say": "Only some accounts were affected, and users with a data subscription received a notice.",
+   "headline": "CHECK FOR A NOTICE",
+   "footage": "hands typing email laptop",
+   "visual": {
+    "type": "phone",
+    "title": "CHECK FOR A NOTICE"
+   }
+  },
+  {
+   "say": "So check your inbox for that message, and delete recordings you no longer need.",
+   "headline": "DELETE OLD RECORDINGS",
+   "footage": "hands using smartphone app",
+   "visual": {
+    "type": "phone",
+    "title": "DELETE OLD RECORDINGS"
+   }
+  },
+  {
+   "say": "Do that today, think before recording private talks, and send this video to someone who uses AI gadgets.",
+   "headline": "DO IT TODAY",
+   "footage": "padlock on keyboard",
+   "visual": {
+    "type": "phone",
+    "title": "DO IT TODAY"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "AI voice recorder data breach: check now 🔒",
+  "description": "Plaud says a hacker accessed some customer recordings, transcripts, and AI summaries. Here is the one simple thing to do today.\n\nSource: 9to5Mac - https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/\nMade with AI tools. Illustrated by RARK.\n#Shorts #TechNews #RARK",
+  "tags": [
+   "Plaud",
+   "data breach",
+   "AI safety",
+   "privacy",
+   "tech news"
+  ]
+ },
+ "category": "ai",
+ "source": "9to5Mac"
+}
