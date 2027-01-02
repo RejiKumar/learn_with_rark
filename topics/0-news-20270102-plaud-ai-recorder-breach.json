@@ -1,58 +1,58 @@
 {
  "id": "0-news-20270102-plaud-ai-recorder-breach",
  "title": "Plaud Recorder Breach",
- "label": "AI RECORDER DATA BREACH",
- "item": 27,
+ "label": "AI RECORDER DATA LEAK",
+ "item": 16,
  "beats": [
   {
-   "say": "Do you use an AI voice recorder? Your recordings may have been exposed.",
-   "headline": "AI RECORDER ALERT",
-   "footage": "hand holding voice recorder",
+   "say": "Your AI voice recorder may have leaked your private conversations.",
+   "headline": "AI RECORDER LEAK?",
+   "footage": "voice recorder on desk",
    "visual": {
     "type": "phone",
-    "title": "AI RECORDER ALERT"
+    "title": "AI RECORDER LEAK?"
    }
   },
   {
-   "say": "Plaud, a popular AI recorder brand, says a hacker accessed some customer data in a cybersecurity incident.",
-   "headline": "PLAUD DATA BREACH",
-   "footage": "hooded hacker laptop dark",
+   "say": "Plaud, a popular maker of AI voice recorders, just announced a data breach.",
+   "headline": "PLAUD BREACH",
+   "footage": "hands holding small gadget",
    "visual": {
     "type": "phone",
-    "title": "PLAUD DATA BREACH"
+    "title": "PLAUD BREACH"
    }
   },
   {
-   "say": "Plaud says recordings, transcripts, and AI summaries were accessed. That could include private conversations.",
-   "headline": "PRIVATE TALKS",
-   "footage": "people talking meeting table",
+   "say": "A hacker actually got in. Recordings, transcripts, and AI summaries may have been exposed.",
+   "headline": "HACKER GOT IN",
+   "footage": "laptop typing dark room",
    "visual": {
     "type": "phone",
-    "title": "PRIVATE TALKS"
+    "title": "HACKER GOT IN"
    }
   },
   {
-   "say": "Only some accounts were affected, and users with a data subscription received a notice.",
-   "headline": "CHECK FOR A NOTICE",
-   "footage": "hands typing email laptop",
+   "say": "Customers with a data subscription received a notice about a cybersecurity incident. Check your email, including spam.",
+   "headline": "CHECK YOUR EMAIL",
+   "footage": "hands scrolling phone email",
    "visual": {
     "type": "phone",
-    "title": "CHECK FOR A NOTICE"
+    "title": "CHECK YOUR EMAIL"
    }
   },
   {
-   "say": "So check your inbox for that message, and delete recordings you no longer need.",
-   "headline": "DELETE OLD RECORDINGS",
-   "footage": "hands using smartphone app",
+   "say": "Then open the app and delete old recordings you no longer need. Less stored means less that can be exposed.",
+   "headline": "DELETE OLD FILES",
+   "footage": "person tapping phone app",
    "visual": {
     "type": "phone",
-    "title": "DELETE OLD RECORDINGS"
+    "title": "DELETE OLD FILES"
    }
   },
   {
-   "say": "Do that today, think before recording private talks, and send this video to someone who uses AI gadgets.",
+   "say": "Do both today, and send this video to anyone who uses an AI recorder.",
    "headline": "DO IT TODAY",
-   "footage": "padlock on keyboard",
+   "footage": "padlock on door",
    "visual": {
     "type": "phone",
     "title": "DO IT TODAY"
@@ -60,16 +60,16 @@
   }
  ],
  "youtube": {
-  "title": "AI voice recorder data breach: check now 🔒",
-  "description": "Plaud says a hacker accessed some customer recordings, transcripts, and AI summaries. Here is the one simple thing to do today.\n\nSource: 9to5Mac - https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/\nMade with AI tools. Illustrated by RARK.\n#Shorts #TechNews #RARK",
+  "title": "Your AI Voice Recorder May Have Leaked 🎙️",
+  "description": "Plaud announced a data breach where a hacker accessed user recordings, transcripts and AI summaries. Here is the one simple thing to do today.\n\nSource: The Verge - https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder\nMade with AI tools. Illustrated by RARK.\n#Shorts #TechNews #RARK",
   "tags": [
+   "AI",
    "Plaud",
    "data breach",
-   "AI safety",
    "privacy",
    "tech news"
   ]
  },
  "category": "ai",
- "source": "9to5Mac"
+ "source": "The Verge"
 }

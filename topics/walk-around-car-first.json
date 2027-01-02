@@ -1,0 +1,235 @@
+{
+ "id": "walk-around-car-first",
+ "title": "Walk Around Car",
+ "label": "HE ALMOST MISSED THIS",
+ "cast": [
+  {
+   "name": "Ravi",
+   "kind": "man"
+  },
+  {
+   "name": "Mia",
+   "kind": "girl"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Ravi was late for work and jumped into his car in a hurry.",
+   "headline": "LATE AGAIN",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "clock",
+       "x": 0.7,
+       "text": ""
+      },
+      {
+       "t": "bag",
+       "x": -0.6,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    },
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "car",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "He almost put it in reverse. Then he remembered his small habit.",
+   "headline": "WAIT",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "car",
+       "x": 0.4,
+       "text": ""
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "He got out and walked all the way around the car first.",
+   "headline": "CHECK",
+   "scene": [
+    {
+     "set": "road",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "car",
+       "x": -0.3,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Behind the back wheel sat Mia's little bike, too low to see from his seat.",
+   "headline": "HIDDEN",
+   "scene": [
+    {
+     "set": "road",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "car",
+       "x": -0.4,
+       "text": ""
+      },
+      {
+       "t": "alert",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "He moved the bike, and Mia ran out laughing to hug him goodbye.",
+   "headline": "ALL SAFE",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Always walk around your car before you drive backwards. Share this with every driver you love.",
+   "headline": "WALK AROUND YOUR CAR",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "car",
+       "x": 0.5,
+       "text": ""
+      },
+      {
+       "t": "tick",
+       "x": -0.5,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "One Walk Around Your Car Can Save the Day 🚗",
+  "description": "Ravi was in a rush, but one small habit made him look first. Check around your car before you reverse.",
+  "tags": [
+   "car safety",
+   "driving habits",
+   "family safety",
+   "reversing"
+  ]
+ },
+ "category": "story"
+}

@@ -1,0 +1,224 @@
+{
+ "id": "own-your-mistakes-early",
+ "title": "The Price List",
+ "label": "NOBODY NOTICED HER MISTAKE",
+ "cast": [
+  {
+   "name": "Nina",
+   "kind": "woman"
+  },
+  {
+   "name": "Joe",
+   "kind": "man"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Nina found a big mistake in the price list she sent yesterday.",
+   "headline": "OOPS",
+   "scene": [
+    {
+     "set": "office",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "board",
+       "x": 0.5,
+       "text": "PRICES|WRONG|SENT"
+      }
+     ],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Nobody had noticed yet. She could stay quiet and hope it passed.",
+   "headline": "STAY QUIET?",
+   "scene": [
+    {
+     "set": "office",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "question",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Her stomach felt tight. She took a deep breath and went to her boss.",
+   "headline": "BE BRAVE",
+   "scene": [
+    {
+     "set": "office",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "clock",
+       "x": 0.6,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "office",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "She said, I made an error, and here is the fix I made.",
+   "headline": "THE TRUTH",
+   "scene": [
+    {
+     "set": "office",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "board",
+       "x": 0.0,
+       "text": "MISTAKE|FIXED"
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Her boss smiled and said he trusted her more now, not less.",
+   "headline": "MORE TRUST",
+   "scene": [
+    {
+     "set": "office",
+     "time": "day",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "When you make a mistake, say so early and bring a fix. Share this with someone starting a new job.",
+   "headline": "OWN YOUR MISTAKES EARLY",
+   "scene": [
+    {
+     "set": "street",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "walk"
+      }
+     ],
+     "props": [
+      {
+       "t": "tick",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "She Could Hide Her Mistake, But She Didn't ✅",
+  "description": "Nina told her boss about her mistake and brought a fix. Honesty early builds trust.",
+  "tags": [
+   "honesty",
+   "work life",
+   "life lessons",
+   "trust"
+  ]
+ },
+ "category": "story"
+}

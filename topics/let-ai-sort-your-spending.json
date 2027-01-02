@@ -1,0 +1,255 @@
+{
+ "id": "let-ai-sort-your-spending",
+ "title": "Where Money Went",
+ "label": "WHERE DID HER MONEY GO?",
+ "cast": [
+  {
+   "name": "Rosa",
+   "kind": "woman"
+  },
+  {
+   "name": "Ben",
+   "kind": "boy"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Rosa never knew where her money went by the end of each month.",
+   "headline": "EMPTY PURSE",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "sad",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "calendar",
+       "x": 0.6,
+       "text": "30"
+      },
+      {
+       "t": "money",
+       "x": -0.5,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Her son Ben said, Copy your spending list into an AI helper and ask it to sort it.",
+   "headline": "AN IDEA",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.0,
+       "text": "AI"
+      }
+     ],
+     "badge": "bulb"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "First they took out her card numbers and private details.",
+   "headline": "STAY PRIVATE",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "lock",
+       "x": 0.5,
+       "text": ""
+      },
+      {
+       "t": "phone",
+       "x": -0.5,
+       "text": "HIDE"
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "The helper grouped everything. Small coffees added up to more than her phone bill!",
+   "headline": "SURPRISE",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "board",
+       "x": 0.4,
+       "text": "COFFEE|PHONE|FOOD"
+      },
+      {
+       "t": "cup",
+       "x": -0.6,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Rosa made coffee at home and saved enough for a family picnic.",
+   "headline": "SAVED",
+   "scene": [
+    {
+     "set": "home",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "cup",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    },
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "laugh",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "laugh",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "sun",
+       "x": 0.7,
+       "text": ""
+      },
+      {
+       "t": "heart",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "heart"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Ask an AI helper to sort your spending, but never share private numbers. Share this with a friend.",
+   "headline": "LET AI SORT YOUR SPENDING",
+   "scene": [
+    {
+     "set": "park",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "AI"
+      },
+      {
+       "t": "lock",
+       "x": -0.5,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "AI Found Where Her Money Was Going ☕",
+  "description": "Rosa asked an AI helper to sort her spending and found a small habit adding up. Just keep your private numbers out.",
+  "tags": [
+   "ai tips",
+   "budgeting",
+   "saving money",
+   "technology"
+  ]
+ },
+ "category": "story"
+}

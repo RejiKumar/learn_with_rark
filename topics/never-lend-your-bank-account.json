@@ -1,0 +1,226 @@
+{
+ "id": "never-lend-your-bank-account",
+ "title": "Easy Money Message",
+ "label": "EASY MONEY? THINK AGAIN",
+ "cast": [
+  {
+   "name": "Sam",
+   "kind": "boy"
+  },
+  {
+   "name": "Priya",
+   "kind": "woman"
+  }
+ ],
+ "beats": [
+  {
+   "say": "Sam got a message offering easy money for doing almost nothing.",
+   "headline": "EASY MONEY",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.5,
+       "text": "CASH?"
+      },
+      {
+       "t": "money",
+       "x": -0.5,
+       "text": ""
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "A stranger wanted to send money into Sam's bank account. Sam just had to pass it on and keep some.",
+   "headline": "THE OFFER",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.4,
+       "text": "PASS IT"
+      },
+      {
+       "t": "money",
+       "x": -0.4,
+       "text": ""
+      }
+     ],
+     "badge": "none"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "It sounded simple, but Sam felt unsure, so he showed his mum.",
+   "headline": "ASK MUM",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "worry",
+       "pose": "walk"
+      },
+      {
+       "who": 1,
+       "mood": "calm",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "phone",
+       "x": 0.0,
+       "text": "HELP"
+      }
+     ],
+     "badge": "question"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Mum said that money might be stolen, and Sam could get in big trouble.",
+   "headline": "A TRAP",
+   "scene": [
+    {
+     "set": "home",
+     "time": "evening",
+     "chars": [
+      {
+       "who": 1,
+       "mood": "worry",
+       "pose": "stand"
+      },
+      {
+       "who": 0,
+       "mood": "shock",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "cross",
+       "x": 0.0,
+       "text": ""
+      }
+     ],
+     "badge": "alert"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Sam blocked the stranger and kept his account only for his own money.",
+   "headline": "BLOCKED",
+   "scene": [
+    {
+     "set": "home",
+     "time": "night",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "stand"
+      },
+      {
+       "who": 1,
+       "mood": "happy",
+       "pose": "stand"
+      }
+     ],
+     "props": [
+      {
+       "t": "lock",
+       "x": 0.5,
+       "text": ""
+      },
+      {
+       "t": "phone",
+       "x": -0.5,
+       "text": "BLOCK"
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  },
+  {
+   "say": "Never let anyone use your bank account to move money. Share this to warn a young friend.",
+   "headline": "NEVER LEND YOUR BANK ACCOUNT",
+   "scene": [
+    {
+     "set": "street",
+     "time": "day",
+     "chars": [
+      {
+       "who": 0,
+       "mood": "happy",
+       "pose": "wave"
+      }
+     ],
+     "props": [
+      {
+       "t": "lock",
+       "x": 0.5,
+       "text": ""
+      }
+     ],
+     "badge": "tick"
+    }
+   ],
+   "visual": {
+    "type": "bulb"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "The Easy Money Message That Was a Trap 💸",
+  "description": "A stranger asked Sam to move money through his bank account. Never let anyone use your account for them.",
+  "tags": [
+   "scam awareness",
+   "money safety",
+   "teens",
+   "bank account"
+  ]
+ },
+ "category": "story"
+}
