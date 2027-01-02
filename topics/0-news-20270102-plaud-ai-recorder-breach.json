@@ -1,58 +1,58 @@
 {
  "id": "0-news-20270102-plaud-ai-recorder-breach",
- "title": "Plaud Recorder Breach",
- "label": "AI RECORDER DATA LEAK",
- "item": 16,
+ "title": "AI Recorder Breach",
+ "label": "AI RECORDER DATA BREACH",
+ "item": 28,
  "beats": [
   {
-   "say": "Your AI voice recorder may have leaked your private conversations.",
-   "headline": "AI RECORDER LEAK?",
-   "footage": "voice recorder on desk",
+   "say": "An AI voice recorder company says a breach hit users' recordings.",
+   "headline": "AI RECORDER BREACH",
+   "footage": "hands holding voice recorder",
    "visual": {
     "type": "phone",
-    "title": "AI RECORDER LEAK?"
+    "title": "AI RECORDER BREACH"
    }
   },
   {
-   "say": "Plaud, a popular maker of AI voice recorders, just announced a data breach.",
-   "headline": "PLAUD BREACH",
-   "footage": "hands holding small gadget",
+   "say": "Plaud says a cybersecurity incident affected recorded files and transcripts stored in its app.",
+   "headline": "FILES AND TRANSCRIPTS",
+   "footage": "laptop on desk",
    "visual": {
     "type": "phone",
-    "title": "PLAUD BREACH"
+    "title": "FILES AND TRANSCRIPTS"
    }
   },
   {
-   "say": "A hacker actually got in. Recordings, transcripts, and AI summaries may have been exposed.",
-   "headline": "HACKER GOT IN",
-   "footage": "laptop typing dark room",
+   "say": "Customers with a recorder and a data subscription have received a notice from the company.",
+   "headline": "CHECK FOR A NOTICE",
+   "footage": "person reading phone",
    "visual": {
     "type": "phone",
-    "title": "HACKER GOT IN"
+    "title": "CHECK FOR A NOTICE"
    }
   },
   {
-   "say": "Customers with a data subscription received a notice about a cybersecurity incident. Check your email, including spam.",
-   "headline": "CHECK YOUR EMAIL",
-   "footage": "hands scrolling phone email",
+   "say": "Recordings can hold meetings, classes, or private talks, so it helps to know what is saved.",
+   "headline": "KNOW WHAT'S SAVED",
+   "footage": "business meeting table",
    "visual": {
     "type": "phone",
-    "title": "CHECK YOUR EMAIL"
+    "title": "KNOW WHAT'S SAVED"
    }
   },
   {
-   "say": "Then open the app and delete old recordings you no longer need. Less stored means less that can be exposed.",
-   "headline": "DELETE OLD FILES",
-   "footage": "person tapping phone app",
+   "say": "Open your AI notetaker app, look at what it stores, and delete what you don't need.",
+   "headline": "DELETE WHAT YOU DON'T NEED",
+   "footage": "hands scrolling phone app",
    "visual": {
     "type": "phone",
-    "title": "DELETE OLD FILES"
+    "title": "DELETE WHAT YOU DON'T NEED"
    }
   },
   {
-   "say": "Do both today, and send this video to anyone who uses an AI recorder.",
+   "say": "Do that today, and send this video to someone who records with AI.",
    "headline": "DO IT TODAY",
-   "footage": "padlock on door",
+   "footage": "padlock on keyboard",
    "visual": {
     "type": "phone",
     "title": "DO IT TODAY"
@@ -60,16 +60,16 @@
   }
  ],
  "youtube": {
-  "title": "Your AI Voice Recorder May Have Leaked 🎙️",
-  "description": "Plaud announced a data breach where a hacker accessed user recordings, transcripts and AI summaries. Here is the one simple thing to do today.\n\nSource: The Verge - https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder\nMade with AI tools. Illustrated by RARK.\n#Shorts #TechNews #RARK",
+  "title": "AI Recorder Breach: Check Your Saved Files 🎙️",
+  "description": "Plaud says a cybersecurity incident affected user recordings and transcripts stored in its app. Here is a simple way to check what your AI notetaker saves.\n\nSource: 9to5Google - https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/\nMade with AI tools. Illustrated by RARK.\n#Shorts #TechNews #RARK",
   "tags": [
    "AI",
-   "Plaud",
    "data breach",
    "privacy",
+   "Plaud",
    "tech news"
   ]
  },
  "category": "ai",
- "source": "The Verge"
+ "source": "9to5Google"
 }
